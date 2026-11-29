@@ -210,26 +210,29 @@ button:hover {
   min-width: 0;
   gap: 24px;
 }
-.theme-control {
-  position: relative;
-  display: inline-flex;
-  flex-shrink: 0;
+.header-actions {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 7px;
-  min-width: 40px;
-  min-height: 42px;
-  padding: 0 10px;
+  gap: 8px;
+}
+.header-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   border: 1px solid var(--control-border, #cbd4c9);
   border-radius: 9px;
   color: var(--green);
-  font-size: 12px;
-  font-weight: 650;
+}
+.theme-control {
+  position: relative;
 }
 .theme-control svg {
   display: block;
-  width: 17px;
-  height: 17px;
+  width: 18px;
+  height: 18px;
 }
 .theme-control select {
   position: absolute;
@@ -248,10 +251,23 @@ button:hover {
 .theme-control:hover {
   background: var(--surface-muted, #f4f8ec);
 }
-@media (max-width: 1050px) {
-  .theme-control [data-theme-label] {
-    display: none;
-  }
+.account-button {
+  background: #fff;
+  color: #1f1f1f;
+}
+.account-provider img {
+  display: block;
+}
+.account-provider img:not([hidden]) + .account-provider-fallback {
+  display: none;
+}
+.account-provider-fallback {
+  font-weight: 750;
+}
+.account-button:has(.account-initials:not([hidden])) {
+  background: var(--surface-selected, #e8efdb);
+  color: var(--green);
+  font-weight: 750;
 }
 .coverage {
   font-size: 12px;
@@ -293,24 +309,6 @@ button:hover {
 }
 .button.wide {
   width: 100%;
-}
-.login-button {
-  background: transparent;
-  white-space: nowrap;
-}
-.login-button,
-.login-button #account-label {
-  min-width: 0;
-}
-.login-button #account-label {
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.google-g {
-  font-size: 20px;
-  font-weight: 800;
-  color: var(--blue-ink, #3670bc);
-  font-family: Arial, sans-serif;
 }
 .explorer {
   height: calc(100dvh - 82px);
@@ -2095,10 +2093,6 @@ dialog h3 {
     width: 36px;
     height: 36px;
   }
-  .login-button {
-    gap: 6px;
-    padding-inline: 8px;
-  }
 }
 @media (max-width: 760px) {
   :root {
@@ -2124,22 +2118,6 @@ dialog h3 {
   }
   .main-nav {
     display: none;
-  }
-  .login-button {
-    font-size: 11px;
-    padding: 9px 10px;
-    gap: 7px;
-    min-height: 38px;
-  }
-  .google-g {
-    font-size: 17px;
-  }
-  .header-right {
-    gap: 8px;
-  }
-  .theme-control {
-    min-height: 38px;
-    padding-inline: 8px;
   }
   .explorer {
     height: calc(100dvh - 69px);

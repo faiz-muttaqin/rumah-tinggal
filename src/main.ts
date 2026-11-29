@@ -19,6 +19,7 @@ import {
   researchSheets,
 } from "./excel-export.ts";
 import { distanceKm, escapeHTML as esc, money, nearestStation } from "./geo.ts";
+import { headerActionsHTML, setupAccountButton } from "./header-actions.ts";
 import { icon } from "./icons.ts";
 import {
   INCIDENT_LAYERS,
@@ -76,7 +77,7 @@ import {
   stationLabel,
 } from "./research-data.ts";
 import { rentalSaveButton, SavedRentals } from "./saved-rentals.ts";
-import { activeTheme, setupThemeControl, themeControlHTML } from "./theme.ts";
+import { activeTheme, setupThemeControl } from "./theme.ts";
 import {
   type AppConfig,
   AREAS,
@@ -96,7 +97,7 @@ $("app").innerHTML = `
   <header class="masthead">
     <a class="brand" href="/" aria-label="Rumah Tinggal, beranda"><span class="brand-mark">${icon("home")}</span><span>rumah<span class="brand-light">tinggal</span><span class="brand-dot">.</span></span></a>
     <nav class="main-nav" aria-label="Navigasi utama"><a class="active" href="#explorer">Jelajahi peta</a><a href="/?koleksi=sewa&tampilan=tabel" id="nav-rental-table">Tabel sewa</a><a href="/riset">${icon("research")} Riset properti</a><button id="nav-saved">${icon("bookmark")} Listingku</button></nav>
-    <div class="header-right"><span class="coverage">Jabodetabek <span class="live-dot"></span></span>${themeControlHTML()}<button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
+    <div class="header-right"><span class="coverage">Jabodetabek <span class="live-dot"></span></span>${headerActionsHTML()}</div>
   </header>
   <main id="explorer" class="explorer">
     <aside class="sidebar" aria-label="Pencarian dan daftar hunian">
@@ -177,6 +178,8 @@ if (matchMedia("(max-width: 760px)").matches)
 
 let map: HousingMap | undefined;
 setupThemeControl((theme) => map?.setTheme(theme));
+const accountButton = $<HTMLButtonElement>("account-button");
+const renderAccount = setupAccountButton(accountButton);
 let stations: Station[] = [];
 let transportStops: Station[] = [];
 let privateListings: Listing[] = [];
@@ -972,13 +975,13 @@ function nearbyPins(listing: Listing): string {
 }
 
 async function doLogin(): Promise<void> {
-  $<HTMLButtonElement>("account-button").disabled = true;
+  accountButton.disabled = true;
   try {
     await login();
   } catch (error) {
     toast(loginErrorMessage(error));
   } finally {
-    $<HTMLButtonElement>("account-button").disabled = false;
+    accountButton.disabled = false;
   }
 }
 
@@ -1388,7 +1391,7 @@ $("pin-form").onsubmit = async (event) => {
   }
 };
 $("nav-saved").onclick = openPrivate;
-$("account-button").onclick = async () => {
+accountButton.onclick = async () => {
   if (getUser()) {
     await logout();
     toast("Kamu sudah keluar.");
@@ -1646,6 +1649,7 @@ async function start(): Promise<void> {
   if (configResult.status === "fulfilled") {
     try {
       await initializeAuth(configResult.value, (user) => {
+        renderAccount(user);
         legacyRentals.authChanged();
         savedRentals.authChanged();
         privateListings = [];
@@ -1654,9 +1658,6 @@ async function start(): Promise<void> {
         if (collection === "private") clearSelection();
         void map?.updatePins(pins, pinPopup);
         render();
-        $("account-label").textContent = user
-          ? `${user.displayName?.split(" ")[0] || "Akun"} · Keluar`
-          : "Masuk dengan Google";
         if (user) {
           void loadPrivateListings(collection !== "private");
           void loadPins(collection !== "pins");

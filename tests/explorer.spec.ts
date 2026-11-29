@@ -1433,7 +1433,9 @@ test("saves rentals from the table and cards into a named collection with share 
     return route.fulfill({ json: { collection } });
   });
   await page.goto("/?koleksi=sewa&tampilan=tabel");
-  await expect(page.locator("#account-label")).toContainText("Keluar");
+  await expect(page.locator("#account-button")).toHaveAccessibleName(
+    "Keluar dari akun Akun Uji",
+  );
   const table = page.locator("#rental-table");
   await table
     .locator(`[data-rental="${first.id}"]`)
@@ -2329,7 +2331,9 @@ test("Listingku Excel exports only the signed-in collection in active filter and
 }, testInfo) => {
   await mockListingAccount(page, excelListings);
   await page.goto("/?koleksi=listingku");
-  await expect(page.locator("#account-label")).toContainText("Akun · Keluar");
+  await expect(page.locator("#account-button")).toHaveAccessibleName(
+    "Keluar dari akun Akun Uji",
+  );
   await expect(cards(page)).toHaveCount(3);
   await page.locator('[data-area="Bekasi"]').click();
   await page.locator("#sort").selectOption("price");
@@ -2368,7 +2372,9 @@ test("Listingku Excel exports only the signed-in collection in active filter and
   await page.locator("#account-button").click();
   await expect(page.locator("#listing-export")).toBeHidden();
   await page.goto("/?riset=prj-uji-cisauk");
-  await expect(page.locator("#account-label")).toContainText("Akun · Keluar");
+  await expect(page.locator("#account-button")).toHaveAccessibleName(
+    "Keluar dari akun Akun Uji",
+  );
   await expect(page.locator("#detail-card")).toContainText("Hunian Uji Cisauk");
 });
 
@@ -2783,7 +2789,11 @@ test("signing out clears private home comparisons from the mosque popup", async 
   };
   await mockListingAccount(page, [home]);
   await page.goto("/?koleksi=listingku");
-  await expect(page.locator("#account-label")).toContainText("Akun · Keluar");
+  await expect(page.locator("#account-button")).toHaveAccessibleName(
+    "Keluar dari akun Akun Uji",
+  );
+  await expect(page.locator(".account-initials")).toHaveText("AU");
+  await expect(page.locator(".account-provider")).toBeHidden();
   await expect(cards(page)).toHaveCount(1);
   await cards(page).first().click();
   // This search also matches the selected synthetic home, so its comparison remains active.
@@ -2800,8 +2810,12 @@ test("signing out clears private home comparisons from the mosque popup", async 
     /origin=-6\.25%2C107\.01&destination=-6\.256%2C107\.032/,
   );
   await page.locator("#account-button").click();
-  await expect(page.locator("#account-label")).toHaveText(
-    "Masuk dengan Google",
+  const account = page.locator("#account-button");
+  await expect(account).toHaveAccessibleName("Masuk dengan Google");
+  await expect(account.locator(".account-initials")).toBeHidden();
+  await expect(account.locator(".account-provider img")).toHaveAttribute(
+    "src",
+    /^https:\/\/www\.gstatic\.com\//,
   );
   await expect(popup).toHaveCount(0);
   await expect(page.locator("#detail-card")).toBeHidden();

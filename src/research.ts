@@ -15,6 +15,7 @@ import {
   researchSheets,
 } from "./excel-export.ts";
 import { escapeHTML as esc, money } from "./geo.ts";
+import { headerActionsHTML, setupAccountButton } from "./header-actions.ts";
 import { icon } from "./icons.ts";
 import {
   rentalLocationLabel,
@@ -57,7 +58,7 @@ import {
   stationsFor,
   withinBudget,
 } from "./research-data.ts";
-import { setupThemeControl, themeControlHTML } from "./theme.ts";
+import { setupThemeControl } from "./theme.ts";
 import { type AppConfig, AREAS } from "./types.ts";
 
 const SALE_STEPS = [
@@ -76,7 +77,7 @@ $("app").innerHTML = `
   <header class="masthead">
     <a class="brand" href="/" aria-label="Rumah Tinggal, beranda"><span class="brand-mark">${icon("home")}</span><span>rumah<span class="brand-light">tinggal</span><span class="brand-dot">.</span></span></a>
     <nav class="main-nav" aria-label="Navigasi utama"><a href="/">Jelajahi peta</a><a class="active" href="/riset" aria-current="page">${icon("research")} Riset properti</a><a href="/?koleksi=listingku">${icon("bookmark")} Listingku</a></nav>
-    <div class="header-right">${themeControlHTML()}<button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
+    ${headerActionsHTML()}
   </header>
   <main class="research-main">
     <section class="research-hero">
@@ -182,6 +183,8 @@ $("app").innerHTML = `
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 `;
 setupThemeControl();
+const accountButton = $<HTMLButtonElement>("account-button");
+const renderAccount = setupAccountButton(accountButton);
 
 let data: ResearchData | undefined;
 let selectedArea = "Semua";
@@ -858,13 +861,13 @@ function renderPlanned(research: ResearchData): void {
 }
 
 async function doLogin(): Promise<void> {
-  $<HTMLButtonElement>("account-button").disabled = true;
+  accountButton.disabled = true;
   try {
     await login();
   } catch (error) {
     toast(loginErrorMessage(error));
   } finally {
-    $<HTMLButtonElement>("account-button").disabled = false;
+    accountButton.disabled = false;
   }
 }
 
@@ -918,7 +921,7 @@ for (const button of document.querySelectorAll<HTMLButtonElement>(
   "[data-area]",
 ))
   button.onclick = () => setCatalogueArea(button.dataset.area ?? "Semua");
-$("account-button").onclick = async () => {
+accountButton.onclick = async () => {
   if (getUser()) {
     await logout();
     toast("Kamu sudah keluar.");
@@ -960,11 +963,5 @@ void fetch("/api/config")
     if (!response.ok) throw new Error();
     return response.json() as Promise<AppConfig>;
   })
-  .then((config) =>
-    initializeAuth(config, (user) => {
-      $("account-label").textContent = user
-        ? `${user.displayName?.split(" ")[0] || "Akun"} · Keluar`
-        : "Masuk dengan Google";
-    }),
-  )
+  .then((config) => initializeAuth(config, renderAccount))
   .catch(() => undefined);

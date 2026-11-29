@@ -20,9 +20,8 @@ export function activeTheme(): ColorTheme {
 }
 
 export function themeControlHTML(): string {
-  return `<label class="theme-control" title="Tema tampilan">
+  return `<label class="header-icon theme-control" title="Tema tampilan · Otomatis">
     <span data-theme-icon aria-hidden="true">${icon("monitor")}</span>
-    <span data-theme-label aria-hidden="true">Otomatis</span>
     <select id="appearance-theme" aria-label="Tema tampilan">
       ${choices.map(({ value, label }) => `<option value="${value}">${label}</option>`).join("")}
     </select>
@@ -35,7 +34,7 @@ export function setupThemeControl(
   const control =
     document.querySelector<HTMLSelectElement>("#appearance-theme");
   const symbol = document.querySelector("[data-theme-icon]");
-  const label = document.querySelector("[data-theme-label]");
+  const label = control?.closest("label");
   if (!control || !symbol || !label) return;
   let preference: ThemePreference = "auto";
   try {
@@ -60,7 +59,7 @@ export function setupThemeControl(
       ?.setAttribute("content", theme === "dark" ? "#111a16" : "#174f43");
     control.value = preference;
     symbol.innerHTML = icon(choice.iconName);
-    label.textContent = choice.label;
+    label.title = `Tema tampilan · ${choice.label}`;
     if (changed) onChange?.(theme);
   };
 
