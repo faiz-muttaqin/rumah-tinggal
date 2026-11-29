@@ -1,6 +1,7 @@
 import type {
   FilterSpecification,
   LayerSpecification,
+  Map as MapInstance,
   VectorSourceSpecification,
 } from "maplibre-gl";
 
@@ -169,3 +170,54 @@ export const BASEMAP_LAYERS: LayerSpecification[] = [
     },
   },
 ];
+
+export type MapPaintProperty = Parameters<MapInstance["setPaintProperty"]>[1];
+type MapPaintValue = Parameters<MapInstance["setPaintProperty"]>[2];
+
+const DARK_BASEMAP_PAINT: Record<
+  string,
+  Partial<Record<MapPaintProperty, MapPaintValue>>
+> = {
+  "basemap-landcover": { "fill-color": "#293f32" },
+  "basemap-water": { "fill-color": "#203d4c" },
+  "basemap-waterways": { "line-color": "#33596c" },
+  "basemap-buildings": {
+    "fill-color": "#38423b",
+    "fill-outline-color": "#47534a",
+  },
+  "basemap-road-casing": { "line-color": "#202924" },
+  "basemap-roads": {
+    "line-color": [
+      "match",
+      ["get", "class"],
+      ["motorway", "trunk"],
+      "#85714e",
+      ["primary", "secondary"],
+      "#615844",
+      "#46544a",
+    ],
+  },
+  "basemap-road-labels": {
+    "text-color": "#c1cbbf",
+    "text-halo-color": "#243028",
+  },
+  "basemap-place-labels": {
+    "text-color": "#d9e4d8",
+    "text-halo-color": "#243028",
+  },
+};
+
+export function applyBasemapTheme(map: MapInstance, dark: boolean): void {
+  for (const layer of BASEMAP_LAYERS) {
+    if (!("paint" in layer) || !map.getLayer(layer.id)) continue;
+    const lightPaint = layer.paint as Record<string, MapPaintValue>;
+    for (const [property, darkColor] of Object.entries(
+      DARK_BASEMAP_PAINT[layer.id] ?? {},
+    ))
+      map.setPaintProperty(
+        layer.id,
+        property as MapPaintProperty,
+        dark ? darkColor : lightPaint[property],
+      );
+  }
+}

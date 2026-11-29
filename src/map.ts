@@ -7,7 +7,13 @@ import type {
 } from "maplibre-gl";
 import * as maplibregl from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
-import { BASEMAP_GLYPHS, BASEMAP_LAYERS, BASEMAP_SOURCE } from "./basemap.ts";
+import {
+  applyBasemapTheme,
+  BASEMAP_GLYPHS,
+  BASEMAP_LAYERS,
+  BASEMAP_SOURCE,
+  type MapPaintProperty,
+} from "./basemap.ts";
 import { escapeHTML, money } from "./geo.ts";
 import { icon } from "./icons.ts";
 import {
@@ -34,6 +40,7 @@ import type {
   ResearchMosque,
   ResearchRental,
 } from "./research-data.ts";
+import type { ColorTheme } from "./theme.ts";
 import type { Area, Listing, Pin, Place } from "./types.ts";
 
 // MapLibre 6 requires an explicit bundled worker URL with Vite.
@@ -115,6 +122,7 @@ export class HousingMap {
   private incidentMarkers = new Map<IncidentKind, Marker[]>();
   private openIncidentPopup?: { kind: IncidentKind; popup: Popup };
   private areaLocked = true;
+  private theme: ColorTheme;
   onPinPlace?: (place: Place) => void;
   onMosqueSelect?: (id: string) => void;
   constructor(
@@ -123,7 +131,9 @@ export class HousingMap {
     mobility: GeoJSON.FeatureCollection,
     onArea: (area: string) => void,
     onPoint: (lng: number, lat: number) => void,
+    theme: ColorTheme,
   ) {
+    this.theme = theme;
     this.map = new maplibregl.Map({
       container: "map",
       center: [106.82, -6.34],
@@ -142,7 +152,9 @@ export class HousingMap {
           {
             id: "paper",
             type: "background",
-            paint: { "background-color": "#e9eee7" },
+            paint: {
+              "background-color": theme === "dark" ? "#1c2821" : "#e9eee7",
+            },
           },
         ],
       },
@@ -581,9 +593,56 @@ export class HousingMap {
         this.map.on("mouseleave", "stations", () => {
           this.map.getCanvas().style.cursor = "";
         });
+        this.applyTheme();
         resolve();
       }),
     );
+  }
+
+  setTheme(theme: ColorTheme): void {
+    this.theme = theme;
+    if (this.map.getLayer("region-border")) this.applyTheme();
+  }
+
+  private applyTheme(): void {
+    const dark = this.theme === "dark";
+    applyBasemapTheme(this.map, dark);
+    const paint = (
+      layer: string,
+      property: MapPaintProperty,
+      light: string,
+      night: string,
+    ) => {
+      if (this.map.getLayer(layer))
+        this.map.setPaintProperty(layer, property, dark ? night : light);
+    };
+    paint("paper", "background-color", "#e9eee7", "#1c2821");
+    paint("region-border", "line-color", "#81917e", "#8b9a8e");
+    for (const prefix of [
+      "rail",
+      ...MOBILITY_MODES.map((mode) => MOBILITY_LAYERS[mode].prefix),
+    ])
+      paint(`${prefix}-casing`, "line-color", "#fffef7", "#121b16");
+    paint("stations", "circle-color", "#fffef7", "#d0dccf");
+    paint("stations", "circle-stroke-color", "#486157", "#17271e");
+    for (const [layer, light, night] of [
+      ["community-labels", "#33443a", "#dce9df"],
+      ["kajian-labels", "#14532d", "#abdfba"],
+      ["planned-labels", "#4d5c52", "#c1cfc3"],
+      ["rental-distance-labels", "#703e23", "#f0c6a7"],
+    ] as const) {
+      paint(layer, "text-color", light, night);
+      paint(
+        layer,
+        "text-halo-color",
+        layer === "planned-labels" ? "#fffef7" : "#fffef9",
+        "#14241c",
+      );
+    }
+    paint("focus-point", "circle-color", "#174f43", "#79be9c");
+    paint("focus-point", "circle-stroke-color", "#174f43", "#79be9c");
+    paint("rental-radius-edge", "line-color", "#39775d", "#84c6a4");
+    paint("rental-distance-lines", "line-color", "#8d532f", "#e0a879");
   }
 
   async update(
@@ -825,6 +884,7 @@ export class HousingMap {
           "text-halo-width": 1.2,
         },
       });
+      this.applyTheme();
     }
     for (const id of ["planned-stations", "planned-labels"])
       this.map.setLayoutProperty(
@@ -1148,6 +1208,7 @@ export class HousingMap {
           "text-halo-width": 2,
         },
       });
+      this.applyTheme();
     }
     (this.map.getSource("rental-distances") as GeoJSONSource).setData(
       rentalConnections(rentals, mosques, focus),

@@ -76,6 +76,7 @@ import {
   stationLabel,
 } from "./research-data.ts";
 import { rentalSaveButton, SavedRentals } from "./saved-rentals.ts";
+import { activeTheme, setupThemeControl, themeControlHTML } from "./theme.ts";
 import {
   type AppConfig,
   AREAS,
@@ -95,7 +96,7 @@ $("app").innerHTML = `
   <header class="masthead">
     <a class="brand" href="/" aria-label="Rumah Tinggal, beranda"><span class="brand-mark">${icon("home")}</span><span>rumah<span class="brand-light">tinggal</span><span class="brand-dot">.</span></span></a>
     <nav class="main-nav" aria-label="Navigasi utama"><a class="active" href="#explorer">Jelajahi peta</a><a href="/?koleksi=sewa&tampilan=tabel" id="nav-rental-table">Tabel sewa</a><a href="/riset">${icon("research")} Riset properti</a><button id="nav-saved">${icon("bookmark")} Listingku</button></nav>
-    <div class="header-right"><span class="coverage">Jabodetabek <span class="live-dot"></span></span><button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
+    <div class="header-right"><span class="coverage">Jabodetabek <span class="live-dot"></span></span>${themeControlHTML()}<button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
   </header>
   <main id="explorer" class="explorer">
     <aside class="sidebar" aria-label="Pencarian dan daftar hunian">
@@ -175,6 +176,7 @@ if (matchMedia("(max-width: 760px)").matches)
   $<HTMLDetailsElement>("map-layer-panel").open = false;
 
 let map: HousingMap | undefined;
+setupThemeControl((theme) => map?.setTheme(theme));
 let stations: Station[] = [];
 let transportStops: Station[] = [];
 let privateListings: Listing[] = [];
@@ -1575,6 +1577,7 @@ async function start(): Promise<void> {
         $<HTMLInputElement>(`${prefix}-lat`).value = lat.toFixed(6);
         $<HTMLDialogElement>(`${target}-dialog`).showModal();
       },
+      activeTheme(),
     );
     map.onPinPlace = (place) =>
       showPinForm({

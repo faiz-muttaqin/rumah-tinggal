@@ -55,8 +55,8 @@
 
 .location-report-filters input {
   color: var(--ink);
-  background: #fffefa;
-  border: 1px solid #cbd7c8;
+  background: var(--panel, #fffefa);
+  border: 1px solid var(--control-border, #cbd7c8);
   border-radius: 7px;
 }
 
@@ -79,7 +79,7 @@
   border: 1px solid var(--line);
   border-left: 3px solid var(--report-color);
   border-radius: 7px;
-  background: #fffefa;
+  background: var(--panel, #fffefa);
 }
 
 .location-report p {

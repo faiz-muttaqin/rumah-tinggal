@@ -57,6 +57,7 @@ import {
   stationsFor,
   withinBudget,
 } from "./research-data.ts";
+import { setupThemeControl, themeControlHTML } from "./theme.ts";
 import { type AppConfig, AREAS } from "./types.ts";
 
 const SALE_STEPS = [
@@ -75,7 +76,7 @@ $("app").innerHTML = `
   <header class="masthead">
     <a class="brand" href="/" aria-label="Rumah Tinggal, beranda"><span class="brand-mark">${icon("home")}</span><span>rumah<span class="brand-light">tinggal</span><span class="brand-dot">.</span></span></a>
     <nav class="main-nav" aria-label="Navigasi utama"><a href="/">Jelajahi peta</a><a class="active" href="/riset" aria-current="page">${icon("research")} Riset properti</a><a href="/?koleksi=listingku">${icon("bookmark")} Listingku</a></nav>
-    <div class="header-right"><button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
+    <div class="header-right">${themeControlHTML()}<button class="button login-button" id="account-button"><span class="google-g" aria-hidden="true">G</span><span id="account-label">Masuk dengan Google</span></button></div>
   </header>
   <main class="research-main">
     <section class="research-hero">
@@ -180,6 +181,7 @@ $("app").innerHTML = `
   <footer class="research-footer"><p>Titik stasiun: snapshot OpenStreetMap 29 Oktober 2026 (© OpenStreetMap contributors, ODbL). Jarak adalah garis lurus, bukan rute berjalan. Harga, status, dan klaim transportasi milik sumbernya masing-masing; halaman ini bukan iklan atau penawaran.</p></footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 `;
+setupThemeControl();
 
 let data: ResearchData | undefined;
 let selectedArea = "Semua";

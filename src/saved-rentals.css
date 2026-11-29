@@ -52,10 +52,10 @@
   padding: 10px;
   min-width: 0;
   width: 100%;
-  border: 1px solid #cbd6c1;
+  border: 1px solid var(--control-border, #cbd6c1);
   border-radius: 8px;
   color: var(--ink);
-  background: white;
+  background: var(--surface, white);
   font: inherit;
   font-size: 14px;
   font-weight: 450;
@@ -124,7 +124,7 @@
   border: 1px solid var(--line);
   border-radius: 9px;
   padding: 12px;
-  background: #fffefa;
+  background: var(--panel, #fffefa);
   text-align: left;
 }
 
@@ -208,7 +208,7 @@
 }
 
 .bookmark-history dd {
-  background: #eef1e8;
+  background: var(--surface-muted, #eef1e8);
   padding: 8px 10px;
   border-radius: 6px;
   margin: 0;

@@ -8,6 +8,15 @@
     <meta name="description" content="Kurasi proyek hunian di dekat stasiun KRL, MRT, dan LRT Jabodetabek, dengan tautan sumber, harga, dan tanggal pengecekan." />
     <title>Riset properti dekat KRL, MRT & LRT · Rumah Tinggal</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (() => {
+        let preference;
+        try { preference = localStorage.getItem("rumah-tinggal-theme"); } catch {}
+        document.documentElement.dataset.theme =
+          preference === "light" || preference === "dark" ? preference :
+          matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      })();
+    </script>
   </head>
   <body class="research-page">
     <div id="app"></div>
