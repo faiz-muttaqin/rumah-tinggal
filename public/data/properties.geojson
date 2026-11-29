@@ -1933,7 +1933,7 @@
    ]
   },
   "rentals": {
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "note": "Iklan sewa publik diperiksa pada tanggal di masing-masing kartu. Keterangan fasilitas dan transit dapat berasal dari iklan atau sumber kawasan, bukan survei; cek hubungan lokasinya. Nama dan kontak pemilik tidak disimpan. Harga dan ketersediaan cepat berubah.",
    "rentals": [
     {
@@ -3555,7 +3555,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": null,
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cileungsi-kidul-1",
      "sourcePortal": "pinhome",
@@ -3563,7 +3563,7 @@
      "ownerType": "individual",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin dari pengiklan/portal, belum disurvei; posisi unit dan pintu masuk perlu dikonfirmasi.",
      "location": {
       "lat": -6.409934,
@@ -6151,7 +6151,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.219777,
@@ -6169,7 +6169,13 @@
        "name": "Masjid Istiqomah Kavling Pengadilan",
        "km": 0.235
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Konteks wilayah • Genangan dilaporkan di sebagian RW 06 Klender pada Nov 2026, saluran sedang dibangun; lokasi unit belum dicocokkan.",
+       "url": "https://www.beritajakarta.id/read/156844/pembangunan-saluran-di-jalan-i-gusti-ngurah-rai-diapresiasi-warga"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-jatibening-dd32185a",
@@ -6447,7 +6453,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.195942,
@@ -6621,7 +6627,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.247765,
@@ -6938,7 +6944,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Deskripsi menyebut air termasuk; listrik dan iuran mengikuti ketentuan sumber. Pembaruan sumber 2026-05-04. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Deskripsi menyebut keterbatasan akses kendaraan. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Deskripsi menyebut air termasuk; listrik dan iuran mengikuti ketentuan sumber. Pembaruan sumber 2026-05-04. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-ujung-jalan-anggur",
      "sourcePortal": "pinhome",
@@ -6946,7 +6952,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.226892,
@@ -6968,64 +6974,6 @@
        "id": "masjid-nurul-iman-valencia",
        "name": "Masjid Nurul Iman Valencia",
        "km": 0.937
-      }
-     ]
-    },
-    {
-     "id": "sewa-pinhome-grogol-6f27e03d",
-     "title": "Rumah sewa 1 kamar di Grogol",
-     "rentalType": "rumah-sewa",
-     "kind": "Rumah",
-     "area": "Depok",
-     "locationText": "Grogol, Limo, Kota Depok",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 650000,
-      "period": "monthly",
-      "minimumMonths": 3,
-      "quote": "Rp 650 Ribu/Bulan",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok",
-      "pageDate": "2025-10-11"
-     },
-     "bedrooms": 1,
-     "sizeM2": 50.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Grogol",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok"
-      },
-      {
-       "quote": "Minimum sewa 3 bulan (Rp 1,95 Juta)",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Pembaruan sumber 2025-10-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-10-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-03",
-     "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-     "location": {
-      "lat": -6.380655,
-      "lng": 106.789601,
-      "precision": "approximate",
-      "label": "Pin perkiraan portal",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok",
-      "method": "Pin publik pada halaman iklan Pinhome",
-      "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "checkedAt": "2026-11-03"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-al-muhajirin-wal-anshar",
-       "name": "Masjid Al Muhajirin Wal Anshar",
-       "km": 0.865
       }
      ]
     },
@@ -7183,7 +7131,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.347788,
@@ -7241,7 +7189,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.374553,
@@ -7354,7 +7302,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Deskripsi menyebut rumah petakan dengan akses motor. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Deskripsi menyebut keterbatasan akses kendaraan. Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Deskripsi menyebut rumah petakan dengan akses motor. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-kampung-sawah",
      "sourcePortal": "pinhome",
@@ -7362,7 +7310,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.318373,
@@ -7568,7 +7516,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.229965,
@@ -7626,7 +7574,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-03",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.229858,
@@ -7643,64 +7591,6 @@
        "id": "masjid-nurul-i-tishom",
        "name": "Masjid Nurul I'tishom",
        "km": 1.318
-      }
-     ]
-    },
-    {
-     "id": "sewa-pinhome-sukmajaya-1c859216",
-     "title": "Rumah sewa 1 kamar di Sukmajaya",
-     "rentalType": "rumah-sewa",
-     "kind": "Rumah",
-     "area": "Depok",
-     "locationText": "Sukmajaya, Sukmajaya, Kota Depok",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 900000,
-      "period": "monthly",
-      "minimumMonths": 3,
-      "quote": "Rp 900 Ribu/Bulan",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya",
-      "pageDate": "2026-07-25"
-     },
-     "bedrooms": 1,
-     "sizeM2": 30.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Sukmajaya",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya"
-      },
-      {
-       "quote": "Minimum sewa 3 bulan (Rp 2,7 Juta)",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Sumber memberi ketentuan penghuni pasangan/keluarga; konfirmasi kelayakan penghuni langsung ke portal. Pembaruan sumber 2026-07-25. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2026-07-25",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-03",
-     "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-     "location": {
-      "lat": -6.421803,
-      "lng": 106.835022,
-      "precision": "approximate",
-      "label": "Pin perkiraan portal",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya",
-      "method": "Pin publik pada halaman iklan Pinhome",
-      "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "checkedAt": "2026-11-03"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-imam-asy-syafi-i",
-       "name": "Masjid Imam Asy-Syafi'i",
-       "km": 0.914
       }
      ]
     },
@@ -7734,7 +7624,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-3-petak-teluk-angsan-di-jl-agus-salim",
      "sourcePortal": "pinhome",
@@ -7742,7 +7632,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.230642,
@@ -9989,7 +9879,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-tugu-pekayon-bekasi-selatan",
      "sourcePortal": "pinhome",
@@ -9997,7 +9887,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.260017,
@@ -10525,7 +10415,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.269186,
@@ -10952,7 +10842,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Sumber menyebut air dan iuran sampah termasuk; parkir mobil memakai lahan sewa terpisah. Pembaruan sumber 2025-10-19. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Sumber menyebut air dan iuran sampah termasuk; parkir mobil memakai lahan sewa terpisah. Pembaruan sumber 2025-10-19. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-setia-1",
      "sourcePortal": "pinhome",
@@ -10960,7 +10850,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.270716,
@@ -11144,7 +11034,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.227722,
@@ -11444,7 +11334,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.338506,
@@ -11502,7 +11392,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.339894,
@@ -11610,7 +11500,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-warujaya-1-rt-1-22-kelurahan-mekarjaya",
      "sourcePortal": "pinhome",
@@ -11618,7 +11508,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.386979,
@@ -11681,7 +11571,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.382447,
@@ -11744,7 +11634,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.387063,
@@ -11807,7 +11697,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.373344,
@@ -12341,7 +12231,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.18352,
@@ -12449,7 +12339,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Pembaruan sumber 2025-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp7.200.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jatimulya-regency-blok-d3-10-a-jl-semeru-2",
      "sourcePortal": "pinhome",
@@ -12457,7 +12347,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.27076,
@@ -12537,7 +12427,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.566982,
@@ -12595,7 +12485,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.561034,
@@ -12711,7 +12601,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.248374,
@@ -12729,7 +12619,13 @@
        "name": "Masjid Abu Bakr Ash-Shiddiq Cibitung",
        "km": 1.464
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Wanajaya: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-kertamukti-kerta-mukti-1cec42ff",
@@ -12769,7 +12665,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.22674,
@@ -14562,7 +14458,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.24172,
@@ -14580,7 +14476,13 @@
        "name": "Masjid Nuur 'Alaa Nuur (MASNAN)",
        "km": 1.279
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Wanasari: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-kertamukti-kerta-mukti-b7b21448",
@@ -16913,7 +16815,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.232556,
@@ -16931,7 +16833,13 @@
        "name": "Masjid Abu Bakr Ash-Shiddiq Cibitung",
        "km": 0.487
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Sukajaya: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-babakan-madang-4abf5b48",
@@ -19370,7 +19278,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.31646,
@@ -20038,7 +19946,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.234261,
@@ -20449,7 +20357,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
      "location": {
       "lat": -6.23701,
@@ -38274,7 +38182,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Penawaran Rp11 juta per tahun dengan minimum 12 bulan. Sumber menyebut hunian keluarga. Pin perkiraan dari portal, stok perlu konfirmasi.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Penawaran Rp11 juta per tahun dengan minimum 12 bulan. Sumber menyebut hunian keluarga. Pin perkiraan dari portal, stok perlu konfirmasi.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ceri-7-blok-c5-31",
      "sourcePortal": "Pinhome",
@@ -38282,7 +38190,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan portal untuk perbandingan garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.251451,
@@ -38300,7 +38208,13 @@
        "name": "Masjid Nuur 'Alaa Nuur (MASNAN)",
        "km": 1.009
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Wanasari: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-c4cba71cab62",
@@ -38395,7 +38309,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan portal untuk perbandingan garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.221474,
@@ -38418,7 +38332,13 @@
        "name": "Masjid Raya Cipinang Muara",
        "km": 1.339
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • BPBD DKI, 23 Jan 2026: Cipinang Muara (2 RT, 60 cm); kecocokan dengan unit belum diketahui.",
+       "url": "https://bpbd.jakarta.go.id/index.php/berita/MFgxdUdncmZUcE14YWFwV2IvcDVYQT09/update-info-terkini-genangan-23-januari-2026-s-d-pukul-07-00-wib"
+      }
+     }
     },
     {
      "id": "sewa-scbd-20261126-026",
@@ -41158,7 +41078,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.210957,
@@ -41631,7 +41551,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.232045,
@@ -42297,7 +42217,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.173101,
@@ -42997,7 +42917,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Acuan pin sekitar 1,36 km garis lurus dari LRT Jatimulya. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Acuan pin sekitar 1,36 km garis lurus dari LRT Jatimulya. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-yayasan-kpjatimulya-rt003-008",
      "sourcePortal": "Pinhome",
@@ -43005,7 +42925,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.271831,
@@ -43023,7 +42943,13 @@
        "name": "Masjid Al Ikhlas Dukuh Bima",
        "km": 0.41
       }
-     ]
+     ],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Jatimulya: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-d6155160067c",
@@ -43147,7 +43073,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Acuan pin sekitar 1,09 km garis lurus dari LRT Halim. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+     "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Nominal dan periode juga terlihat di teks iklan. Stok, biaya tambahan dan penggunaan unit tetap perlu dicek. Acuan pin sekitar 1,09 km garis lurus dari LRT Halim. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-petakan-lokasi-strategis-di-pangkalan-jati-kalimalang-jakarta-timur",
      "sourcePortal": "Pinhome",
@@ -43155,7 +43081,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.241985,
@@ -43167,7 +43093,13 @@
       "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
       "checkedAt": "2026-11-26"
      },
-     "nearbyMosques": []
+     "nearbyMosques": [],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • BPBD DKI, 23 Jan 2026: Cipinang Melayu (19 RT, 30–90 cm); kecocokan dengan unit belum diketahui.",
+       "url": "https://bpbd.jakarta.go.id/index.php/berita/MFgxdUdncmZUcE14YWFwV2IvcDVYQT09/update-info-terkini-genangan-23-januari-2026-s-d-pukul-07-00-wib"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-71c49694547f",
@@ -43891,7 +43823,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Acuan pin sekitar 1,18 km garis lurus dari Masjid Nurul I'tishom. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+     "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Acuan pin sekitar 1,18 km garis lurus dari Masjid Nurul I'tishom. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-bintara-viii-no215-rt002-003",
      "sourcePortal": "Pinhome",
@@ -43899,7 +43831,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei.",
      "location": {
       "lat": -6.227005,
@@ -47720,7 +47652,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.340434,
@@ -47774,7 +47706,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.323846,
@@ -47820,7 +47752,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.83 km ke KRL Tenjo.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp9.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.83 km ke KRL Tenjo.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kana-timur-10-25",
      "sourcePortal": "pinhome",
@@ -47828,7 +47760,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.343106,
@@ -47928,7 +47860,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.49 km ke KRL Tigaraksa.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.49 km ke KRL Tigaraksa.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-dekat-stasiun-kereta-di-taman-adiyasa",
      "sourcePortal": "pinhome",
@@ -47936,7 +47868,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.328399,
@@ -47982,7 +47914,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.67 km ke KRL Tigaraksa.",
+     "note": "Cek 30 Nov: Rp500 ribu/bulan dan minimum 3 bulan (Rp1,5 juta tarif dasar) tampak di halaman. Luas bangunan 32 m². Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.67 km ke KRL Tigaraksa.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cikasungka",
      "sourcePortal": "pinhome",
@@ -47990,7 +47922,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.334813,
@@ -48019,32 +47951,32 @@
      "locationText": "Cikasungka, Solear, Kabupaten Tangerang",
      "buildingOrCluster": null,
      "rent": {
-      "amount": 700000,
+      "amount": 500000,
       "period": "monthly",
       "minimumMonths": 12,
-      "quote": "Rp700.000/bulan",
+      "quote": "Rp500.000/bulan",
       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang",
-      "pageDate": "2026-11-18"
+      "pageDate": "2026-11-27"
      },
      "bedrooms": 2,
      "sizeM2": 30.0,
      "furnished": null,
      "evidence": [
       {
-       "quote": "Rp700.000/bulan",
+       "quote": "Rp500.000/bulan",
        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang"
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.30 km ke KRL Tigaraksa.",
+     "note": "Cek 30 Nov: Halaman langsung Rp500 ribu/bulan, minimum 12 bulan, total tarif dasar Rp6 juta. Konfirmasi cara bayar/deposit dan stok. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.30 km ke KRL Tigaraksa.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang",
      "sourcePortal": "pinhome",
-     "postedOrUpdated": "2026-11-18",
+     "postedOrUpdated": "2026-11-27",
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.338335,
@@ -49336,7 +49268,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.261796,
@@ -49760,7 +49692,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.92 km ke KRL Daru.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp10.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.92 km ke KRL Daru.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-daru-1",
      "sourcePortal": "pinhome",
@@ -49768,7 +49700,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.329752,
@@ -49868,7 +49800,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.24 km ke KRL Tigaraksa.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.24 km ke KRL Tigaraksa.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-batara-parkview-cluster-amarylis",
      "sourcePortal": "pinhome",
@@ -49876,7 +49808,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-26",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.336546,
@@ -51390,7 +51322,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.298506,
@@ -51438,7 +51370,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.298506,
@@ -51486,7 +51418,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.294998,
@@ -51534,7 +51466,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-27",
+     "lastChecked": "2026-11-30",
      "locationNote": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual.",
      "location": {
       "lat": -6.293996,
@@ -53294,54 +53226,6 @@
      ]
     },
     {
-     "id": "sewa-pinhome-a05a71661882",
-     "title": "Apartemen Tambun",
-     "rentalType": "apartemen-sewa",
-     "kind": "Apartemen",
-     "area": "Bekasi",
-     "locationText": "Tambun, Tambun Selatan, Kab. Bekasi",
-     "buildingOrCluster": "Tambun",
-     "rent": {
-      "amount": 1500000,
-      "period": "yearly",
-      "minimumMonths": 12,
-      "quote": "Rp1.500.000/tahun",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 1,
-     "sizeM2": 23.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp1.500.000/tahun",
-       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.48 km ke Tambun.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.267556,
-      "lng": 107.065709,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": []
-    },
-    {
      "id": "sewa-pinhome-f281e0801030",
      "title": "Apartemen Cakung Timur",
      "rentalType": "apartemen-sewa",
@@ -53656,172 +53540,6 @@
       "checkedAt": "2026-11-29"
      },
      "nearbyMosques": []
-    },
-    {
-     "id": "sewa-pinhome-44b51f611766",
-     "title": "Apartemen Margamulya",
-     "rentalType": "apartemen-sewa",
-     "kind": "Apartemen",
-     "area": "Bekasi",
-     "locationText": "Margamulya (Marga Mulya), Bekasi Utara, Kota Bekasi",
-     "buildingOrCluster": "Margamulya",
-     "rent": {
-      "amount": 400000,
-      "period": "monthly",
-      "minimumMonths": 1,
-      "quote": "Rp400.000/bulan",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": null,
-     "sizeM2": 20.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp400.000/bulan",
-       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.22 km ke Bekasi.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.234284,
-      "lng": 106.99822,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": []
-    },
-    {
-     "id": "sewa-pinhome-b9e86f4d2c73",
-     "title": "Apartemen Cipinang Muara",
-     "rentalType": "apartemen-sewa",
-     "kind": "Apartemen",
-     "area": "Jakarta",
-     "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-     "buildingOrCluster": "Cipinang Muara",
-     "rent": {
-      "amount": 3500000,
-      "period": "yearly",
-      "minimumMonths": 12,
-      "quote": "Rp3.500.000/tahun",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 2,
-     "sizeM2": 34.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp3.500.000/tahun",
-       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.228443,
-      "lng": 106.88515,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-raya-cipinang-muara",
-       "name": "Masjid Raya Cipinang Muara",
-       "km": 0.286
-      },
-      {
-       "id": "masjid-imam-nawawi",
-       "name": "Masjid Imam Nawawi",
-       "km": 1.25
-      }
-     ]
-    },
-    {
-     "id": "sewa-pinhome-cc8ac237585c",
-     "title": "Apartemen Cipinang Muara",
-     "rentalType": "apartemen-sewa",
-     "kind": "Apartemen",
-     "area": "Jakarta",
-     "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-     "buildingOrCluster": "Cipinang Muara",
-     "rent": {
-      "amount": 4000000,
-      "period": "yearly",
-      "minimumMonths": 12,
-      "quote": "Rp4.000.000/tahun",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 2,
-     "sizeM2": 34.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp4.000.000/tahun",
-       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.228443,
-      "lng": 106.88515,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-raya-cipinang-muara",
-       "name": "Masjid Raya Cipinang Muara",
-       "km": 0.286
-      },
-      {
-       "id": "masjid-imam-nawawi",
-       "name": "Masjid Imam Nawawi",
-       "km": 1.25
-      }
-     ]
     },
     {
      "id": "sewa-pinhome-9b07cdce1751",
@@ -54583,65 +54301,6 @@
      "nearbyMosques": []
     },
     {
-     "id": "sewa-pinhome-02dd44b20922",
-     "title": "Apartemen Harapanbaru",
-     "rentalType": "apartemen-sewa",
-     "kind": "Apartemen",
-     "area": "Bekasi",
-     "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
-     "buildingOrCluster": "Harapanbaru",
-     "rent": {
-      "amount": 300000,
-      "period": "monthly",
-      "minimumMonths": 1,
-      "quote": "Rp300.000/bulan",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
-      "pageDate": "2026-02-22"
-     },
-     "bedrooms": null,
-     "sizeM2": 20.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp300.000/bulan",
-       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Bekasi.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2026-02-22",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.219848,
-      "lng": 107.020159,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-bunga-bangsa",
-       "name": "Masjid Bunga Bangsa",
-       "km": 0.882
-      },
-      {
-       "id": "masjid-miftahu-khairil-ummah",
-       "name": "Masjid Miftahu Khairil Ummah",
-       "km": 1.433
-      }
-     ]
-    },
-    {
      "id": "sewa-pinhome-0e0d1e32fa56",
      "title": "Apartemen Cipulir",
      "rentalType": "apartemen-sewa",
@@ -55107,7 +54766,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.202644,
@@ -55147,7 +54806,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.07 km ke Tambun.",
+     "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.07 km ke Tambun.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-bulak-kendar-rt010-rw003-tambun-sel",
      "sourcePortal": "pinhome",
@@ -55155,7 +54814,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.255277,
@@ -55203,7 +54862,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.241177,
@@ -55216,60 +54875,6 @@
       "checkedAt": "2026-11-29"
      },
      "nearbyMosques": []
-    },
-    {
-     "id": "sewa-pinhome-2779e43181f9",
-     "title": "Rumah sewa Kertamukti — 2 kamar",
-     "rentalType": "rumah-sewa",
-     "kind": "Rumah",
-     "area": "Bekasi",
-     "locationText": "Kertamukti (Kerta Mukti), Cibitung, Kab. Bekasi",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 1500000,
-      "period": "yearly",
-      "minimumMonths": 12,
-      "quote": "Rp1.500.000/tahun",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
-      "pageDate": "2026-10-19"
-     },
-     "bedrooms": 2,
-     "sizeM2": 27.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp1.500.000/tahun",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.44 km ke Metland Telagamurni.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2026-10-19",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.226608,
-      "lng": 107.112685,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-abu-bakr-ash-shiddiq-cibitung",
-       "name": "Masjid Abu Bakr Ash-Shiddiq Cibitung",
-       "km": 1.214
-      }
-     ]
     },
     {
      "id": "sewa-pinhome-748d2fdea5c7",
@@ -55326,65 +54931,6 @@
      ]
     },
     {
-     "id": "sewa-pinhome-260f41b4baf5",
-     "title": "Rumah sewa Klender — 2 kamar",
-     "rentalType": "rumah-sewa",
-     "kind": "Rumah",
-     "area": "Jakarta",
-     "locationText": "Klender, Duren Sawit, Kota Jakarta Timur",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 1500000,
-      "period": "yearly",
-      "minimumMonths": 12,
-      "quote": "Rp1.500.000/tahun",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 2,
-     "sizeM2": 40.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp1.500.000/tahun",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.46 km ke Klender.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.217381,
-      "lng": 106.898708,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-al-ihsan",
-       "name": "Masjid Al-Ihsan Cipinang",
-       "km": 0.613
-      },
-      {
-       "id": "masjid-istiqomah-kavling-pengadilan",
-       "name": "Masjid Istiqomah Kavling Pengadilan",
-       "km": 1.068
-      }
-     ]
-    },
-    {
      "id": "sewa-pinhome-1bae896c1631",
      "title": "Kontrakan Cipulir — 1 kamar",
      "rentalType": "kontrakan",
@@ -55418,7 +54964,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.242103,
@@ -55490,54 +55036,6 @@
        "km": 1.115
       }
      ]
-    },
-    {
-     "id": "sewa-pinhome-b9817733ea62",
-     "title": "Kontrakan Jatibening Baru — 6 kamar",
-     "rentalType": "kontrakan",
-     "kind": "Rumah",
-     "area": "Bekasi",
-     "locationText": "Jatibening Baru, Pondokgede (Pondok Gede), Kota Bekasi",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 600000,
-      "period": "monthly",
-      "minimumMonths": 1,
-      "quote": "Rp600.000/bulan",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 6,
-     "sizeM2": 15.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp600.000/bulan",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.10 km ke Cikunir 1.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.259004,
-      "lng": 106.942193,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": []
     },
     {
      "id": "sewa-pinhome-97895db00f50",
@@ -55896,7 +55394,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.26051,
@@ -55936,7 +55434,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.85 km ke Kedunggedeh.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp10.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.85 km ke Kedunggedeh.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kedungwaringin",
      "sourcePortal": "pinhome",
@@ -55944,7 +55442,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.254837,
@@ -55957,60 +55455,6 @@
       "checkedAt": "2026-11-29"
      },
      "nearbyMosques": []
-    },
-    {
-     "id": "sewa-pinhome-f93dea34487d",
-     "title": "Kontrakan Meruya Selatan — 1 kamar",
-     "rentalType": "kontrakan",
-     "kind": "Rumah",
-     "area": "Jakarta",
-     "locationText": "Meruya Selatan (Udik), Kembangan, Kota Jakarta Barat",
-     "buildingOrCluster": null,
-     "rent": {
-      "amount": 700000,
-      "period": "monthly",
-      "minimumMonths": 1,
-      "quote": "Rp700.000/bulan",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
-      "pageDate": "2025-06-11"
-     },
-     "bedrooms": 1,
-     "sizeM2": 12.0,
-     "furnished": null,
-     "evidence": [
-      {
-       "quote": "Rp700.000/bulan",
-       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan"
-      }
-     ],
-     "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.43 km garis lurus ke Masjid At Tabayyun.",
-     "nearStationsClaim": [],
-     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
-     "sourcePortal": "pinhome",
-     "postedOrUpdated": "2025-06-11",
-     "ownerType": "unknown",
-     "social": [],
-     "verdict": "partial",
-     "lastChecked": "2026-11-29",
-     "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-     "location": {
-      "lat": -6.212632,
-      "lng": 106.723189,
-      "precision": "approximate",
-      "label": "Pin perkiraan pinhome",
-      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
-      "method": "Titik portal dicocokkan dengan poligon BIG",
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
-      "checkedAt": "2026-11-29"
-     },
-     "nearbyMosques": [
-      {
-       "id": "masjid-at-tabayyun",
-       "name": "Masjid At Tabayyun",
-       "km": 0.433
-      }
-     ]
     },
     {
      "id": "sewa-pinhome-c1f528b6fd4d",
@@ -56038,7 +55482,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.76 km ke Metland Telagamurni.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp6.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.76 km ke Metland Telagamurni.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-muktiwari-2",
      "sourcePortal": "pinhome",
@@ -56046,7 +55490,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.227147,
@@ -56058,7 +55502,13 @@
       "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
       "checkedAt": "2026-11-29"
      },
-     "nearbyMosques": []
+     "nearbyMosques": [],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Muktiwari: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-07b6efd2b83b",
@@ -56086,7 +55536,7 @@
       }
      ],
      "areaHighlights": [],
-     "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Metland Telagamurni.",
+     "note": "Cek 30 Nov: Tarif dasar penuh Rp9.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Metland Telagamurni.",
      "nearStationsClaim": [],
      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-panorama-wanasari-cibitung-bekasi",
      "sourcePortal": "pinhome",
@@ -56094,7 +55544,7 @@
      "ownerType": "unknown",
      "social": [],
      "verdict": "partial",
-     "lastChecked": "2026-11-29",
+     "lastChecked": "2026-11-30",
      "locationNote": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
      "location": {
       "lat": -6.232426,
@@ -56106,7 +55556,13 @@
       "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei.",
       "checkedAt": "2026-11-29"
      },
-     "nearbyMosques": []
+     "nearbyMosques": [],
+     "review": {
+      "flood": {
+       "label": "Riwayat wilayah • Wanasari: BPBD Kab. Bekasi mencatat titik banjir pada 29 Jan 2026; cakupan unit belum diketahui.",
+       "url": "https://bekasikab.go.id/173-titik-banjir-di-16-kecamatan-pemkab-bekasi-intensifkan-penanganan-dan-bantuan"
+      }
+     }
     },
     {
      "id": "sewa-pinhome-f8d7235a9e21",
@@ -57037,7 +56493,7 @@
      "nearbyMosques": []
     }
    ],
-   "locationsCheckedAt": "2026-11-29"
+   "locationsCheckedAt": "2026-11-30"
   },
   "saleAds": {
    "checkedAt": "2026-10-31",

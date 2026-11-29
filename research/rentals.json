@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "note": "Iklan sewa publik diperiksa pada tanggal di masing-masing kartu. Keterangan fasilitas dan transit dapat berasal dari iklan atau sumber kawasan, bukan survei; cek hubungan lokasinya. Nama dan kontak pemilik tidak disimpan. Harga dan ketersediaan cepat berubah.",
   "rentals": [
     {
@@ -1098,7 +1098,8 @@
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan."
     },
     {
       "id": "sewa-jakasampurna-keluarga-kranji",
@@ -3114,7 +3115,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3314,7 +3315,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3434,7 +3435,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-05-01. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3634,48 +3635,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Deskripsi menyebut air termasuk; listrik dan iuran mengikuti ketentuan sumber. Pembaruan sumber 2026-05-04. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-grogol-6f27e03d",
-      "title": "Rumah sewa 1 kamar di Grogol",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Grogol, Limo, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 650000,
-        "period": "monthly",
-        "quote": "Rp 650 Ribu/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok",
-        "pageDate": "2025-10-11",
-        "minimumMonths": 3
-      },
-      "bedrooms": 1,
-      "sizeM2": 50.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Grogol",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 1,95 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-haji-aman-depok",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-10-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-03",
-      "note": "Pembaruan sumber 2025-10-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Deskripsi menyebut keterbatasan akses kendaraan. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Deskripsi menyebut air termasuk; listrik dan iuran mengikuti ketentuan sumber. Pembaruan sumber 2026-05-04. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-krukut-c36acdca",
@@ -3794,7 +3755,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-09-05. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3834,7 +3795,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-10-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3914,8 +3875,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Deskripsi menyebut rumah petakan dengan akses motor. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Deskripsi menyebut keterbatasan akses kendaraan. Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Deskripsi menyebut rumah petakan dengan akses motor. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-jatimelati-e43371b4",
@@ -4034,7 +3995,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -4074,48 +4035,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-sukmajaya-1c859216",
-      "title": "Rumah sewa 1 kamar di Sukmajaya",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Sukmajaya, Sukmajaya, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 900000,
-        "period": "monthly",
-        "quote": "Rp 900 Ribu/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya",
-        "pageDate": "2026-07-25",
-        "minimumMonths": 3
-      },
-      "bedrooms": 1,
-      "sizeM2": 30.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Sukmajaya",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 2,7 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-h-maan-rt-05-rw-10-no-29-sukmajaya",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-07-25",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-03",
-      "note": "Sumber memberi ketentuan penghuni pasangan/keluarga; konfirmasi kelayakan penghuni langsung ke portal. Pembaruan sumber 2026-07-25. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-bekasijaya-bekasi-jaya-51ff52a2",
@@ -4154,8 +4075,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-durenjaya-duren-jaya-a5222673",
@@ -6074,8 +5995,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-jakasetia-jaka-setia-20ba8e54",
@@ -6554,7 +6475,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -6834,8 +6755,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Sumber menyebut air dan iuran sampah termasuk; parkir mobil memakai lahan sewa terpisah. Pembaruan sumber 2025-10-19. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Sumber menyebut air dan iuran sampah termasuk; parkir mobil memakai lahan sewa terpisah. Pembaruan sumber 2025-10-19. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-jatiwaringin-72961899",
@@ -6954,7 +6875,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-09-15. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7154,7 +7075,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Luas 85 m² belum cukup jelas sebagai luas unit satu kamar, sehingga tidak dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7194,7 +7115,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-07-29. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7274,8 +7195,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-baktijaya-f118fe6e",
@@ -7314,7 +7235,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7354,7 +7275,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7394,7 +7315,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Air dari pompa bersama disebut termasuk; listrik token penghuni terpisah. Pembaruan sumber 2026-01-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7754,7 +7675,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Luas 100 m² belum cukup jelas sebagai luas unit satu kamar, sehingga tidak dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7834,8 +7755,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp7.200.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-cilendek-timur-5bb8948c",
@@ -7874,7 +7795,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7914,7 +7835,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-12-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -7994,7 +7915,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -8034,7 +7955,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2026-05-25. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -9354,7 +9275,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembayaran disebut per3bulan dengan minimum3bulan; nominal bulanan adalah pembanding paket. Luas portal40m²/deskripsi36m² berbeda sehingga belum dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -10986,7 +10907,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -12582,7 +12503,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-12-13. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -13022,7 +12943,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "note": "Luas portal 30 m² berbeda dari deskripsi 20/25 m² sehingga tidak dicantumkan. Pembaruan sumber 2025-05-07. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -13302,7 +13223,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -26697,14 +26618,14 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Penawaran Rp11 juta per tahun dengan minimum 12 bulan. Sumber menyebut hunian keluarga. Pin perkiraan dari portal, stok perlu konfirmasi.",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Penawaran Rp11 juta per tahun dengan minimum 12 bulan. Sumber menyebut hunian keluarga. Pin perkiraan dari portal, stok perlu konfirmasi.",
       "nearStationsClaim": [],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ceri-7-blok-c5-31",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2026-09-27",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-c4cba71cab62",
@@ -26774,7 +26695,7 @@
       "postedOrUpdated": "2026-11-19",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-scbd-20261126-026",
@@ -28578,7 +28499,7 @@
       "postedOrUpdated": "2025-10-29",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-1dbb3ff12c22",
@@ -28884,7 +28805,7 @@
       "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-38d1c6a6fdf5",
@@ -29326,7 +29247,7 @@
       "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-6801c4fc717d",
@@ -29796,13 +29717,13 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 1,36 km garis lurus dari LRT Jatimulya. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Acuan pin sekitar 1,36 km garis lurus dari LRT Jatimulya. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-yayasan-kpjatimulya-rt003-008",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-d6155160067c",
@@ -29898,13 +29819,13 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 1,09 km garis lurus dari LRT Halim. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Nominal dan periode juga terlihat di teks iklan. Stok, biaya tambahan dan penggunaan unit tetap perlu dicek. Acuan pin sekitar 1,09 km garis lurus dari LRT Halim. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-petakan-lokasi-strategis-di-pangkalan-jati-kalimalang-jakarta-timur",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-71c49694547f",
@@ -30374,13 +30295,13 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 1,18 km garis lurus dari Masjid Nurul I'tishom. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Cek 30 Nov: Deskripsi menyebut petak atau paviliun. Konfirmasi apakah dapur dan kamar mandi dipakai sendiri. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Acuan pin sekitar 1,18 km garis lurus dari Masjid Nurul I'tishom. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-bintara-viii-no215-rt002-003",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-30"
     },
     {
       "id": "sewa-pinhome-693666b1dd78",
@@ -32907,7 +32828,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.39 km ke KRL Daru."
     },
     {
@@ -32942,7 +32863,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.64 km ke KRL Daru."
     },
     {
@@ -32977,8 +32898,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.83 km ke KRL Tenjo."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp9.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.83 km ke KRL Tenjo."
     },
     {
       "id": "sewa-pinhome-37c06ec3bf97",
@@ -33047,8 +32968,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.49 km ke KRL Tigaraksa."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.49 km ke KRL Tigaraksa."
     },
     {
       "id": "sewa-pinhome-da2728d88e7c",
@@ -33082,8 +33003,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.67 km ke KRL Tigaraksa."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Rp500 ribu/bulan dan minimum 3 bulan (Rp1,5 juta tarif dasar) tampak di halaman. Luas bangunan 32 m². Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.67 km ke KRL Tigaraksa."
     },
     {
       "id": "sewa-pinhome-4b2909f17eeb",
@@ -33094,11 +33015,11 @@
       "locationText": "Cikasungka, Solear, Kabupaten Tangerang",
       "buildingOrCluster": null,
       "rent": {
-        "amount": 700000,
+        "amount": 500000,
         "period": "monthly",
-        "quote": "Rp700.000/bulan",
+        "quote": "Rp500.000/bulan",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang",
-        "pageDate": "2026-11-18",
+        "pageDate": "2026-11-27",
         "minimumMonths": 12
       },
       "bedrooms": 2,
@@ -33106,19 +33027,19 @@
       "furnished": null,
       "evidence": [
         {
-          "quote": "Rp700.000/bulan",
+          "quote": "Rp500.000/bulan",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang"
         }
       ],
       "nearStationsClaim": [],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puri-harmoni-cikasungka-tangerang",
       "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-11-18",
+      "postedOrUpdated": "2026-11-27",
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.30 km ke KRL Tigaraksa."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Halaman langsung Rp500 ribu/bulan, minimum 12 bulan, total tarif dasar Rp6 juta. Konfirmasi cara bayar/deposit dan stok. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.30 km ke KRL Tigaraksa."
     },
     {
       "id": "sewa-pinhome-423eb15f5696",
@@ -33968,7 +33889,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 1.67 km ke KRL Pondok Ranji."
     },
     {
@@ -34248,8 +34169,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.92 km ke KRL Daru."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp10.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.92 km ke KRL Daru."
     },
     {
       "id": "sewa-pinhome-4451964e7d45",
@@ -34318,8 +34239,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.24 km ke KRL Tigaraksa."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 2.24 km ke KRL Tigaraksa."
     },
     {
       "id": "sewa-jendela360-60aa22d01969",
@@ -35295,7 +35216,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.65 km ke TransJakarta Pasar Induk. Detail portal tidak memastikan izin pasutri, dapur pribadi/berbagi, dan seluruh biaya; konfirmasi unit utuh serta stok sebelum survei. Pin lokasi perkiraan gedung/kawasan, bukan pintu/unit."
     },
     {
@@ -35330,7 +35251,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.65 km ke TransJakarta Pasar Induk. Detail portal tidak memastikan izin pasutri, dapur pribadi/berbagi, dan seluruh biaya; konfirmasi unit utuh serta stok sebelum survei. Pin lokasi perkiraan gedung/kawasan, bukan pintu/unit."
     },
     {
@@ -35365,7 +35286,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.43 km ke TransJakarta Pinang Ranti. Detail portal tidak memastikan izin pasutri, dapur pribadi/berbagi, dan seluruh biaya; konfirmasi unit utuh serta stok sebelum survei. Pin lokasi perkiraan gedung/kawasan, bukan pintu/unit."
     },
     {
@@ -35400,7 +35321,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "note": "Harga dan status aktif pada detail portal; konfirmasi ketersediaan, pembayaran, deposit, biaya lain dan lokasi sebelum survei. Jarak garis lurus sekitar 0.32 km ke TransJakarta Pinang Ranti. Detail portal tidak memastikan izin pasutri, dapur pribadi/berbagi, dan seluruh biaya; konfirmasi unit utuh serta stok sebelum survei. Pin lokasi perkiraan gedung/kawasan, bukan pintu/unit."
     },
     {
@@ -36574,41 +36495,6 @@
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.05 km ke Bekasi."
     },
     {
-      "id": "sewa-pinhome-a05a71661882",
-      "title": "Apartemen Tambun",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Bekasi",
-      "locationText": "Tambun, Tambun Selatan, Kab. Bekasi",
-      "buildingOrCluster": "Tambun",
-      "rent": {
-        "amount": 1500000,
-        "period": "yearly",
-        "quote": "Rp1.500.000/tahun",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 1,
-      "sizeM2": 23.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp1.500.000/tahun",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.48 km ke Tambun."
-    },
-    {
       "id": "sewa-pinhome-f281e0801030",
       "title": "Apartemen Cakung Timur",
       "rentalType": "apartemen-sewa",
@@ -36817,111 +36703,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-29",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
-    },
-    {
-      "id": "sewa-pinhome-44b51f611766",
-      "title": "Apartemen Margamulya",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Bekasi",
-      "locationText": "Margamulya (Marga Mulya), Bekasi Utara, Kota Bekasi",
-      "buildingOrCluster": "Margamulya",
-      "rent": {
-        "amount": 400000,
-        "period": "monthly",
-        "quote": "Rp400.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": null,
-      "sizeM2": 20.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp400.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.22 km ke Bekasi."
-    },
-    {
-      "id": "sewa-pinhome-b9e86f4d2c73",
-      "title": "Apartemen Cipinang Muara",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Cipinang Muara",
-      "rent": {
-        "amount": 3500000,
-        "period": "yearly",
-        "quote": "Rp3.500.000/tahun",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 34.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp3.500.000/tahun",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim."
-    },
-    {
-      "id": "sewa-pinhome-cc8ac237585c",
-      "title": "Apartemen Cipinang Muara",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Cipinang Muara",
-      "rent": {
-        "amount": 4000000,
-        "period": "yearly",
-        "quote": "Rp4.000.000/tahun",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 34.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp4.000.000/tahun",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim."
     },
     {
       "id": "sewa-pinhome-9b07cdce1751",
@@ -37449,41 +37230,6 @@
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
-      "id": "sewa-pinhome-02dd44b20922",
-      "title": "Apartemen Harapanbaru",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Bekasi",
-      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
-      "buildingOrCluster": "Harapanbaru",
-      "rent": {
-        "amount": 300000,
-        "period": "monthly",
-        "quote": "Rp300.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
-        "pageDate": "2026-02-22",
-        "minimumMonths": 1
-      },
-      "bedrooms": null,
-      "sizeM2": 20.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp300.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-02-22",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Bekasi."
-    },
-    {
       "id": "sewa-pinhome-0e0d1e32fa56",
       "title": "Apartemen Cipulir",
       "rentalType": "apartemen-sewa",
@@ -37830,7 +37576,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.45 km ke Buaran."
     },
     {
@@ -37865,8 +37611,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.07 km ke Tambun."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.07 km ke Tambun."
     },
     {
       "id": "sewa-pinhome-e74fbe91c0f1",
@@ -37900,43 +37646,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.93 km ke Kranji."
-    },
-    {
-      "id": "sewa-pinhome-2779e43181f9",
-      "title": "Rumah sewa Kertamukti — 2 kamar",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Kertamukti (Kerta Mukti), Cibitung, Kab. Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1500000,
-        "period": "yearly",
-        "quote": "Rp1.500.000/tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
-        "pageDate": "2026-10-19",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 27.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp1.500.000/tahun",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-10-19",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.44 km ke Metland Telagamurni."
     },
     {
       "id": "sewa-pinhome-748d2fdea5c7",
@@ -37974,41 +37685,6 @@
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.67 km ke Bojonggede."
     },
     {
-      "id": "sewa-pinhome-260f41b4baf5",
-      "title": "Rumah sewa Klender — 2 kamar",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Klender, Duren Sawit, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1500000,
-        "period": "yearly",
-        "quote": "Rp1.500.000/tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 40.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp1.500.000/tahun",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.46 km ke Klender."
-    },
-    {
       "id": "sewa-pinhome-1bae896c1631",
       "title": "Kontrakan Cipulir — 1 kamar",
       "rentalType": "kontrakan",
@@ -38040,7 +37716,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
@@ -38077,41 +37753,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-29",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.83 km garis lurus ke Masjid Al Hasanah Bintaro."
-    },
-    {
-      "id": "sewa-pinhome-b9817733ea62",
-      "title": "Kontrakan Jatibening Baru — 6 kamar",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Jatibening Baru, Pondokgede (Pondok Gede), Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 600000,
-        "period": "monthly",
-        "quote": "Rp600.000/bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 6,
-      "sizeM2": 15.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp600.000/bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.10 km ke Cikunir 1."
     },
     {
       "id": "sewa-pinhome-97895db00f50",
@@ -38355,7 +37996,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.22 km ke Tambun."
     },
     {
@@ -38390,43 +38031,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.85 km ke Kedunggedeh."
-    },
-    {
-      "id": "sewa-pinhome-f93dea34487d",
-      "title": "Kontrakan Meruya Selatan — 1 kamar",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Meruya Selatan (Udik), Kembangan, Kota Jakarta Barat",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 700000,
-        "period": "monthly",
-        "quote": "Rp700.000/bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 12.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp700.000/bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.43 km garis lurus ke Masjid At Tabayyun."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp10.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.85 km ke Kedunggedeh."
     },
     {
       "id": "sewa-pinhome-c1f528b6fd4d",
@@ -38460,8 +38066,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.76 km ke Metland Telagamurni."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp6.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.76 km ke Metland Telagamurni."
     },
     {
       "id": "sewa-pinhome-07b6efd2b83b",
@@ -38495,8 +38101,8 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Metland Telagamurni."
+      "lastChecked": "2026-11-30",
+      "note": "Cek 30 Nov: Tarif dasar penuh Rp9.000.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Metland Telagamurni."
     },
     {
       "id": "sewa-pinhome-f8d7235a9e21",
