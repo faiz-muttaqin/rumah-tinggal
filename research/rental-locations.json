@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-27",
+  "checkedAt": "2026-11-29",
   "note": "Kurasi titik publik seluruh sewa. Pin perkiraan portal dibedakan dari titik gedung/kompleks; posisi unit tidak dijamin. Centroid administratif ditolak. Lokasi belum terbukti tetap di daftar tanpa pin. Harga dan stok tetap memakai tanggal cek iklan masing-masing.",
   "items": [
     {
@@ -287,23 +287,6 @@
       "note": "Titik gedung/kawasan apartemen; tower dan posisi unit tidak dipastikan.",
       "evidence": {
         "sha256": "e84f53a381690e68ebc743c845811a45ee98018c09ea263e515241db162a505c",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude / longitude; bukan popular_destinations"
-      }
-    },
-    {
-      "rentalId": "sewa-taman-melati-margonda-2br-tower-a-low-floor",
-      "location": {
-        "lat": -6.360354,
-        "lng": 106.832472,
-        "precision": "building",
-        "label": "Taman Melati Margonda",
-        "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMC005",
-        "method": "Titik apartemen pada rincian unit Jendela360",
-        "checkedAt": "2026-11-02"
-      },
-      "note": "Titik gedung/kawasan apartemen; tower dan posisi unit tidak dipastikan.",
-      "evidence": {
-        "sha256": "02175ff64a589e9a99ea70cd9fea7daae495ff550051c07540d66ac71fe2f260",
         "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude / longitude; bukan popular_destinations"
       }
     },
@@ -1169,23 +1152,6 @@
       "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
       "evidence": {
         "sha256": "371bc1a290ebccc3965e4a6c13704d167ffcc4e34135f0fc1fd8103d7a57d00f",
-        "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari titik administratif; harga/periode/status/minimum dari unit yang sama"
-      }
-    },
-    {
-      "rentalId": "sewa-pinhome-cipinang-muara-4c38ddfc",
-      "location": {
-        "lat": -6.217643,
-        "lng": 106.891595,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-mulia-jaya-gang-z",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "58336ae38698789ff4bd05b74a26dc0b2256be111f4923aead5ad24aaf27ad27",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari titik administratif; harga/periode/status/minimum dari unit yang sama"
       }
     },
@@ -14458,6 +14424,1293 @@
         "checkedAt": "2026-11-27"
       },
       "note": "Titik perkiraan portal. Jarak garis lurus ke titik acuan KRL Jatinegara sekitar 1,272 km; Pinhome menampilkan 1,38 km. Bukan jarak atau rute berjalan kaki."
+    },
+    {
+      "rentalId": "sewa-jendela360-e820a56d853f",
+      "location": {
+        "lat": -6.3035,
+        "lng": 106.79524,
+        "precision": "building",
+        "label": "Pin perkiraan jendela360",
+        "url": "https://jendela360.com/sewa-apartemen-aspen-peak-admiralty-apartment/ADMA003",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-ad3507fc7bbd",
+      "location": {
+        "lat": -6.2705,
+        "lng": 106.7059,
+        "precision": "building",
+        "label": "Pin perkiraan jendela360",
+        "url": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMA077",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-32fe9a613a44",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Pin perkiraan jendela360",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA115",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-e575db2883d8",
+      "location": {
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "building",
+        "label": "Pin perkiraan jendela360",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC169",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-a42e072105b4",
+      "location": {
+        "lat": -6.1792,
+        "lng": 106.7917,
+        "precision": "building",
+        "label": "Pin perkiraan jendela360",
+        "url": "https://jendela360.com/sewa-apartemen-taman-anggrek-residence/TRSA010",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-1c5f17930ff7",
+      "location": {
+        "lat": -6.267586,
+        "lng": 106.92516,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-bekasi-kost-campur-eksklusif-kost-groen-jatiwaringin-tipe-g-pondok-gede-bekasi-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-2f8f611cddd8",
+      "location": {
+        "lat": -6.565061,
+        "lng": 106.854145,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-bogor-kost-campur-eksklusif-kost-20088-tipe-a-babakan-madang-bogor",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-9ef456e3bbe8",
+      "location": {
+        "lat": -6.561305,
+        "lng": 106.856414,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-bogor-kost-campur-murah-rumah-kontrakan-pak-syamsudin-babakan-madang-bogor",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-08b4f4e9d7f6",
+      "location": {
+        "lat": -6.376843,
+        "lng": 106.806302,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-ayu-tipe-ac-water-heater-beji-depok-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-dd8961567def",
+      "location": {
+        "lat": -6.415991,
+        "lng": 106.843059,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-cluster-setu-baru-tipe-vvip-sukma-jaya-depok-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-2f1b47baaa7b",
+      "location": {
+        "lat": -6.405431,
+        "lng": 106.843377,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-depok-nestree-tipe-premium-sukma-jaya-depok-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-f481c62fefac",
+      "location": {
+        "lat": -6.151332,
+        "lng": 106.820353,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-baru-17-tipe-mezzanine-taman-sari-jakarta-barat",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-85b946df1e66",
+      "location": {
+        "lat": -6.202088,
+        "lng": 106.76909,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-dian-marince-tipe-c-kebon-jeruk-jakarta-barat",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-b487597eaec8",
+      "location": {
+        "lat": -6.182897,
+        "lng": 106.782914,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-menteng-grogol-petamburan-jakarta-barat",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-7c4b2f83f725",
+      "location": {
+        "lat": -6.219167,
+        "lng": 106.731496,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-merah-putih-joglo-standard-kembangan-jakarta-barat-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-47bb60395eee",
+      "location": {
+        "lat": -6.218319,
+        "lng": 106.824912,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-anggrek-nuzula-setiabudi-jakarta-selatan",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-f1905e70d92b",
+      "location": {
+        "lat": -6.285495,
+        "lng": 106.827865,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-gevano-jatipadang-pasar-minggu-jakarta-selatan",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-d999894f81ba",
+      "location": {
+        "lat": -6.564036,
+        "lng": 106.855108,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kabupaten-bogor-kost-campur-eksklusif-kost-0088-citaringul-sentul-city-tipe-a-babakan-madang-bogor-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-c3a4bbdc1732",
+      "location": {
+        "lat": -6.36164,
+        "lng": 106.783716,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-eksklusif-kost-ibu-windy-limo-depok-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-8a2f417ac168",
+      "location": {
+        "lat": -6.378081,
+        "lng": 106.771962,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-murah-kost-babeh-toha-limo-depok",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-005b81ecacf8",
+      "location": {
+        "lat": -6.231111,
+        "lng": 106.736691,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-eksklusif-rumah-kontrakan-kreo-larangan-tangerang-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-4e46d1ce2d6f",
+      "location": {
+        "lat": -6.22736,
+        "lng": 106.682821,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-kost-andre-graha-raya-tipe-b-pinang-tangerang",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-mamikos-e5e690eb4f8e",
+      "location": {
+        "lat": -6.23704,
+        "lng": 106.737954,
+        "precision": "approximate",
+        "label": "Pin perkiraan mamikos",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-rumah-kontrakan-cipadu-kreo-larangan-tangerang",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-8d0ae4289063",
+      "location": {
+        "lat": -6.228577,
+        "lng": 106.853118,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apartemen-bassura-city-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-37c008f72ea3",
+      "location": {
+        "lat": -6.226424,
+        "lng": 106.85842,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apt-bassura-city-di-apartemen-bassura-city",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-789b00bf6471",
+      "location": {
+        "lat": -6.209755,
+        "lng": 107.02398,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-20m-di-apartemen-metropolitan-park",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-a05a71661882",
+      "location": {
+        "lat": -6.267556,
+        "lng": 107.065709,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f281e0801030",
+      "location": {
+        "lat": -6.180601,
+        "lng": 106.959816,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-cleon-park-furnish-jakarta-garden-city-di-cleon-park",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-53ded6eea441",
+      "location": {
+        "lat": -6.229052,
+        "lng": 106.888827,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-41",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-5a8744ea5c77",
+      "location": {
+        "lat": -6.229052,
+        "lng": 106.888827,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-53",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-4a9212b6689b",
+      "location": {
+        "lat": -6.311164,
+        "lng": 106.924198,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-grand-dhika-city-jatiwarna",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-3a8f95d12d23",
+      "location": {
+        "lat": -6.251603,
+        "lng": 106.861263,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-16",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-99f9d474acde",
+      "location": {
+        "lat": -6.236459,
+        "lng": 106.769158,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-pakubuwono-terrace-tower-utara",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-44b51f611766",
+      "location": {
+        "lat": -6.234284,
+        "lng": 106.99822,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b9e86f4d2c73",
+      "location": {
+        "lat": -6.228443,
+        "lng": 106.88515,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-cc8ac237585c",
+      "location": {
+        "lat": -6.228443,
+        "lng": 106.88515,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-9b07cdce1751",
+      "location": {
+        "lat": -6.229052,
+        "lng": 106.888827,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-41",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-3266c380ceb2",
+      "location": {
+        "lat": -6.17686,
+        "lng": 106.954376,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-dc9b394f5c36",
+      "location": {
+        "lat": -6.17686,
+        "lng": 106.954376,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-apartemen",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-5c095a9e1999",
+      "location": {
+        "lat": -6.375287,
+        "lng": 106.901607,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harjamukti",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-71cfb439f1d2",
+      "location": {
+        "lat": -6.253251,
+        "lng": 106.952346,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-jatibening",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-287c7a679a1d",
+      "location": {
+        "lat": -6.251574,
+        "lng": 106.861384,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-19",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-0954b4f16bba",
+      "location": {
+        "lat": -6.251781,
+        "lng": 106.861914,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-6",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-775841f0d381",
+      "location": {
+        "lat": -6.236041,
+        "lng": 106.769051,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sewa-unit-apartemen-tipe-studio-full-furnish",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-733906062f50",
+      "location": {
+        "lat": -6.176796,
+        "lng": 106.879011,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-semi-furnish-lantai-37",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-a2575da32b61",
+      "location": {
+        "lat": -6.176796,
+        "lng": 106.879011,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-unfurnish-view-pacuan-kuda",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-7642ac5b44ab",
+      "location": {
+        "lat": -6.375202,
+        "lng": 106.903018,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-ce42c9b23649",
+      "location": {
+        "lat": -6.374984,
+        "lng": 106.903123,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-3",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-347e6a7e03bb",
+      "location": {
+        "lat": -6.375676,
+        "lng": 106.902184,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-6",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-3116f8103619",
+      "location": {
+        "lat": -6.374846,
+        "lng": 106.902107,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-tower-aurora",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-615dacaba809",
+      "location": {
+        "lat": -6.375274,
+        "lng": 106.901607,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnished-di-transpark-cibubur-di-apartment-transpark-cibubur",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-02dd44b20922",
+      "location": {
+        "lat": -6.219848,
+        "lng": 107.020159,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-0e0d1e32fa56",
+      "location": {
+        "lat": -6.237299,
+        "lng": 106.768966,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-full-furnished-siap-huni-di-apartemen-pakubuwono-terrace-1",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-df44275fee32",
+      "location": {
+        "lat": -6.23735,
+        "lng": 106.767786,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-siap-huni-di-apartemen-pakubuwono-terrace",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-ab34fff18f8c",
+      "location": {
+        "lat": -6.237275,
+        "lng": 106.769115,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-type-studio-full-furnished-di-apartemen-pakubuwono-terrace",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-ad83aee6c46e",
+      "location": {
+        "lat": -6.176699,
+        "lng": 106.954591,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-full-furnished-siap-huni-di-apartemen-cleon-park-jakarta-garden-city",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-44d31c7ec6be",
+      "location": {
+        "lat": -6.237174,
+        "lng": 106.769349,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-harga-murah-di-pakubuwono-terrace",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e89cc70c02af",
+      "location": {
+        "lat": -6.375729,
+        "lng": 106.901996,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-type-studio-di-transpark-cibubur",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-eb9fed076da9",
+      "location": {
+        "lat": -6.176699,
+        "lng": 106.954591,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-apart-cleon-park-jakarta-garden-city-di-cleo-park",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e377d4474bd4",
+      "location": {
+        "lat": -6.251893,
+        "lng": 106.905209,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1-lantai-2kt-75m-di-jalan-waru-pangkalan-jati-v-no-27-c",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-da42ac32c644",
+      "location": {
+        "lat": -6.190949,
+        "lng": 107.003592,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-siap-huni-di-scg",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f501df35ed7f",
+      "location": {
+        "lat": -6.202644,
+        "lng": 106.921663,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gang-hj-fatimah",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-40deb0cdc137",
+      "location": {
+        "lat": -6.255277,
+        "lng": 107.064917,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-bulak-kendar-rt010-rw003-tambun-sel",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e74fbe91c0f1",
+      "location": {
+        "lat": -6.241177,
+        "lng": 106.974987,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-cendana-xix-a",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-2779e43181f9",
+      "location": {
+        "lat": -6.226608,
+        "lng": 107.112685,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-748d2fdea5c7",
+      "location": {
+        "lat": -6.489954,
+        "lng": 106.819003,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kp-pajeleran-sukahati",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-260f41b4baf5",
+      "location": {
+        "lat": -6.217381,
+        "lng": 106.898708,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-1bae896c1631",
+      "location": {
+        "lat": -6.242103,
+        "lng": 106.769383,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-al-mubarok-3",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b2926ad831b1",
+      "location": {
+        "lat": -6.263297,
+        "lng": 106.72657,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-ceger-raya",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b9817733ea62",
+      "location": {
+        "lat": -6.259004,
+        "lng": 106.942193,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-97895db00f50",
+      "location": {
+        "lat": -6.181538,
+        "lng": 106.863564,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-letj-soeprapto-gg-ajid-rt02-01-cemput",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-ee623b362f83",
+      "location": {
+        "lat": -6.259843,
+        "lng": 106.9726,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-mandar-blok-dd-5-no-2-pondok-pekayon",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-9a78601688d0",
+      "location": {
+        "lat": -6.269682,
+        "lng": 106.7289,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-outer-bintaro-sektor-5",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-d78123280305",
+      "location": {
+        "lat": -6.247502,
+        "lng": 106.853414,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-pengadegan-utara-ii-no-29-a-kalibata",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-3f30bdedfef8",
+      "location": {
+        "lat": -6.260733,
+        "lng": 106.723391,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-permai-barat-raya",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-4bb53027a2af",
+      "location": {
+        "lat": -6.226518,
+        "lng": 107.006255,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-perjuangan-bundaran-smb",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b1cf7bdf3416",
+      "location": {
+        "lat": -6.26051,
+        "lng": 107.055784,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-madrasah-pink-03",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f1baef9a159c",
+      "location": {
+        "lat": -6.254837,
+        "lng": 107.268291,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kedungwaringin",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f93dea34487d",
+      "location": {
+        "lat": -6.212632,
+        "lng": 106.723189,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-c1f528b6fd4d",
+      "location": {
+        "lat": -6.227147,
+        "lng": 107.09622,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-muktiwari-2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-07b6efd2b83b",
+      "location": {
+        "lat": -6.232426,
+        "lng": 107.101441,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-panorama-wanasari-cibitung-bekasi",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f8d7235a9e21",
+      "location": {
+        "lat": -6.267935,
+        "lng": 106.728648,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puyuh",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-51dc01d6a1e1",
+      "location": {
+        "lat": -6.215928,
+        "lng": 107.018963,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-dua-lantai-5-menit-dari-sumarecon-bekasi-di-perumahan-duta-harapan-blok-b2",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-1a281afaecfa",
+      "location": {
+        "lat": -6.323741,
+        "lng": 106.800308,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-hanya-10-menit-ke-pondok-labu-jaksel-di-jl-h-dahlan-no-182-pangkalan-jati-baru-cinere",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-2466426b388f",
+      "location": {
+        "lat": -6.170126,
+        "lng": 106.663027,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kampung-poris-plawat-di-hasyim-ashari",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-4ade0dadd402",
+      "location": {
+        "lat": -6.231262,
+        "lng": 106.959849,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kemang-pratama-bekasi-rihat-di-bintara",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-bddf648a213b",
+      "location": {
+        "lat": -6.383876,
+        "lng": 106.787963,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-siap-pakai-harga-terbaik-jarang-ada-di-jalan-raya-villa-santika",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-rukita-225182e3457c",
+      "location": {
+        "lat": -6.387491,
+        "lng": 106.838111,
+        "precision": "building",
+        "label": "Pin perkiraan rukita",
+        "url": "https://www.rukita.co/place/jerman-residence-depok",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-rukita-04ee104eafe6",
+      "location": {
+        "lat": -6.208264,
+        "lng": 106.827294,
+        "precision": "building",
+        "label": "Pin perkiraan rukita",
+        "url": "https://www.rukita.co/place/pelangi-house-setiabudi",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-rukita-fa61801fc991",
+      "location": {
+        "lat": -6.201378,
+        "lng": 106.824459,
+        "precision": "building",
+        "label": "Pin perkiraan rukita",
+        "url": "https://www.rukita.co/place/rukita-juana-house-menteng",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-rukita-4d6030272770",
+      "location": {
+        "lat": -6.21822,
+        "lng": 106.794909,
+        "precision": "building",
+        "label": "Pin perkiraan rukita",
+        "url": "https://www.rukita.co/place/senayan-house",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-rukita-33c7b8991ea3",
+      "location": {
+        "lat": -6.227475,
+        "lng": 106.914815,
+        "precision": "building",
+        "label": "Pin perkiraan rukita",
+        "url": "https://www.rukita.co/place/swadaya-duren-sawit",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-08423c4ce9c6",
+      "location": {
+        "lat": -6.229139,
+        "lng": 107.10077,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-renov-di-permata-nusa-indah-cibitung-blok-g12-no6",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-fbbc1a790ef0",
+      "location": {
+        "lat": -6.251275,
+        "lng": 107.087477,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-bekasi-regency-1",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-237306281c6b",
+      "location": {
+        "lat": -6.256069,
+        "lng": 107.073202,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pandan-kompas-tambun",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-3bab8adc8460",
+      "location": {
+        "lat": -6.228571,
+        "lng": 107.101015,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-raya-kali-cbl",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-2c66567b1901",
+      "location": {
+        "lat": -6.251275,
+        "lng": 107.087477,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-alam-pesona-wanajay",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-89172d1a5f56",
+      "location": {
+        "lat": -6.23096,
+        "lng": 107.091976,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-villa-wanasari",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b6684f454128",
+      "location": {
+        "lat": -6.236042,
+        "lng": 107.097882,
+        "precision": "approximate",
+        "label": "Pin perkiraan pinhome",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-taman-wanasari-indah",
+        "method": "Titik portal dicocokkan dengan poligon BIG",
+        "checkedAt": "2026-11-29"
+      },
+      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
     }
   ]
 }

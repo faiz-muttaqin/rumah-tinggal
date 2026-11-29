@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27",
+  "checkedAt": "2026-11-29",
   "note": "Iklan sewa publik diperiksa pada tanggal di masing-masing kartu. Keterangan fasilitas dan transit dapat berasal dari iklan atau sumber kawasan, bukan survei; cek hubungan lokasinya. Nama dan kontak pemilik tidak disimpan. Harga dan ketersediaan cepat berubah.",
   "rentals": [
     {
@@ -182,14 +182,19 @@
       "rent": {
         "amount": 1500000,
         "period": "monthly",
-        "quote": "Rp 1,5 Juta/Bulan",
+        "quote": "Rp1.500.000/bulan",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-sukadamai-1",
-        "pageDate": "2026-10-30"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 6
       },
       "bedrooms": 2,
       "sizeM2": 45,
       "furnished": "unfurnished",
       "evidence": [
+        {
+          "quote": "Rp1.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-sukadamai-1"
+        },
         {
           "quote": "New, Kontrakan rumah di masjid Al Baidho Lubang Buaya Jakarta Timur",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-sukadamai-1"
@@ -204,11 +209,11 @@
       ],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-sukadamai-1",
       "sourcePortal": "pinhome",
-      "postedOrUpdated": "2024-12-16",
+      "postedOrUpdated": "2025-06-11",
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-rumah-5-kt-di-kompleks-taman-buaran-indah-klender",
@@ -260,14 +265,19 @@
       "rent": {
         "amount": 1600000,
         "period": "monthly",
-        "quote": "Rp 1,6 Juta/Bulan",
+        "quote": "Rp1.600.000/bulan",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlkomp-kebersihan-rt-17-09-no295-ciracas",
-        "pageDate": "2026-10-30"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 3
       },
       "bedrooms": 2,
       "sizeM2": 60,
       "furnished": "unfurnished",
       "evidence": [
+        {
+          "quote": "Rp1.600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlkomp-kebersihan-rt-17-09-no295-ciracas"
+        },
         {
           "quote": "Dekat dgn Mesjid, Toserba, Minimarket, Warung sembako & sayuran segar",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlkomp-kebersihan-rt-17-09-no295-ciracas"
@@ -291,11 +301,11 @@
       ],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlkomp-kebersihan-rt-17-09-no295-ciracas",
       "sourcePortal": "pinhome",
-      "postedOrUpdated": "2024-06-11",
+      "postedOrUpdated": "2025-06-11",
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-rumah-kontrakan-2-kt-rambutan-5-menit-ke-masjid",
@@ -308,14 +318,19 @@
       "rent": {
         "amount": 25000000,
         "period": "yearly",
-        "quote": "Rp 25 Juta/Tahun",
+        "quote": "Rp25.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-pasar-rebo-di-jlgudang-air-rt002-001-no-50-jaktim",
-        "pageDate": "2026-10-30"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
       },
       "bedrooms": 2,
       "sizeM2": 80,
       "furnished": "unfurnished",
       "evidence": [
+        {
+          "quote": "Rp25.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-pasar-rebo-di-jlgudang-air-rt002-001-no-50-jaktim"
+        },
         {
           "quote": "- 5 menit dari Masjid Terdekat.",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-pasar-rebo-di-jlgudang-air-rt002-001-no-50-jaktim"
@@ -324,11 +339,11 @@
       "nearStationsClaim": [],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kontrakan-pasar-rebo-di-jlgudang-air-rt002-001-no-50-jaktim",
       "sourcePortal": "pinhome",
-      "postedOrUpdated": "2024-04-25",
+      "postedOrUpdated": "2025-06-11",
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-apartemen-sentra-timur-residence-2-kt-pulo-gebang",
@@ -417,14 +432,19 @@
       "rent": {
         "amount": 40000000,
         "period": "yearly",
-        "quote": "Rp 40 Juta/Tahun",
+        "quote": "Rp40.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-posisi-hok-di-cilangkap",
-        "pageDate": "2026-10-30"
+        "pageDate": "2024-07-04",
+        "minimumMonths": 12
       },
       "bedrooms": 3,
       "sizeM2": 72,
       "furnished": "unfurnished",
       "evidence": [
+        {
+          "quote": "Rp40.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-posisi-hok-di-cilangkap"
+        },
         {
           "quote": "Mesjid Hijau Nurul Iman Cilangkap",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-posisi-hok-di-cilangkap"
@@ -439,11 +459,11 @@
       ],
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-posisi-hok-di-cilangkap",
       "sourcePortal": "pinhome",
-      "postedOrUpdated": "2024-07-03",
+      "postedOrUpdated": "2024-07-04",
       "ownerType": "agent",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-rumah-2-lantai-3-kt-cluster-shinano-jakarta-garden-city",
@@ -718,7 +738,7 @@
       "ownerType": "agent",
       "social": [],
       "verdict": "confirmed",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-margonda-residence-1br-low-floor-mushola-di-kawasan",
@@ -759,54 +779,7 @@
       "ownerType": "individual",
       "social": [],
       "verdict": "confirmed",
-      "lastChecked": "2026-10-30"
-    },
-    {
-      "id": "sewa-taman-melati-margonda-2br-tower-a-low-floor",
-      "title": "Taman Melati Margonda 2BR Tower A low floor",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Depok",
-      "locationText": "Pondok Cina, Beji, Kota Depok",
-      "buildingOrCluster": "Taman Melati Margonda",
-      "rent": {
-        "amount": 45450000,
-        "period": "yearly",
-        "quote": "Bayar Langsung 12 Bulan Rp 45,450,000 Setara Rp 3,790,000 / bulan",
-        "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMC005",
-        "pageDate": "2026-10-30"
-      },
-      "bedrooms": 2,
-      "sizeM2": 47,
-      "furnished": "full",
-      "evidence": [
-        {
-          "quote": "Masjid Al Khairatul Islam Tempat Ibadah 1 KM",
-          "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment"
-        },
-        {
-          "quote": "unit apartemen 2 Bedroom fully furnished yang sempurna bagi ekspatriat dengan keluarga kecil",
-          "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMC005"
-        },
-        {
-          "quote": "Dua kamar tidur yang tersedia sangat ideal untuk anak-anak",
-          "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMC005"
-        }
-      ],
-      "nearStationsClaim": [
-        {
-          "station": "Universitas Indonesia (KRL)",
-          "quote": "hanya selangkah dari Universitas Indonesia dan Stasiun KRL Universitas Indonesia",
-          "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment"
-        }
-      ],
-      "listingUrl": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMC005",
-      "sourcePortal": "jendela360",
-      "postedOrUpdated": null,
-      "ownerType": "agent",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-apartemen-medina-karawaci-unit-2br",
@@ -1100,14 +1073,19 @@
       "rent": {
         "amount": 10500000,
         "period": "yearly",
-        "quote": "Rp 10,5 Juta/Tahun",
+        "quote": "Rp10.500.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cileungsi-kidul-1",
-        "pageDate": "2025-06-11"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
       },
       "bedrooms": 1,
       "sizeM2": 40,
       "furnished": null,
       "evidence": [
+        {
+          "quote": "Rp10.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cileungsi-kidul-1"
+        },
         {
           "quote": "Fasum terdekat ada masjid, sekolahan, pasar cileungsi, mall metland cileungsi",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cileungsi-kidul-1"
@@ -1120,7 +1098,7 @@
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-30"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-jakasampurna-keluarga-kranji",
@@ -1340,16 +1318,21 @@
       "locationText": "Cawang, Kramat Jati, Jakarta Timur",
       "buildingOrCluster": "Menara Cawang",
       "rent": {
-        "amount": 35000000,
-        "period": "yearly",
-        "quote": "Rp 35 Juta/Tahun",
+        "amount": 2000000,
+        "period": "monthly",
+        "quote": "Rp2.000.000/bulan",
         "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartmen-menara-cawang",
-        "pageDate": null
+        "pageDate": "2026-10-24",
+        "minimumMonths": 6
       },
       "bedrooms": 2,
       "sizeM2": 33,
       "furnished": "full",
       "evidence": [
+        {
+          "quote": "Rp2.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartmen-menara-cawang"
+        },
         {
           "quote": "Dekat Halte Busway, Rumah Sakit, Masjid, Gereja",
           "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartmen-menara-cawang"
@@ -1366,11 +1349,11 @@
       "note": "Kepala iklan Rp35 juta/tahun dan minimum 12 bulan, tetapi deskripsi menyebut Rp30 juta/tahun; konfirmasi harga. Service charge, listrik dan air di luar sewa. Portal menaksir LRT 0,99 km, bukan jarak jalan.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartmen-menara-cawang",
       "sourcePortal": "Pinhome",
-      "postedOrUpdated": null,
+      "postedOrUpdated": "2026-10-24",
       "ownerType": "individual",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-31"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-sentra-timur-studio-cakung",
@@ -1470,14 +1453,19 @@
       "rent": {
         "amount": 43000000,
         "period": "yearly",
-        "quote": "Rp 43 Juta/Tahun",
+        "quote": "Rp43.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-semi-furnished-dalam-cluster-komplek-green-park-di-jatimelati",
-        "pageDate": null
+        "pageDate": "2025-08-23",
+        "minimumMonths": 12
       },
       "bedrooms": 2,
       "sizeM2": 100,
       "furnished": "semi",
       "evidence": [
+        {
+          "quote": "Rp43.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-semi-furnished-dalam-cluster-komplek-green-park-di-jatimelati"
+        },
         {
           "quote": "SMP Islam Terpadu Iqro",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-semi-furnished-dalam-cluster-komplek-green-park-di-jatimelati"
@@ -1501,11 +1489,11 @@
       "note": "Minimum sewa 12 bulan. Halaman masih menawarkan unit saat dicek; stok belum dikonfirmasi. Nama sekolah berasal dari fasilitas sekitar portal; angka jaraknya belum diverifikasi. Hubungan masjid hanya satu kawasan, bukan hasil pengukuran dari unit.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-semi-furnished-dalam-cluster-komplek-green-park-di-jatimelati",
       "sourcePortal": "Pinhome",
-      "postedOrUpdated": null,
+      "postedOrUpdated": "2025-08-23",
       "ownerType": "agent",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-31"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-ihrish-greenpark60",
@@ -1518,14 +1506,19 @@
       "rent": {
         "amount": 60000000,
         "period": "yearly",
-        "quote": "Rp 60 Juta/Tahun",
+        "quote": "Rp60.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-2-lantai-di-perumahan-green-park-jatimelati-di-jatimelati",
-        "pageDate": null
+        "pageDate": "2024-10-03",
+        "minimumMonths": 12
       },
       "bedrooms": 4,
       "sizeM2": 220,
       "furnished": "semi",
       "evidence": [
+        {
+          "quote": "Rp60.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-2-lantai-di-perumahan-green-park-jatimelati-di-jatimelati"
+        },
         {
           "quote": "SMP Islam Terpadu Iqro",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-2-lantai-di-perumahan-green-park-jatimelati-di-jatimelati"
@@ -1549,11 +1542,11 @@
       "note": "Minimum sewa 12 bulan. Halaman masih menawarkan unit saat dicek; stok belum dikonfirmasi. Nama sekolah berasal dari fasilitas sekitar portal; angka jaraknya belum diverifikasi. Hubungan masjid hanya satu kawasan, bukan hasil pengukuran dari unit.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-2-lantai-di-perumahan-green-park-jatimelati-di-jatimelati",
       "sourcePortal": "Pinhome",
-      "postedOrUpdated": null,
+      "postedOrUpdated": "2024-10-03",
       "ownerType": "agent",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-31"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-ihrish-greenpark75",
@@ -1566,14 +1559,19 @@
       "rent": {
         "amount": 75000000,
         "period": "yearly",
-        "quote": "Rp 75 Juta/Tahun",
+        "quote": "Rp75.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-mewah-di-green-park-kota-bekasi-dekat-pintu-tol-di-jatimelati",
-        "pageDate": null
+        "pageDate": "2025-03-27",
+        "minimumMonths": 12
       },
       "bedrooms": 4,
       "sizeM2": 170,
       "furnished": "semi",
       "evidence": [
+        {
+          "quote": "Rp75.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-mewah-di-green-park-kota-bekasi-dekat-pintu-tol-di-jatimelati"
+        },
         {
           "quote": "SMP Islam Terpadu Iqro",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-mewah-di-green-park-kota-bekasi-dekat-pintu-tol-di-jatimelati"
@@ -1597,11 +1595,11 @@
       "note": "Minimum sewa 12 bulan. Halaman masih menawarkan unit saat dicek; stok belum dikonfirmasi. Nama sekolah berasal dari fasilitas sekitar portal; angka jaraknya belum diverifikasi. Hubungan masjid hanya satu kawasan, bukan hasil pengukuran dari unit.",
       "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-mewah-di-green-park-kota-bekasi-dekat-pintu-tol-di-jatimelati",
       "sourcePortal": "Pinhome",
-      "postedOrUpdated": null,
+      "postedOrUpdated": "2025-03-27",
       "ownerType": "agent",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-10-31"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-ihrish-dutakranji-28",
@@ -1718,14 +1716,19 @@
       "rent": {
         "amount": 35000000,
         "period": "yearly",
-        "quote": "Rp 35 Juta/Tahun",
+        "quote": "Rp35.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur",
-        "pageDate": "2025-06-11"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
       },
       "bedrooms": 2,
       "sizeM2": 60,
       "furnished": "unfurnished",
       "evidence": [
+        {
+          "quote": "Rp35.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur"
+        },
         {
           "quote": "Pulo Sirih Timur",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur"
@@ -1738,7 +1741,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-02",
+      "lastChecked": "2026-11-29",
       "note": "Dicantumkan karena titik portal berada sekitar 0.36 km garis lurus dari Masjid Al Furqan Grand Galaxy City dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2025-06-11; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
     },
     {
@@ -1752,14 +1755,19 @@
       "rent": {
         "amount": 7000000,
         "period": "monthly",
-        "quote": "Rp 7 Juta/Bulan",
+        "quote": "Rp7.000.000/bulan",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-galaxy-raya",
-        "pageDate": "2025-06-11"
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
       },
       "bedrooms": 3,
       "sizeM2": 99,
       "furnished": "full",
       "evidence": [
+        {
+          "quote": "Rp7.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-galaxy-raya"
+        },
         {
           "quote": "Grand Galaxy Bekasi",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-galaxy-raya"
@@ -1772,7 +1780,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-02",
+      "lastChecked": "2026-11-29",
       "note": "Dicantumkan karena titik portal berada sekitar 0.85 km garis lurus dari Masjid Al Furqan Grand Galaxy City dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2025-06-11; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
     },
     {
@@ -1877,7 +1885,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-02",
+      "lastChecked": "2026-11-29",
       "note": "Sekitar 1.08 km garis lurus dari acuan portal ke Masjid Muadz Bin Jabal (Ihrish). Pembaruan iklan 2025-06-11; harga diperiksa 2 November 2026. Stok belum dikonfirmasi langsung. Luas bangunan memakai spesifikasi 54 m², bukan angka 60 m² pada judul."
     },
     {
@@ -1912,7 +1920,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-02",
+      "lastChecked": "2026-11-29",
       "note": "Sekitar 0.55 km garis lurus dari acuan portal ke Masjid Muadz Bin Jabal (Ihrish). Pembaruan iklan 2025-06-11; harga diperiksa 2 November 2026. Stok belum dikonfirmasi langsung."
     },
     {
@@ -2146,7 +2154,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Paket ini untuk 12 bulan. Pilihan lain pada sumber: 6 bulan Rp 45.390.000 (total kontrak). Biaya layanan, deposit, dan komponen lain mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -2186,7 +2194,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Paket ini untuk 12 bulan. Pilihan lain pada sumber: 3 bulan Rp 24.920.000, 6 bulan Rp 46.420.000 (total kontrak). Biaya layanan, deposit, dan komponen lain mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -2226,7 +2234,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Paket ini untuk 12 bulan. Pilihan lain pada sumber: 6 bulan Rp 61.200.000 (total kontrak). Biaya layanan, deposit, dan komponen lain mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -2546,7 +2554,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Luas unit belum dipastikan; angka luas agregat pada portal tidak digunakan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -2706,7 +2714,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -2950,46 +2958,6 @@
       "note": "Pembaruan sumber 2026-06-25. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-cipinang-muara-4c38ddfc",
-      "title": "Rumah sewa 1 kamar di Cipinang Muara",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 870000,
-        "period": "monthly",
-        "quote": "Rp 870 Ribu/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-mulia-jaya-gang-z",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 70.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Cipinang Muara",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-mulia-jaya-gang-z"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-mulia-jaya-gang-z"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-mulia-jaya-gang-z",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-03",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-cipinang-muara-88fcdab0",
       "title": "Rumah sewa 1 kamar di Cipinang Muara",
       "rentalType": "rumah-sewa",
@@ -3026,7 +2994,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Luas tiap unit belum dipastikan dari spesifikasi portal. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3186,7 +3154,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -3986,7 +3954,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -4186,7 +4154,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -5346,7 +5314,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Sumber menyebut deposit Rp 3 juta dan IPL termasuk; konfirmasi komponen kontrak. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -5426,7 +5394,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -6066,7 +6034,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -6386,7 +6354,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Paket ini untuk 12 bulan. Pilihan lain: 6 bulan Rp 58.350.000 (total kontrak). Deposit dan biaya layanan mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -8506,7 +8474,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-03",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-02-17. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -13054,7 +13022,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-29",
       "note": "Luas portal 30 m² berbeda dari deskripsi 20/25 m² sehingga tidak dicantumkan. Pembaruan sumber 2025-05-07. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -13929,7 +13897,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-29",
       "note": "Portal menandai pasutri dan anak diizinkan; konfirmasi kebijakan serta biaya penghuni tambahan. Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung.",
       "residentGender": {
         "value": "mixed",
@@ -14307,15 +14275,19 @@
       "rent": {
         "amount": 85000000,
         "period": "yearly",
-        "quote": "Rp 85 Juta/Tahun",
+        "quote": "Rp85.000.000/tahun",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-di-cluster-jatinegara-di-cluster-jatinegara",
         "pageDate": "2025-02-07",
-        "minimumMonths": 24
+        "minimumMonths": 12
       },
       "bedrooms": null,
       "sizeM2": 135.0,
       "furnished": null,
       "evidence": [
+        {
+          "quote": "Rp85.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-di-cluster-jatinegara-di-cluster-jatinegara"
+        },
         {
           "quote": "Bali Mester",
           "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-bagus-di-cluster-jatinegara-di-cluster-jatinegara"
@@ -14333,7 +14305,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-29",
       "note": "Minimum 2 tahun mengikuti deskripsi walaupun label portal menyebut 12 bulan. Kamar 3+1 tidak disimpulkan sebagai 4 kamar utama sehingga jumlah tidak dicantumkan. Pembaruan sumber 2025-02-07. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -16014,7 +15986,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-05",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-04-06. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -16089,7 +16061,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-05",
+      "lastChecked": "2026-11-29",
       "note": "Portal menandai pasutri dan anak diizinkan; konfirmasi kebijakan serta biaya penghuni tambahan. Pembaruan sumber 2025-05-26. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung.",
       "residentGender": {
         "value": "mixed",
@@ -17333,7 +17305,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-01-24. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -17733,7 +17705,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-03-03. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -17937,7 +17909,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-05",
+      "lastChecked": "2026-11-29",
       "note": "Deskripsi menyebut studio; angka portal 1 kamar tidak dipakai sebagai satu kamar tidur terpisah. Luas 27 m² dan sewa Rp 37 juta/tahun cocok antarfield. Pembaruan sumber 2025-04-24. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -19221,7 +19193,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Jumlah kamar tidak dicantumkan: portal 7, deskripsi 7+1 tanpa pemisahan kamar utama dan tambahan yang jelas. Luas portal 300 m², deskripsi menyebut sekitar 300-an m². Pembaruan sumber 2025-04-08. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -19341,7 +19313,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Deskripsi menyebut studio, sehingga satu kamar tidur terpisah tidak diasumsikan. Harga disebut termasuk IPL. Portal menulis Jakasetia; pin publik menjadi acuan perkiraan Grand Icon Caman. Pembaruan sumber 2025-05-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -19501,7 +19473,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Jumlah kamar tidak dicantumkan: portal 3, deskripsi 3+1 tanpa membedakan kamar utama dan tambahan. Pembaruan sumber 2025-01-06. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -20101,7 +20073,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Pembaruan sumber 2025-05-23. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -21051,7 +21023,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Putra, 1 orang; pasutri, anak dan penghuni tambahan tidak diperbolehkan. Tipe A ditandai tersedia. Tarif dasar Rp1.350.000/bulan; tampilan promo Rp1.200.000 bergantung syarat tanggal/periode. Wi-Fi termasuk, listrik terpisah, deposit Rp200.000. Ukuran 6 m² belum termasuk kamar mandi. Tanggal pembaruan tidak ditampilkan; stok, promo dan total biaya perlu konfirmasi."
     },
     {
@@ -21094,7 +21066,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Regular Queen B ditandai tersedia; Rp2.368.000/bulan untuk 1 orang, maks. 2 dengan biaya tambahan. Pasutri boleh; anak minimal 4 tahun dan berbayar. Bukan bukti izin 2 dewasa + 1 anak. Wi-Fi, air, laundry dan cleaning termasuk; listrik terpisah. Deposit Rp500.000. Tanggal pembaruan tidak ditampilkan; stok dan total biaya perlu konfirmasi."
     },
     {
@@ -21289,7 +21261,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Regular Queen A ditandai tersedia; Rp2.268.000/bulan untuk 1 orang, maks. 2 dengan biaya tambahan. Pasutri boleh; anak minimal 4 tahun dan berbayar. Bukan bukti izin 2 dewasa + 1 anak. Wi-Fi, air, laundry dan cleaning termasuk; listrik terpisah. Deposit Rp500.000. Promo pelunasan awal tidak dijadikan harga bulanan. Tanggal pembaruan tidak ditampilkan; stok dan total biaya perlu konfirmasi."
     },
     {
@@ -21454,7 +21426,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Regular Queen A ditandai tersedia; tarif untuk 1 orang, maks. 2 dengan biaya tambahan. Pasutri boleh; anak minimal 4 tahun dan berbayar. Bukan bukti izin 2 dewasa + 1 anak. Wi-Fi, air, laundry dan cleaning termasuk; listrik terpisah. Deposit 50% sewa bulanan. Tanggal pembaruan penawaran tidak ditampilkan; stok dan biaya akhir perlu konfirmasi."
     },
     {
@@ -23049,7 +23021,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-07",
+      "lastChecked": "2026-11-29",
       "note": "Compact Single A - Non AC; tarif untuk 1 orang, maks. 1 orang pada tipe ini. Jenis penghuni perlu konfirmasi. Aturan properti: pasutri belum diketahui izinnya. Aturan properti: anak tidak boleh. Aturan properti tidak mengubah kapasitas tipe. Bukan bukti izin 2 dewasa + 1 anak; biaya penghuni tambahan dan minimum kontrak perlu konfirmasi. Tanggal pembaruan tidak ditampilkan. Stok, tanggal masuk, deposit dan biaya akhir perlu konfirmasi."
     },
     {
@@ -23732,7 +23704,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-10",
+      "lastChecked": "2026-11-29",
       "note": "Pasutri diizinkan, anak tidak menurut aturan portal. Deskripsi: 1 rumah/1 kamar dengan AC dan kamar mandi; dapat dikontrakkan. Tarif Rp2 juta/bulan; opsi 6 bulan Rp10,8 juta atau 12 bulan Rp20 juta. Minimum 1 bulan. Biaya untuk dua orang, kapasitas, stok, deposit dan tagihan perlu konfirmasi. Pin perkiraan sekitar 1,417 km dari Masjid Al Adhim, garis lurus, bukan rute jalan. Pembaruan sumber 2025-07-21; harga portal diperiksa 2026-11-10.",
       "residentGender": {
         "value": "mixed",
@@ -23775,7 +23747,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-29",
       "note": "Deskripsi menawarkan kontrakan 4 sekat/ruangan dan menyebut cocok untuk pasutri. Aturan portal mengizinkan pasutri dan anak. Harga Rp1,5 juta/bulan; biaya untuk dua orang, minimum kontrak dan stok perlu konfirmasi. Portal mencantumkan 3×3 m untuk tipe kamar; luas total dan jumlah kamar tidur belum pasti. Pin perkiraan 755 m dari Al Hikmah DDN 2 dan 1,017 km dari Al Adhim, garis lurus. Pembaruan sumber 2025-10-23. Deposit dan tagihan perlu konfirmasi."
     },
     {
@@ -24406,7 +24378,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-17",
+      "lastChecked": "2026-11-29",
       "note": "Portal mengizinkan pasutri. Tarif dasar Rp700 ribu/bulan; harga untuk berdua, kapasitas, deposit, tagihan dan stok perlu konfirmasi. Minimum sewa tidak ditampilkan. Sumber berlabel kos tetapi deskripsi menyebut kontrakan; bagian hunian yang disewa perlu dipastikan. Kamar 4×5 m menurut portal. Acuan KRL Bekasi Timur 3,253 km garis lurus; cadangan, bukan rute berjalan.",
       "residentGender": {
         "value": "mixed",
@@ -24558,7 +24530,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-11-29",
       "note": "Tipe Studio Queen D mengizinkan maksimal dua penghuni dan aturan properti mengizinkan pasutri. Tarif dasar untuk satu orang. Kartu kamar menyebut biaya tambahan untuk penghuni kedua. Konfirmasi harga akhir berdua, minimum sewa dan syarat diskon. Acuan ke KRL Jayakarta 628 m garis lurus."
     },
     {
@@ -24889,7 +24861,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-11-29",
       "note": "Kamar 3 × 6 m menurut portal. Pasutri diizinkan dan anak tidak. Deskripsi menyebut parkir mobil tidak tersedia. Konfirmasi kapasitas, biaya untuk berdua, deposit dan minimum sewa. Acuan ke KRL Depok Baru 1,478 km garis lurus.",
       "residentGender": {
         "value": "mixed",
@@ -25181,7 +25153,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-11-29",
       "note": "Aturan portal mengizinkan pasutri. Tarif tampil Rp2 juta per bulan dengan minimum sewa satu tahun menurut deskripsi. Portal juga mencantumkan tarif paket tahunan Rp25 juta. Iklan di kanal kos menyebut kontrakan. Konfirmasi bagian yang disewa, cara bayar dan biaya berdua. Acuan ke KRL Bojonggede 1,870 km garis lurus.",
       "residentGender": {
         "value": "mixed",
@@ -25295,7 +25267,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-11-29",
       "note": "Kamar 3 × 4 m menurut portal. Pasutri diizinkan dan tombol pengajuan tersedia saat dicek. Pembaruan iklan tercatat April 2024. Konfirmasi stok, minimum sewa, kapasitas dan biaya untuk dua orang. Acuan ke KRL Depok Baru 2,194 km garis lurus.",
       "residentGender": {
         "value": "mixed",
@@ -25949,7 +25921,7 @@
       "ownerType": "unknown",
       "social": [],
       "verdict": "partial",
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-11-29",
       "note": "Portal mencantumkan izin pasutri tanpa anak dan tombol pengajuan aktif. Tanggal pembaruan iklan tercatat Januari 2021. Cek stok aktual, tarif berdua, minimum sewa, ruang memasak dan biaya lain.",
       "residentGender": {
         "value": "mixed",
@@ -27546,7 +27518,7 @@
       "postedOrUpdated": "2024-03-15",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-11-29"
     },
     {
       "id": "sewa-pinhome-642d8a0fa267",
@@ -27805,7 +27777,7 @@
       "postedOrUpdated": "2025-02-03",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -27881,7 +27853,7 @@
       "postedOrUpdated": "2025-07-18",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -31179,7 +31151,7 @@
       "postedOrUpdated": "2024-02-20",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -31218,7 +31190,7 @@
       "postedOrUpdated": "2024-02-25",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -31256,7 +31228,7 @@
       "postedOrUpdated": "2023-12-15",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -31295,7 +31267,7 @@
       "postedOrUpdated": "2025-09-23",
       "ownerType": "unknown",
       "verdict": "partial",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-11-29",
       "residentGender": {
         "value": "mixed",
         "checkedAt": "2026-11-26"
@@ -35633,6 +35605,3523 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Halaman Pinhome masih menampilkan Ajukan Sewa saat dicek 2026-11-27; stok belum dikonfirmasi. Rp3,083 jt/bln untuk 12 bulan (Rp37 jt); opsi 3 bln Rp14 jt, 6 bln Rp23 jt; deposit Rp3 jt, booking Rp2 jt perlu dikonfirmasi. Ukuran konflik: spesifikasi 34 m², deskripsi 48 m²; tampil 34 m². Pin kompleks perkiraan; KRL Jatinegara 1,272 km garis lurus. Izin pasutri/dapur privat tidak disebut. Curanmor Kost 88 di alamat lain dalam kelurahan yang sama; berita tanpa koordinat, bukan kejadian di unit."
+    },
+    {
+      "id": "sewa-jendela360-e820a56d853f",
+      "title": "Apartemen The Aspen Peak Residence",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Fatmawati, Jakarta Selatan",
+      "buildingOrCluster": "The Aspen Peak Residence",
+      "rent": {
+        "amount": 2400000,
+        "period": "monthly",
+        "quote": "Rp2.400.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-aspen-peak-admiralty-apartment/ADMA003",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.400.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-aspen-peak-admiralty-apartment/ADMA003"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-aspen-peak-admiralty-apartment/ADMA003",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.86 km ke Tanjung Barat."
+    },
+    {
+      "id": "sewa-jendela360-ad3507fc7bbd",
+      "title": "Apartemen Emerald Bintaro Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Bintaro, Tangerang Selatan",
+      "buildingOrCluster": "Emerald Bintaro Apartment",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMA077",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMA077"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMA077",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 1.00 km garis lurus ke Masjid Ash Shaff."
+    },
+    {
+      "id": "sewa-jendela360-32fe9a613a44",
+      "title": "Apartemen Grand Kamala Lagoon Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Pekayon, Bekasi",
+      "buildingOrCluster": "Grand Kamala Lagoon Apartment",
+      "rent": {
+        "amount": 2400000,
+        "period": "monthly",
+        "quote": "Rp2.400.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA115",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 29.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.400.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA115"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA115",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.34 km ke Bekasi Barat."
+    },
+    {
+      "id": "sewa-jendela360-e575db2883d8",
+      "title": "Apartemen Pakubuwono Terrace",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
+      "rent": {
+        "amount": 50200000,
+        "period": "yearly",
+        "quote": "Rp50.200.000/tahun",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC169",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 38.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp50.200.000/tahun",
+          "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC169"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC169",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-jendela360-a42e072105b4",
+      "title": "Apartemen Taman Anggrek Residence",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Tanjung Duren, Jakarta Barat",
+      "buildingOrCluster": "Taman Anggrek Residence",
+      "rent": {
+        "amount": 58580000,
+        "period": "yearly",
+        "quote": "Rp58.580.000/tahun",
+        "url": "https://jendela360.com/sewa-apartemen-taman-anggrek-residence/TRSA010",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 12
+      },
+      "bedrooms": 0,
+      "sizeM2": 26.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp58.580.000/tahun",
+          "url": "https://jendela360.com/sewa-apartemen-taman-anggrek-residence/TRSA010"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-taman-anggrek-residence/TRSA010",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.92 km ke Grogol."
+    },
+    {
+      "id": "sewa-mamikos-1c5f17930ff7",
+      "title": "Kos pasutri Jatiwaringin",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Pondok Gede, Bekasi",
+      "buildingOrCluster": "Jatiwaringin",
+      "rent": {
+        "amount": 2300000,
+        "period": "monthly",
+        "quote": "Rp2.300.000/bulan",
+        "url": "https://mamikos.com/room/kost-bekasi-kost-campur-eksklusif-kost-groen-jatiwaringin-tipe-g-pondok-gede-bekasi-2",
+        "pageDate": "2026-10-26"
+      },
+      "bedrooms": 1,
+      "sizeM2": 18.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.300.000/bulan",
+          "url": "https://mamikos.com/room/kost-bekasi-kost-campur-eksklusif-kost-groen-jatiwaringin-tipe-g-pondok-gede-bekasi-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-bekasi-kost-campur-eksklusif-kost-groen-jatiwaringin-tipe-g-pondok-gede-bekasi-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-26",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 1.14 km ke Jatibening Baru.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-2f8f611cddd8",
+      "title": "Kos pasutri Citaringgul",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Bogor",
+      "locationText": "Babakan Madang, Bogor",
+      "buildingOrCluster": "Citaringgul",
+      "rent": {
+        "amount": 1000000,
+        "period": "monthly",
+        "quote": "Rp1.000.000/bulan",
+        "url": "https://mamikos.com/room/kost-bogor-kost-campur-eksklusif-kost-20088-tipe-a-babakan-madang-bogor",
+        "pageDate": "2026-10-26"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.000.000/bulan",
+          "url": "https://mamikos.com/room/kost-bogor-kost-campur-eksklusif-kost-20088-tipe-a-babakan-madang-bogor"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-bogor-kost-campur-eksklusif-kost-20088-tipe-a-babakan-madang-bogor",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-26",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 0.23 km garis lurus ke Masjid Istiqomah IKEA Sentul City.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-9ef456e3bbe8",
+      "title": "Kos pasutri Citaringgul",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Bogor",
+      "locationText": "Babakan Madang, Bogor",
+      "buildingOrCluster": "Citaringgul",
+      "rent": {
+        "amount": 900000,
+        "period": "monthly",
+        "quote": "Rp900.000/bulan",
+        "url": "https://mamikos.com/room/kost-bogor-kost-campur-murah-rumah-kontrakan-pak-syamsudin-babakan-madang-bogor",
+        "pageDate": "2026-11-23"
+      },
+      "bedrooms": 1,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp900.000/bulan",
+          "url": "https://mamikos.com/room/kost-bogor-kost-campur-murah-rumah-kontrakan-pak-syamsudin-babakan-madang-bogor"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-bogor-kost-campur-murah-rumah-kontrakan-pak-syamsudin-babakan-madang-bogor",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-23",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 0.62 km garis lurus ke Masjid Istiqomah IKEA Sentul City.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-08b4f4e9d7f6",
+      "title": "Kos pasutri Tanah Baru",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Beji, Depok",
+      "buildingOrCluster": "Tanah Baru",
+      "rent": {
+        "amount": 1000000,
+        "period": "monthly",
+        "quote": "Rp1.000.000/bulan",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-ayu-tipe-ac-water-heater-beji-depok-2",
+        "pageDate": "2026-11-17"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.000.000/bulan",
+          "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-ayu-tipe-ac-water-heater-beji-depok-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-ayu-tipe-ac-water-heater-beji-depok-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-17",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 2.32 km ke Depok Baru.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-dd8961567def",
+      "title": "Kos pasutri Sukmajaya",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Sukma Jaya, Depok",
+      "buildingOrCluster": "Sukmajaya",
+      "rent": {
+        "amount": 1300000,
+        "period": "monthly",
+        "quote": "Rp1.300.000/bulan",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-cluster-setu-baru-tipe-vvip-sukma-jaya-depok-2",
+        "pageDate": "2026-10-25"
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.300.000/bulan",
+          "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-cluster-setu-baru-tipe-vvip-sukma-jaya-depok-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-cluster-setu-baru-tipe-vvip-sukma-jaya-depok-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-25",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 3.13 km ke Depok.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-2f1b47baaa7b",
+      "title": "Kos pasutri Sukmajaya",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Sukma Jaya, Depok",
+      "buildingOrCluster": "Sukmajaya",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-depok-nestree-tipe-premium-sukma-jaya-depok-2",
+        "pageDate": "2026-11-16"
+      },
+      "bedrooms": 1,
+      "sizeM2": 16.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-depok-nestree-tipe-premium-sukma-jaya-depok-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-depok-kost-campur-eksklusif-kost-depok-nestree-tipe-premium-sukma-jaya-depok-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-16",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 2.88 km ke Depok Baru.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-f481c62fefac",
+      "title": "Kos pasutri Maphar",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Taman Sari, Jakarta Barat",
+      "buildingOrCluster": "Maphar",
+      "rent": {
+        "amount": 1700000,
+        "period": "monthly",
+        "quote": "Rp1.700.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-baru-17-tipe-mezzanine-taman-sari-jakarta-barat",
+        "pageDate": "2026-11-23",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.700.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-baru-17-tipe-mezzanine-taman-sari-jakarta-barat"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-baru-17-tipe-mezzanine-taman-sari-jakarta-barat",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-23",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 3.60 km ke Grogol.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-85b946df1e66",
+      "title": "Kos pasutri Kebon Jeruk",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Kebon Jeruk, Jakarta Barat",
+      "buildingOrCluster": "Kebon Jeruk",
+      "rent": {
+        "amount": 1700000,
+        "period": "monthly",
+        "quote": "Rp1.700.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-dian-marince-tipe-c-kebon-jeruk-jakarta-barat",
+        "pageDate": "2023-09-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.700.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-dian-marince-tipe-c-kebon-jeruk-jakarta-barat"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-dian-marince-tipe-c-kebon-jeruk-jakarta-barat",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2023-09-29",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 4.55 km ke Pesing.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-b487597eaec8",
+      "title": "Kos pasutri Tanjung Duren Utara",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Grogol Petamburan, Jakarta Barat",
+      "buildingOrCluster": "Tanjung Duren Utara",
+      "rent": {
+        "amount": 1900000,
+        "period": "monthly",
+        "quote": "Rp1.900.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-menteng-grogol-petamburan-jakarta-barat",
+        "pageDate": "2026-10-18",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.900.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-menteng-grogol-petamburan-jakarta-barat"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-menteng-grogol-petamburan-jakarta-barat",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-18",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 2.43 km ke Grogol.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-7c4b2f83f725",
+      "title": "Kos pasutri Joglo",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Kembangan, Jakarta Barat",
+      "buildingOrCluster": "Joglo",
+      "rent": {
+        "amount": 2200000,
+        "period": "monthly",
+        "quote": "Rp2.200.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-merah-putih-joglo-standard-kembangan-jakarta-barat-2",
+        "pageDate": "2026-11-05"
+      },
+      "bedrooms": 1,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.200.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-merah-putih-joglo-standard-kembangan-jakarta-barat-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-barat-kost-campur-eksklusif-kost-merah-putih-joglo-standard-kembangan-jakarta-barat-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 1.18 km garis lurus ke Masjid At Tabayyun.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-47bb60395eee",
+      "title": "Kos pasutri Karet Kuningan",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Setiabudi, Jakarta Selatan",
+      "buildingOrCluster": "Karet Kuningan",
+      "rent": {
+        "amount": 2300000,
+        "period": "monthly",
+        "quote": "Rp2.300.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-anggrek-nuzula-setiabudi-jakarta-selatan",
+        "pageDate": "2026-11-05"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.300.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-anggrek-nuzula-setiabudi-jakarta-selatan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-anggrek-nuzula-setiabudi-jakarta-selatan",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 1.78 km ke Sudirman.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-f1905e70d92b",
+      "title": "Kos pasutri Jati Padang",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Pasar Minggu, Jakarta Selatan",
+      "buildingOrCluster": "Jati Padang",
+      "rent": {
+        "amount": 2700000,
+        "period": "monthly",
+        "quote": "Rp2.700.000/bulan",
+        "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-gevano-jatipadang-pasar-minggu-jakarta-selatan",
+        "pageDate": "2026-07-24"
+      },
+      "bedrooms": 1,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.700.000/bulan",
+          "url": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-gevano-jatipadang-pasar-minggu-jakarta-selatan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-jakarta-selatan-kost-campur-eksklusif-kost-gevano-jatipadang-pasar-minggu-jakarta-selatan",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-07-24",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Jarak garis lurus 1.89 km ke Pasar Minggu.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-d999894f81ba",
+      "title": "Kos pasutri Citaringgul",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Bogor",
+      "locationText": "Babakan Madang, Kabupaten Bogor",
+      "buildingOrCluster": "Citaringgul",
+      "rent": {
+        "amount": 1000000,
+        "period": "monthly",
+        "quote": "Rp1.000.000/bulan",
+        "url": "https://mamikos.com/room/kost-kabupaten-bogor-kost-campur-eksklusif-kost-0088-citaringul-sentul-city-tipe-a-babakan-madang-bogor-2",
+        "pageDate": "2026-10-11"
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.000.000/bulan",
+          "url": "https://mamikos.com/room/kost-kabupaten-bogor-kost-campur-eksklusif-kost-0088-citaringul-sentul-city-tipe-a-babakan-madang-bogor-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kabupaten-bogor-kost-campur-eksklusif-kost-0088-citaringul-sentul-city-tipe-a-babakan-madang-bogor-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 0.31 km garis lurus ke Masjid Istiqomah IKEA Sentul City.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-c3a4bbdc1732",
+      "title": "Kos pasutri Limo",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Limo, Kota Depok",
+      "buildingOrCluster": "Limo",
+      "rent": {
+        "amount": 1300000,
+        "period": "monthly",
+        "quote": "Rp1.300.000/bulan",
+        "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-eksklusif-kost-ibu-windy-limo-depok-2",
+        "pageDate": "2025-07-12"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.300.000/bulan",
+          "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-eksklusif-kost-ibu-windy-limo-depok-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kota-depok-kost-campur-eksklusif-kost-ibu-windy-limo-depok-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2025-07-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 1.45 km garis lurus ke Masjid Al Muhajirin Wal Anshar.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-8a2f417ac168",
+      "title": "Kos pasutri Meruyung",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Limo, Kota Depok",
+      "buildingOrCluster": "Meruyung",
+      "rent": {
+        "amount": 1000000,
+        "period": "monthly",
+        "quote": "Rp1.000.000/bulan",
+        "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-murah-kost-babeh-toha-limo-depok",
+        "pageDate": "2026-01-14"
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.000.000/bulan",
+          "url": "https://mamikos.com/room/kost-kota-depok-kost-campur-murah-kost-babeh-toha-limo-depok"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kota-depok-kost-campur-murah-kost-babeh-toha-limo-depok",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-01-14",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 0.22 km garis lurus ke Masjid As Sunnah Meruyung.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-005b81ecacf8",
+      "title": "Kos pasutri Kreo",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Kecamatan Larangan, Kota Tangerang",
+      "buildingOrCluster": "Kreo",
+      "rent": {
+        "amount": 1200000,
+        "period": "monthly",
+        "quote": "Rp1.200.000/bulan",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-eksklusif-rumah-kontrakan-kreo-larangan-tangerang-2",
+        "pageDate": "2026-02-10",
+        "minimumMonths": 6
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.200.000/bulan",
+          "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-eksklusif-rumah-kontrakan-kreo-larangan-tangerang-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-eksklusif-rumah-kontrakan-kreo-larangan-tangerang-2",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-02-10",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-4e46d1ce2d6f",
+      "title": "Kos pasutri Kunciran Indah",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Pinang, Kota Tangerang",
+      "buildingOrCluster": "Kunciran Indah",
+      "rent": {
+        "amount": 650000,
+        "period": "monthly",
+        "quote": "Rp650.000/bulan",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-kost-andre-graha-raya-tipe-b-pinang-tangerang",
+        "pageDate": "2026-11-18"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp650.000/bulan",
+          "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-kost-andre-graha-raya-tipe-b-pinang-tangerang"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-kost-andre-graha-raya-tipe-b-pinang-tangerang",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-11-18",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Sekitar 0.19 km garis lurus ke Masjid An Naba'.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-mamikos-e5e690eb4f8e",
+      "title": "Kos pasutri Cipadu",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Larangan, Kota Tangerang",
+      "buildingOrCluster": "Cipadu",
+      "rent": {
+        "amount": 900000,
+        "period": "monthly",
+        "quote": "Rp900.000/bulan",
+        "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-rumah-kontrakan-cipadu-kreo-larangan-tangerang",
+        "pageDate": "2026-10-07"
+      },
+      "bedrooms": 1,
+      "sizeM2": 24.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp900.000/bulan",
+          "url": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-rumah-kontrakan-cipadu-kreo-larangan-tangerang"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://mamikos.com/room/kost-kota-tangerang-kost-campur-murah-rumah-kontrakan-cipadu-kreo-larangan-tangerang",
+      "sourcePortal": "mamikos",
+      "postedOrUpdated": "2026-10-07",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya.",
+      "residentGender": {
+        "value": "mixed",
+        "checkedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "sewa-pinhome-8d0ae4289063",
+      "title": "Apartemen Tebet Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Tebet Timur, Tebet, Kota Jakarta Selatan",
+      "buildingOrCluster": "Tebet Timur",
+      "rent": {
+        "amount": 3166666,
+        "period": "monthly",
+        "quote": "Rp3.166.666/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apartemen-bassura-city-2",
+        "pageDate": "2026-06-19",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.166.666/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apartemen-bassura-city-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apartemen-bassura-city-2",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-06-19",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.67 km ke Cawang."
+    },
+    {
+      "id": "sewa-pinhome-37c008f72ea3",
+      "title": "Apartemen Tebet Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Tebet Timur, Tebet, Kota Jakarta Selatan",
+      "buildingOrCluster": "Tebet Timur",
+      "rent": {
+        "amount": 4333333,
+        "period": "monthly",
+        "quote": "Rp4.333.333/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apt-bassura-city-di-apartemen-bassura-city",
+        "pageDate": "2026-07-30",
+        "minimumMonths": 6
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.333.333/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apt-bassura-city-di-apartemen-bassura-city"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apt-bassura-city-di-apartemen-bassura-city",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-07-30",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.55 km ke Matraman."
+    },
+    {
+      "id": "sewa-pinhome-789b00bf6471",
+      "title": "Apartemen Harapanbaru",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": "Harapanbaru",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-20m-di-apartemen-metropolitan-park",
+        "pageDate": "2026-07-23",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-20m-di-apartemen-metropolitan-park"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-20m-di-apartemen-metropolitan-park",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-07-23",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.05 km ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-a05a71661882",
+      "title": "Apartemen Tambun",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Tambun, Tambun Selatan, Kab. Bekasi",
+      "buildingOrCluster": "Tambun",
+      "rent": {
+        "amount": 1500000,
+        "period": "yearly",
+        "quote": "Rp1.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 23.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-23m-di-mardhika-park-tambun-bekasi",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.48 km ke Tambun."
+    },
+    {
+      "id": "sewa-pinhome-f281e0801030",
+      "title": "Apartemen Cakung Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": "Cakung Timur",
+      "rent": {
+        "amount": 55000000,
+        "period": "yearly",
+        "quote": "Rp55.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-cleon-park-furnish-jakarta-garden-city-di-cleon-park",
+        "pageDate": "2026-03-16",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 32.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp55.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-cleon-park-furnish-jakarta-garden-city-di-cleon-park"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-cleon-park-furnish-jakarta-garden-city-di-cleon-park",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-03-16",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-53ded6eea441",
+      "title": "Apartemen Cipinang Muara",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
+      "buildingOrCluster": "Cipinang Muara",
+      "rent": {
+        "amount": 22000000,
+        "period": "yearly",
+        "quote": "Rp22.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-41",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp22.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-41"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-41",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-5a8744ea5c77",
+      "title": "Apartemen Cipinang Muara",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
+      "buildingOrCluster": "Cipinang Muara",
+      "rent": {
+        "amount": 24000000,
+        "period": "yearly",
+        "quote": "Rp24.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-53",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp24.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-53"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-53",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-4a9212b6689b",
+      "title": "Apartemen Jatimelati",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Jatimelati, Pondokmelati (Pondok Melati), Kota Bekasi",
+      "buildingOrCluster": "Jatimelati",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-grand-dhika-city-jatiwarna",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 25.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-grand-dhika-city-jatiwarna"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-grand-dhika-city-jatiwarna",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 1.15 km garis lurus ke Masjid Al Ahdhar."
+    },
+    {
+      "id": "sewa-pinhome-3a8f95d12d23",
+      "title": "Apartemen Pengadegan",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
+      "buildingOrCluster": "Pengadegan",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-16",
+        "pageDate": "2026-06-21",
+        "minimumMonths": 6
+      },
+      "bedrooms": 1,
+      "sizeM2": 35.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-16"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-16",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-06-21",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.78 km ke Duren Kalibata."
+    },
+    {
+      "id": "sewa-pinhome-99f9d474acde",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 3800000,
+        "period": "monthly",
+        "quote": "Rp3.800.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-pakubuwono-terrace-tower-utara",
+        "pageDate": "2026-02-20",
+        "minimumMonths": 3
+      },
+      "bedrooms": 1,
+      "sizeM2": 23.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.800.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-pakubuwono-terrace-tower-utara"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-pakubuwono-terrace-tower-utara",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-02-20",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-44b51f611766",
+      "title": "Apartemen Margamulya",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Margamulya (Marga Mulya), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": "Margamulya",
+      "rent": {
+        "amount": 400000,
+        "period": "monthly",
+        "quote": "Rp400.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp400.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-patraland-urbano",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.22 km ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-b9e86f4d2c73",
+      "title": "Apartemen Cipinang Muara",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
+      "buildingOrCluster": "Cipinang Muara",
+      "rent": {
+        "amount": 3500000,
+        "period": "yearly",
+        "quote": "Rp3.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-33",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-cc8ac237585c",
+      "title": "Apartemen Cipinang Muara",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
+      "buildingOrCluster": "Cipinang Muara",
+      "rent": {
+        "amount": 4000000,
+        "period": "yearly",
+        "quote": "Rp4.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-34",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.95 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-9b07cdce1751",
+      "title": "Apartemen Cipinang Muara",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
+      "buildingOrCluster": "Cipinang Muara",
+      "rent": {
+        "amount": 30000000,
+        "period": "yearly",
+        "quote": "Rp30.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-41",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp30.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-41"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-41",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-3266c380ceb2",
+      "title": "Apartemen Cakung Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": "Cakung Timur",
+      "rent": {
+        "amount": 53000000,
+        "period": "yearly",
+        "quote": "Rp53.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 31.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp53.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.70 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-dc9b394f5c36",
+      "title": "Apartemen Cakung Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": "Cakung Timur",
+      "rent": {
+        "amount": 55000000,
+        "period": "yearly",
+        "quote": "Rp55.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-apartemen",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 32.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp55.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-apartemen"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-apartemen",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.70 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-5c095a9e1999",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 1800000,
+        "period": "monthly",
+        "quote": "Rp1.800.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harjamukti",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.800.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harjamukti"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harjamukti",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-71cfb439f1d2",
+      "title": "Apartemen Jatibening",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Jatibening, Pondokgede (Pondok Gede), Kota Bekasi",
+      "buildingOrCluster": "Jatibening",
+      "rent": {
+        "amount": 3300000,
+        "period": "monthly",
+        "quote": "Rp3.300.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-jatibening",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.300.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-jatibening"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-jatibening",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.38 km ke Cikunir 1."
+    },
+    {
+      "id": "sewa-pinhome-287c7a679a1d",
+      "title": "Apartemen Pengadegan",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
+      "buildingOrCluster": "Pengadegan",
+      "rent": {
+        "amount": 38000000,
+        "period": "yearly",
+        "quote": "Rp38.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-19",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 31.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp38.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-19"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-19",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.80 km ke Duren Kalibata."
+    },
+    {
+      "id": "sewa-pinhome-0954b4f16bba",
+      "title": "Apartemen Pengadegan",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
+      "buildingOrCluster": "Pengadegan",
+      "rent": {
+        "amount": 3100000,
+        "period": "monthly",
+        "quote": "Rp3.100.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-6",
+        "pageDate": "2026-08-26",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.100.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-6"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-6",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-26",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.84 km ke Duren Kalibata."
+    },
+    {
+      "id": "sewa-pinhome-775841f0d381",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sewa-unit-apartemen-tipe-studio-full-furnish",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 3
+      },
+      "bedrooms": null,
+      "sizeM2": 24.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sewa-unit-apartemen-tipe-studio-full-furnish"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sewa-unit-apartemen-tipe-studio-full-furnish",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-733906062f50",
+      "title": "Apartemen Kayu Putih",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kayu Putih, Pulogadung (Pulo Gadung), Kota Jakarta Timur",
+      "buildingOrCluster": "Kayu Putih",
+      "rent": {
+        "amount": 30000000,
+        "period": "yearly",
+        "quote": "Rp30.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-semi-furnish-lantai-37",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 45.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp30.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-semi-furnish-lantai-37"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-semi-furnish-lantai-37",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Jatinegara."
+    },
+    {
+      "id": "sewa-pinhome-a2575da32b61",
+      "title": "Apartemen Kayu Putih",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kayu Putih, Pulogadung (Pulo Gadung), Kota Jakarta Timur",
+      "buildingOrCluster": "Kayu Putih",
+      "rent": {
+        "amount": 30000000,
+        "period": "yearly",
+        "quote": "Rp30.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-unfurnish-view-pacuan-kuda",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 43.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp30.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-unfurnish-view-pacuan-kuda"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-unfurnish-view-pacuan-kuda",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Jatinegara."
+    },
+    {
+      "id": "sewa-pinhome-7642ac5b44ab",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 3900000,
+        "period": "monthly",
+        "quote": "Rp3.900.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-2",
+        "pageDate": "2025-11-20",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 25.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.900.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-2",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-11-20",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-ce42c9b23649",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 3800000,
+        "period": "monthly",
+        "quote": "Rp3.800.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-3",
+        "pageDate": "2025-12-03",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 25.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.800.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-3"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-3",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-12-03",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-347e6a7e03bb",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 2900000,
+        "period": "monthly",
+        "quote": "Rp2.900.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-6",
+        "pageDate": "2025-07-27",
+        "minimumMonths": 3
+      },
+      "bedrooms": null,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.900.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-6"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-6",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-07-27",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-3116f8103619",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-tower-aurora",
+        "pageDate": "2026-01-06",
+        "minimumMonths": 6
+      },
+      "bedrooms": null,
+      "sizeM2": 23.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-tower-aurora"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-tower-aurora",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-01-06",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-615dacaba809",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnished-di-transpark-cibubur-di-apartment-transpark-cibubur",
+        "pageDate": "2026-09-17",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnished-di-transpark-cibubur-di-apartment-transpark-cibubur"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnished-di-transpark-cibubur-di-apartment-transpark-cibubur",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-09-17",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-02dd44b20922",
+      "title": "Apartemen Harapanbaru",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": "Harapanbaru",
+      "rent": {
+        "amount": 300000,
+        "period": "monthly",
+        "quote": "Rp300.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
+        "pageDate": "2026-02-22",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp300.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-duta-harapan-di-metropolitan-park-duta-harapan",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-02-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-0e0d1e32fa56",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-full-furnished-siap-huni-di-apartemen-pakubuwono-terrace-1",
+        "pageDate": "2024-10-24",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-full-furnished-siap-huni-di-apartemen-pakubuwono-terrace-1"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-full-furnished-siap-huni-di-apartemen-pakubuwono-terrace-1",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-10-24",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-df44275fee32",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-siap-huni-di-apartemen-pakubuwono-terrace",
+        "pageDate": "2024-10-25",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-siap-huni-di-apartemen-pakubuwono-terrace"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-siap-huni-di-apartemen-pakubuwono-terrace",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-10-25",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-ab34fff18f8c",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-type-studio-full-furnished-di-apartemen-pakubuwono-terrace",
+        "pageDate": "2024-10-22",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-type-studio-full-furnished-di-apartemen-pakubuwono-terrace"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-type-studio-full-furnished-di-apartemen-pakubuwono-terrace",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-10-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-ad83aee6c46e",
+      "title": "Apartemen Cakung Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": "Cakung Timur",
+      "rent": {
+        "amount": 55000000,
+        "period": "yearly",
+        "quote": "Rp55.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-full-furnished-siap-huni-di-apartemen-cleon-park-jakarta-garden-city",
+        "pageDate": "2026-07-15",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 32.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp55.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-full-furnished-siap-huni-di-apartemen-cleon-park-jakarta-garden-city"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-full-furnished-siap-huni-di-apartemen-cleon-park-jakarta-garden-city",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-07-15",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.72 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-44d31c7ec6be",
+      "title": "Apartemen Cipulir",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": "Cipulir",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-harga-murah-di-pakubuwono-terrace",
+        "pageDate": "2024-11-02",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-harga-murah-di-pakubuwono-terrace"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-harga-murah-di-pakubuwono-terrace",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-11-02",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-e89cc70c02af",
+      "title": "Apartemen Harjamukti",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Harjamukti, Cimanggis, Kota Depok",
+      "buildingOrCluster": "Harjamukti",
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-type-studio-di-transpark-cibubur",
+        "pageDate": "2026-03-25",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-type-studio-di-transpark-cibubur"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-type-studio-di-transpark-cibubur",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-03-25",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-eb9fed076da9",
+      "title": "Apartemen Cakung Timur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": "Cakung Timur",
+      "rent": {
+        "amount": 58500000,
+        "period": "yearly",
+        "quote": "Rp58.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-apart-cleon-park-jakarta-garden-city-di-cleo-park",
+        "pageDate": "2026-03-14",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 31.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp58.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-apart-cleon-park-jakarta-garden-city-di-cleo-park"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-apart-cleon-park-jakarta-garden-city-di-cleo-park",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-03-14",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.72 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-e377d4474bd4",
+      "title": "Kontrakan Cipinang Melayu — 2 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Cipinang Melayu, Makasar, Kota Jakarta Timur",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 2300000,
+        "period": "monthly",
+        "quote": "Rp2.300.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1-lantai-2kt-75m-di-jalan-waru-pangkalan-jati-v-no-27-c",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 72.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.300.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1-lantai-2kt-75m-di-jalan-waru-pangkalan-jati-v-no-27-c"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1-lantai-2kt-75m-di-jalan-waru-pangkalan-jati-v-no-27-c",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.09 km ke Halim."
+    },
+    {
+      "id": "sewa-pinhome-da42ac32c644",
+      "title": "Rumah sewa Kaliabang Tengah — 4 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Kaliabang Tengah (Kali Abang Tengah), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-siap-huni-di-scg",
+        "pageDate": "2026-05-10",
+        "minimumMonths": 12
+      },
+      "bedrooms": 4,
+      "sizeM2": 50.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-siap-huni-di-scg"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-siap-huni-di-scg",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-05-10",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.56 km ke Kranji."
+    },
+    {
+      "id": "sewa-pinhome-f501df35ed7f",
+      "title": "Kontrakan Jatinegara — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Jatinegara, Cakung, Kota Jakarta Timur",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 600000,
+        "period": "monthly",
+        "quote": "Rp600.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gang-hj-fatimah",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 19.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gang-hj-fatimah"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gang-hj-fatimah",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.45 km ke Buaran."
+    },
+    {
+      "id": "sewa-pinhome-40deb0cdc137",
+      "title": "Kontrakan Mekarsari — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Mekarsari, Tambun Selatan, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 500000,
+        "period": "monthly",
+        "quote": "Rp500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-bulak-kendar-rt010-rw003-tambun-sel",
+        "pageDate": "2025-06-18",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 36.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-bulak-kendar-rt010-rw003-tambun-sel"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-gg-bulak-kendar-rt010-rw003-tambun-sel",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-18",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.07 km ke Tambun."
+    },
+    {
+      "id": "sewa-pinhome-e74fbe91c0f1",
+      "title": "Kontrakan Jakasampurna — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Jakasampurna (Jaka Sampurna), Bekasi Barat, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 600000,
+        "period": "monthly",
+        "quote": "Rp600.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-cendana-xix-a",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-cendana-xix-a"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-cendana-xix-a",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.93 km ke Kranji."
+    },
+    {
+      "id": "sewa-pinhome-2779e43181f9",
+      "title": "Rumah sewa Kertamukti — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Kertamukti (Kerta Mukti), Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1500000,
+        "period": "yearly",
+        "quote": "Rp1.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
+        "pageDate": "2026-10-19",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 27.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-ir-soekarno-hatta-kertamukti-cibitung",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-10-19",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.44 km ke Metland Telagamurni."
+    },
+    {
+      "id": "sewa-pinhome-748d2fdea5c7",
+      "title": "Rumah sewa Sukahati — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bogor",
+      "locationText": "Sukahati, Cibinong, Kab. Bogor",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 22000000,
+        "period": "yearly",
+        "quote": "Rp22.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kp-pajeleran-sukahati",
+        "pageDate": "2026-11-28",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 40.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp22.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kp-pajeleran-sukahati"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kp-pajeleran-sukahati",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-11-28",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.67 km ke Bojonggede."
+    },
+    {
+      "id": "sewa-pinhome-260f41b4baf5",
+      "title": "Rumah sewa Klender — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Klender, Duren Sawit, Kota Jakarta Timur",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1500000,
+        "period": "yearly",
+        "quote": "Rp1.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 40.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pertanian-selatan",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.46 km ke Klender."
+    },
+    {
+      "id": "sewa-pinhome-1bae896c1631",
+      "title": "Kontrakan Cipulir — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 900000,
+        "period": "monthly",
+        "quote": "Rp900.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-al-mubarok-3",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 15.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp900.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-al-mubarok-3"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-al-mubarok-3",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
+    },
+    {
+      "id": "sewa-pinhome-b2926ad831b1",
+      "title": "Rumah sewa Jurangmangu Timur — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Jurangmangu Timur (Jurang Mangu Timur), Pondok Aren, Kota Tangerang Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 55000000,
+        "period": "yearly",
+        "quote": "Rp55.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-ceger-raya",
+        "pageDate": "2026-04-18",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 100.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp55.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-ceger-raya"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-ceger-raya",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-04-18",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.83 km garis lurus ke Masjid Al Hasanah Bintaro."
+    },
+    {
+      "id": "sewa-pinhome-b9817733ea62",
+      "title": "Kontrakan Jatibening Baru — 6 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Jatibening Baru, Pondokgede (Pondok Gede), Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 600000,
+        "period": "monthly",
+        "quote": "Rp600.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 6,
+      "sizeM2": 15.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-cemerlang",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.10 km ke Cikunir 1."
+    },
+    {
+      "id": "sewa-pinhome-97895db00f50",
+      "title": "Rumah sewa Cempaka Putih Barat — 1 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Cempaka Putih Barat, Cempaka Putih, Kota Jakarta Pusat",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 21000000,
+        "period": "yearly",
+        "quote": "Rp21.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-letj-soeprapto-gg-ajid-rt02-01-cemput",
+        "pageDate": "2026-11-29",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp21.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-letj-soeprapto-gg-ajid-rt02-01-cemput"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-letj-soeprapto-gg-ajid-rt02-01-cemput",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-11-29",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Deskripsi menyebut dapur; konfirmasi apakah privat. Jarak garis lurus 3.48 km ke Matraman."
+    },
+    {
+      "id": "sewa-pinhome-ee623b362f83",
+      "title": "Kontrakan Jakasetia — 2 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Pekayonjaya (Pekayon Jaya), Bekasi Selatan, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 2000000,
+        "period": "monthly",
+        "quote": "Rp2.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-mandar-blok-dd-5-no-2-pondok-pekayon",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 60.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-mandar-blok-dd-5-no-2-pondok-pekayon"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-mandar-blok-dd-5-no-2-pondok-pekayon",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.19 km ke Cikunir 2."
+    },
+    {
+      "id": "sewa-pinhome-9a78601688d0",
+      "title": "Rumah sewa Jurangmangu Timur — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Jurangmangu Timur (Jurang Mangu Timur), Pondok Aren, Kota Tangerang Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 60000000,
+        "period": "yearly",
+        "quote": "Rp60.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-outer-bintaro-sektor-5",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 100.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp60.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-outer-bintaro-sektor-5"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-outer-bintaro-sektor-5",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.86 km garis lurus ke Masjid Al Hasanah Bintaro."
+    },
+    {
+      "id": "sewa-pinhome-d78123280305",
+      "title": "Rumah sewa Pengadegan — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 39900000,
+        "period": "yearly",
+        "quote": "Rp39.900.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-pengadegan-utara-ii-no-29-a-kalibata",
+        "pageDate": "2025-12-22",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 100.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp39.900.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-pengadegan-utara-ii-no-29-a-kalibata"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-pengadegan-utara-ii-no-29-a-kalibata",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-12-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.61 km ke Cikoko."
+    },
+    {
+      "id": "sewa-pinhome-3f30bdedfef8",
+      "title": "Rumah sewa Jurangmangu Barat — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Jurangmangu Barat (Jurang Mangu Barat), Pondok Aren, Kota Tangerang Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-permai-barat-raya",
+        "pageDate": "2026-06-29",
+        "minimumMonths": 24
+      },
+      "bedrooms": 3,
+      "sizeM2": 70.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-permai-barat-raya"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-permai-barat-raya",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-06-29",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.82 km garis lurus ke Masjid Jami' Utsman bin Affan."
+    },
+    {
+      "id": "sewa-pinhome-4bb53027a2af",
+      "title": "Kontrakan Margamulya — 2 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Margamulya (Marga Mulya), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1400000,
+        "period": "monthly",
+        "quote": "Rp1.400.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-perjuangan-bundaran-smb",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 37.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.400.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-perjuangan-bundaran-smb"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-perjuangan-bundaran-smb",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.36 km ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-b1cf7bdf3416",
+      "title": "Kontrakan Setiadarma — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Setiadarma, Tambun Selatan, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 600000,
+        "period": "monthly",
+        "quote": "Rp600.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-madrasah-pink-03",
+        "pageDate": "2026-04-02",
+        "minimumMonths": 3
+      },
+      "bedrooms": 1,
+      "sizeM2": 90.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-madrasah-pink-03"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-madrasah-pink-03",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-04-02",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.22 km ke Tambun."
+    },
+    {
+      "id": "sewa-pinhome-f1baef9a159c",
+      "title": "Rumah sewa Kedungwaringin — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Kedungwaringin, Kedung Waringin, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 10000000,
+        "period": "yearly",
+        "quote": "Rp10.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kedungwaringin",
+        "pageDate": "2026-01-30",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 36.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp10.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kedungwaringin"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-kedungwaringin",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-01-30",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.85 km ke Kedunggedeh."
+    },
+    {
+      "id": "sewa-pinhome-f93dea34487d",
+      "title": "Kontrakan Meruya Selatan — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Meruya Selatan (Udik), Kembangan, Kota Jakarta Barat",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 700000,
+        "period": "monthly",
+        "quote": "Rp700.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 12.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp700.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-walikota-dki-meruya-selatan",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.43 km garis lurus ke Masjid At Tabayyun."
+    },
+    {
+      "id": "sewa-pinhome-c1f528b6fd4d",
+      "title": "Rumah sewa Muktiwari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Muktiwari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 6000000,
+        "period": "yearly",
+        "quote": "Rp6.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-muktiwari-2",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 50.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp6.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-muktiwari-2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-muktiwari-2",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.76 km ke Metland Telagamurni."
+    },
+    {
+      "id": "sewa-pinhome-07b6efd2b83b",
+      "title": "Rumah sewa Wanasari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Wanasari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 9000000,
+        "period": "yearly",
+        "quote": "Rp9.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-panorama-wanasari-cibitung-bekasi",
+        "pageDate": "2025-12-22",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 72.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp9.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-panorama-wanasari-cibitung-bekasi"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-panorama-wanasari-cibitung-bekasi",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-12-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.99 km ke Metland Telagamurni."
+    },
+    {
+      "id": "sewa-pinhome-f8d7235a9e21",
+      "title": "Rumah sewa Jurangmangu Barat — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Jurangmangu Timur (Jurang Mangu Timur), Pondok Aren, Kota Tangerang Selatan",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 55000000,
+        "period": "yearly",
+        "quote": "Rp55.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puyuh",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 70.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp55.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puyuh"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-puyuh",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Sekitar 0.82 km garis lurus ke Masjid Al Hasanah Bintaro."
+    },
+    {
+      "id": "sewa-pinhome-51dc01d6a1e1",
+      "title": "Rumah sewa Harapanbaru — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-dua-lantai-5-menit-dari-sumarecon-bekasi-di-perumahan-duta-harapan-blok-b2",
+        "pageDate": "2024-05-27",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 96.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-dua-lantai-5-menit-dari-sumarecon-bekasi-di-perumahan-duta-harapan-blok-b2"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-dua-lantai-5-menit-dari-sumarecon-bekasi-di-perumahan-duta-harapan-blok-b2",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-05-27",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.18 km ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-1a281afaecfa",
+      "title": "Kontrakan Pangkalan Jati Baru — 1 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Pangkalan Jati Baru, Cinere, Kota Depok",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1200000,
+        "period": "monthly",
+        "quote": "Rp1.200.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-hanya-10-menit-ke-pondok-labu-jaksel-di-jl-h-dahlan-no-182-pangkalan-jati-baru-cinere",
+        "pageDate": "2025-05-22",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 30.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.200.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-hanya-10-menit-ke-pondok-labu-jaksel-di-jl-h-dahlan-no-182-pangkalan-jati-baru-cinere"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-hanya-10-menit-ke-pondok-labu-jaksel-di-jl-h-dahlan-no-182-pangkalan-jati-baru-cinere",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-05-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Deskripsi menyebut dapur; konfirmasi apakah privat. Jarak garis lurus 3.87 km ke Lenteng Agung."
+    },
+    {
+      "id": "sewa-pinhome-2466426b388f",
+      "title": "Rumah sewa Poris Plawad — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Tangerang",
+      "locationText": "Poris Plawad, Cipondoh, Kota Tangerang",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 20000000,
+        "period": "yearly",
+        "quote": "Rp20.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kampung-poris-plawat-di-hasyim-ashari",
+        "pageDate": "2026-08-12",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 70.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp20.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kampung-poris-plawat-di-hasyim-ashari"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kampung-poris-plawat-di-hasyim-ashari",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.33 km ke Batu Ceper."
+    },
+    {
+      "id": "sewa-pinhome-4ade0dadd402",
+      "title": "Rumah sewa Bintara — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Bintara, Bekasi Barat, Kota Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 40000000,
+        "period": "yearly",
+        "quote": "Rp40.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kemang-pratama-bekasi-rihat-di-bintara",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 150.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp40.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kemang-pratama-bekasi-rihat-di-bintara"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-kemang-pratama-bekasi-rihat-di-bintara",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.58 km ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-bddf648a213b",
+      "title": "Rumah sewa Mampang — 3 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Grogol, Limo, Kota Depok",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 27000000,
+        "period": "yearly",
+        "quote": "Rp27.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-siap-pakai-harga-terbaik-jarang-ada-di-jalan-raya-villa-santika",
+        "pageDate": "2024-05-03",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 100.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp27.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-siap-pakai-harga-terbaik-jarang-ada-di-jalan-raya-villa-santika"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-siap-pakai-harga-terbaik-jarang-ada-di-jalan-raya-villa-santika",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-05-03",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.81 km ke Depok Baru."
+    },
+    {
+      "id": "sewa-rukita-225182e3457c",
+      "title": "Kos pasutri Jerman Kost Depok",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Depok",
+      "locationText": "Depok, Jawa Barat",
+      "buildingOrCluster": "Jerman Kost Depok",
+      "rent": {
+        "amount": 1050000,
+        "period": "monthly",
+        "quote": "Rp1.050.000/bulan",
+        "url": "https://www.rukita.co/place/jerman-residence-depok",
+        "pageDate": "2026-11-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 5.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.050.000/bulan",
+          "url": "https://www.rukita.co/place/jerman-residence-depok"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.rukita.co/place/jerman-residence-depok",
+      "sourcePortal": "rukita",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Harga dasar tipe untuk satu penghuni; konfirmasi tarif berdua. Jarak garis lurus 1.86 km ke Depok Baru."
+    },
+    {
+      "id": "sewa-rukita-04ee104eafe6",
+      "title": "Kos pasutri Pelangi House Setiabudi",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Jakarta Selatan, Jakarta",
+      "buildingOrCluster": "Pelangi House Setiabudi",
+      "rent": {
+        "amount": 3200000,
+        "period": "monthly",
+        "quote": "Rp3.200.000/bulan",
+        "url": "https://www.rukita.co/place/pelangi-house-setiabudi",
+        "pageDate": "2026-11-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 7.8,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.200.000/bulan",
+          "url": "https://www.rukita.co/place/pelangi-house-setiabudi"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.rukita.co/place/pelangi-house-setiabudi",
+      "sourcePortal": "rukita",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Harga dasar tipe untuk satu penghuni; konfirmasi tarif berdua. Jarak garis lurus 0.78 km ke Sudirman."
+    },
+    {
+      "id": "sewa-rukita-fa61801fc991",
+      "title": "Kos pasutri Rukita Juana House Menteng",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Jakarta Pusat, Jakarta",
+      "buildingOrCluster": "Rukita Juana House Menteng",
+      "rent": {
+        "amount": 3468000,
+        "period": "monthly",
+        "quote": "Rp3.468.000/bulan",
+        "url": "https://www.rukita.co/place/rukita-juana-house-menteng",
+        "pageDate": "2026-11-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 10.46,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.468.000/bulan",
+          "url": "https://www.rukita.co/place/rukita-juana-house-menteng"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.rukita.co/place/rukita-juana-house-menteng",
+      "sourcePortal": "rukita",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Harga dasar tipe untuk satu penghuni; konfirmasi tarif berdua. Jarak garis lurus 0.16 km ke Sudirman."
+    },
+    {
+      "id": "sewa-rukita-4d6030272770",
+      "title": "Kos pasutri Rukita Senayan House (Available on 1 Dec 2026)",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Jakarta Selatan, Jakarta",
+      "buildingOrCluster": "Rukita Senayan House (Available on 1 Dec 2026)",
+      "rent": {
+        "amount": 3618000,
+        "period": "monthly",
+        "quote": "Rp3.618.000/bulan",
+        "url": "https://www.rukita.co/place/senayan-house",
+        "pageDate": "2026-11-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 13.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.618.000/bulan",
+          "url": "https://www.rukita.co/place/senayan-house"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.rukita.co/place/senayan-house",
+      "sourcePortal": "rukita",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Harga dasar tipe untuk satu penghuni; konfirmasi tarif berdua. Jarak garis lurus 3.61 km ke Sudirman."
+    },
+    {
+      "id": "sewa-rukita-33c7b8991ea3",
+      "title": "Kos pasutri Rukita Swadaya Duren Sawit",
+      "rentalType": "kos-keluarga",
+      "kind": "Rumah",
+      "area": "Jakarta",
+      "locationText": "Jakarta Timur, Jakarta",
+      "buildingOrCluster": "Rukita Swadaya Duren Sawit",
+      "rent": {
+        "amount": 1968000,
+        "period": "monthly",
+        "quote": "Rp1.968.000/bulan",
+        "url": "https://www.rukita.co/place/swadaya-duren-sawit",
+        "pageDate": "2026-11-29"
+      },
+      "bedrooms": 1,
+      "sizeM2": 9.5,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.968.000/bulan",
+          "url": "https://www.rukita.co/place/swadaya-duren-sawit"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.rukita.co/place/swadaya-duren-sawit",
+      "sourcePortal": "rukita",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Aturan portal mengizinkan pasutri; konfirmasi kapasitas dua dewasa, stok, deposit dan biaya. Harga dasar tipe untuk satu penghuni; konfirmasi tarif berdua. Jarak garis lurus 1.61 km ke Buaran."
+    },
+    {
+      "id": "sewa-pinhome-08423c4ce9c6",
+      "title": "Kontrakan Muktiwari — 2 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Muktiwari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1060000,
+        "period": "monthly",
+        "quote": "Rp1.060.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-renov-di-permata-nusa-indah-cibitung-blok-g12-no6",
+        "pageDate": "2026-09-09",
+        "minimumMonths": 3
+      },
+      "bedrooms": 2,
+      "sizeM2": 39.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.060.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-renov-di-permata-nusa-indah-cibitung-blok-g12-no6"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-baru-renov-di-permata-nusa-indah-cibitung-blok-g12-no6",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-09-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Deskripsi menyebut dapur; konfirmasi apakah privat. Jarak garis lurus 3.36 km ke Metland Telagamurni."
+    },
+    {
+      "id": "sewa-pinhome-fbbc1a790ef0",
+      "title": "Rumah sewa Wanasari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Wanasari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 12000000,
+        "period": "yearly",
+        "quote": "Rp12.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-bekasi-regency-1",
+        "pageDate": "2026-09-15",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 52.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp12.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-bekasi-regency-1"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-bekasi-regency-1",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-09-15",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.24 km ke Cibitung."
+    },
+    {
+      "id": "sewa-pinhome-237306281c6b",
+      "title": "Rumah sewa Mekarsari — 1 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Mekarsari, Tambun Selatan, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 14000000,
+        "period": "yearly",
+        "quote": "Rp14.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pandan-kompas-tambun",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 60.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp14.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pandan-kompas-tambun"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-pandan-kompas-tambun",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.33 km ke Cibitung."
+    },
+    {
+      "id": "sewa-pinhome-3bab8adc8460",
+      "title": "Rumah sewa Muktiwari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Muktiwari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 13500000,
+        "period": "yearly",
+        "quote": "Rp13.500.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-raya-kali-cbl",
+        "pageDate": "2025-11-17",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 48.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp13.500.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-raya-kali-cbl"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-raya-kali-cbl",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-11-17",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.41 km ke Metland Telagamurni."
+    },
+    {
+      "id": "sewa-pinhome-2c66567b1901",
+      "title": "Rumah sewa Wanasari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Wanasari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 15000000,
+        "period": "yearly",
+        "quote": "Rp15.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-alam-pesona-wanajay",
+        "pageDate": "2026-09-05",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 55.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp15.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-alam-pesona-wanajay"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-alam-pesona-wanajay",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-09-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.24 km ke Cibitung."
+    },
+    {
+      "id": "sewa-pinhome-89172d1a5f56",
+      "title": "Kontrakan Wanasari — 2 kamar",
+      "rentalType": "kontrakan",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Wanasari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 1250000,
+        "period": "monthly",
+        "quote": "Rp1.250.000/bulan",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-villa-wanasari",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 6
+      },
+      "bedrooms": 2,
+      "sizeM2": 75.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.250.000/bulan",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-villa-wanasari"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perum-villa-wanasari",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 3.55 km ke Cibitung."
+    },
+    {
+      "id": "sewa-pinhome-b6684f454128",
+      "title": "Rumah sewa Wanasari — 2 kamar",
+      "rentalType": "rumah-sewa",
+      "kind": "Rumah",
+      "area": "Bekasi",
+      "locationText": "Wanasari, Cibitung, Kab. Bekasi",
+      "buildingOrCluster": null,
+      "rent": {
+        "amount": 12000000,
+        "period": "yearly",
+        "quote": "Rp12.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-taman-wanasari-indah",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 45.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp12.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-taman-wanasari-indah"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-taman-wanasari-indah",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-29",
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 2.80 km ke Metland Telagamurni."
     }
   ]
 }
