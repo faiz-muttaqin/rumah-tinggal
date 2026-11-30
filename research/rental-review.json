@@ -1263,7 +1263,7 @@
       "label": "Peta bahaya BNPB · rujukan wilayah",
       "url": "https://inarisk.bnpb.go.id/"
     },
-    "mosqueCoverage": "outside-radius"
+    "mosqueCoverage": "within-radius"
   },
   "sewa-pinhome-14326fb9df3f": {
     "careerArea": "Depok–Bogor • QA/QC dan food safety",
@@ -1338,7 +1338,7 @@
       "label": "Peta bahaya BNPB · rujukan wilayah",
       "url": "https://inarisk.bnpb.go.id/"
     },
-    "mosqueCoverage": "outside-radius"
+    "mosqueCoverage": "within-radius"
   },
   "sewa-pinhome-37a868207b22": {
     "environment": {
@@ -1675,8 +1675,6 @@
       "url": "https://id.jobstreet.com/id/job/95846849?origin=cardTitle&ref=search-standalone&type=standard"
     },
     "careerArea": "Jakarta Pusat–Timur • QA dan regulatory",
-    "commuteBasis": "KRL Jatinegara. Akses jalan kaki sekitar 26 mnt.",
-    "commuteMinutes": 55,
     "environment": {
       "label": "Cipinang Besar Selatan • perbaikan turap Kali Cipinang, Feb 2026",
       "url": "https://m.beritajakarta.id/read/150690/pasukan-biru-perbaiki-turap-longsor-di-cipinang-besar-selatan"

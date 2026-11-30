@@ -2564,7 +2564,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Besar Selatan, Jatinegara, Kota Jakarta Timur",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
       "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 2166000,
@@ -5124,7 +5124,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Besar Selatan, Jatinegara, Kota Jakarta Timur",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
       "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 38000000,
@@ -5164,7 +5164,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Glodok, Taman Sari, Kota Jakarta Barat",
+      "locationText": "Jl. Gajah Mada No. 188, Glodok, Taman Sari, Jakarta Barat",
       "buildingOrCluster": "Green Central City",
       "rent": {
         "amount": 43000000,
@@ -5284,7 +5284,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Kayu Putih, Pulogadung (Pulo Gadung), Kota Jakarta Timur",
+      "locationText": "Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur",
       "buildingOrCluster": "Tifolia",
       "rent": {
         "amount": 25000000,
@@ -8360,12 +8360,12 @@
     },
     {
       "id": "sewa-pinhome-taman-sari-8e9783cd",
-      "title": "Apartemen 2 kamar di Taman Sari",
+      "title": "Apartemen Mediterania Gajah Mada 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
       "locationText": "Taman Sari, Taman Sari, Kota Jakarta Barat",
-      "buildingOrCluster": null,
+      "buildingOrCluster": "Mediterania Gajah Mada",
       "rent": {
         "amount": 45000000,
         "period": "yearly",
@@ -10156,7 +10156,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bekasi",
-      "locationText": "Pekayonjaya (Pekayon Jaya), Bekasi Selatan, Kota Bekasi",
+      "locationText": "Jl. Raya Pekayon No. 2A, Pekayon Jaya, Bekasi Selatan",
       "buildingOrCluster": "Kemang View",
       "rent": {
         "amount": 2500000,
@@ -12032,7 +12032,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bekasi",
-      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
+      "locationText": "Jl. Lingkar Utara, Harapan Baru, Bekasi Utara",
       "buildingOrCluster": "Metropolitan Park",
       "rent": {
         "amount": 2000000,
@@ -12312,7 +12312,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Besar Utara, Jatinegara, Kota Jakarta Timur",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
       "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 3500000,
@@ -16071,12 +16071,12 @@
     },
     {
       "id": "sewa-pinhome-sawah-baru-863699e6",
-      "title": "Apartemen 2 kamar di Sawah Baru",
+      "title": "Apartemen City Light 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Tangerang",
-      "locationText": "Sawah Baru, Ciputat, Kota Tangerang Selatan",
-      "buildingOrCluster": null,
+      "locationText": "Jl. Ir. H. Juanda No. 38, Cempaka Putih, Ciputat Timur",
+      "buildingOrCluster": "City Light",
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -16831,12 +16831,12 @@
     },
     {
       "id": "sewa-pinhome-parigi-perigi-lama-f2f8d5c8",
-      "title": "Apartemen 2 kamar di Parigi (Perigi Lama)",
+      "title": "Apartemen Emerald Bintaro 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Tangerang",
-      "locationText": "Parigi (Perigi Lama), Pondok Aren, Kota Tangerang Selatan",
-      "buildingOrCluster": null,
+      "locationText": "Parigi Lama, Pondok Aren, Tangerang Selatan",
+      "buildingOrCluster": "Emerald Bintaro",
       "rent": {
         "amount": 4500000,
         "period": "monthly",
@@ -17791,12 +17791,12 @@
     },
     {
       "id": "sewa-pinhome-cakung-timur-21d90afd",
-      "title": "Apartemen di Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": null,
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 37000000,
         "period": "yearly",
@@ -18479,12 +18479,12 @@
     },
     {
       "id": "sewa-pinhome-cibadak-d9b2587a",
-      "title": "Apartemen di Cibadak",
+      "title": "Apartemen Bogor Icon",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bogor",
-      "locationText": "Cibadak, Tanah Sareal (Tanah Sereal), Kota Bogor",
-      "buildingOrCluster": null,
+      "locationText": "Cibadak, Tanah Sareal, Kota Bogor",
+      "buildingOrCluster": "Bogor Icon",
       "rent": {
         "amount": 40000000,
         "period": "yearly",
@@ -25744,8 +25744,8 @@
       "kind": "Apartemen",
       "rentalType": "apartemen-sewa",
       "area": "Bekasi",
-      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
-      "buildingOrCluster": "Metropolitan Park Duta Harapan",
+      "locationText": "Jl. Lingkar Utara, Harapan Baru, Bekasi Utara",
+      "buildingOrCluster": "Metropolitan Park",
       "rent": {
         "amount": 3000000,
         "period": "monthly",
@@ -25855,8 +25855,8 @@
       "kind": "Apartemen",
       "rentalType": "apartemen-sewa",
       "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Bassura City Apartment",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 3800000,
         "period": "monthly",
@@ -28357,7 +28357,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,66 km garis lurus dari Masjid Istiqomah IKEA Sentul City. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-citaringgul",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -28507,7 +28507,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Semanan, Kalideres, Kota Jakarta Barat",
+      "locationText": "Jl. Daan Mogot KM 14, Duri Kosambi, Cengkareng, Jakarta Barat",
       "buildingOrCluster": "Green Park View",
       "rent": {
         "amount": 20000000,
@@ -28527,7 +28527,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,96 km garis lurus dari KRL Rawa Buaya. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-park-view-35",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -28745,7 +28745,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cawang, Kramatjati (Kramat Jati), Kota Jakarta Timur",
+      "locationText": "Jl. SMA 14, Cawang, Kramat Jati, Jakarta Timur",
       "buildingOrCluster": "Menara Cawang",
       "rent": {
         "amount": 19000000,
@@ -28765,7 +28765,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,55 km garis lurus dari LRT Cawang. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-menara-cawang-4",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -29629,7 +29629,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Duri Kosambi, Cengkareng, Kota Jakarta Barat",
+      "locationText": "Jl. Daan Mogot KM 14, Duri Kosambi, Cengkareng, Jakarta Barat",
       "buildingOrCluster": "Green Park View",
       "rent": {
         "amount": 2000000,
@@ -29649,7 +29649,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 1,04 km garis lurus dari KRL Rawa Buaya. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-park-view-59",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2026-04-10",
@@ -30547,7 +30547,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Tebet Timur, Tebet, Kota Jakarta Selatan",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
       "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 2833333,
@@ -30567,7 +30567,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,24 km garis lurus dari KRL Tebet. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-hook-furnished-free-ipl-di-apartemen-bassura-city",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2026-06-19",
@@ -30581,7 +30581,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Petukangan Utara, Pesanggrahan, Kota Jakarta Selatan",
+      "locationText": "Meruya Utara, Kembangan, Jakarta Barat",
       "buildingOrCluster": "Puri Park View",
       "rent": {
         "amount": 28000000,
@@ -30601,7 +30601,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,39 km garis lurus dari halte TransJakarta Petukangan D'MASIV. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-puri-park-view-35",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -31302,7 +31302,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Petukangan Selatan, Pesanggrahan, Kota Jakarta Selatan",
+      "locationText": "Meruya Utara, Kembangan, Jakarta Barat",
       "buildingOrCluster": "Puri Park View",
       "rent": {
         "amount": 37000000,
@@ -31322,7 +31322,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,27 km garis lurus dari halte TransJakarta JORR. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-bagus-di-puri-park-view",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -31883,7 +31883,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bekasi",
-      "locationText": "Pekayonjaya (Pekayon Jaya), Bekasi Selatan, Kota Bekasi",
+      "locationText": "Jl. Raya Pekayon No. 2A, Pekayon Jaya, Bekasi Selatan",
       "buildingOrCluster": "Kemang View",
       "rent": {
         "amount": 1500000,
@@ -31903,7 +31903,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,07 km garis lurus dari LRT Bekasi Barat. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kemang-view-apartemen",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -31951,7 +31951,7 @@
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cawang, Kramatjati (Kramat Jati), Kota Jakarta Timur",
+      "locationText": "Jl. SMA 14, Cawang, Kramat Jati, Jakarta Timur",
       "buildingOrCluster": "Menara Cawang",
       "rent": {
         "amount": 2200000,
@@ -31971,7 +31971,7 @@
         }
       ],
       "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,00 km garis lurus dari LRT Cawang. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
+      "note": "Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Stok perlu konfirmasi.",
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-menara-cawang-3",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-06-11",
@@ -34762,12 +34762,12 @@
     },
     {
       "id": "sewa-pinhome-9df450a452e7",
-      "title": "Apartemen Penjaringan — 2 kamar, 35 m²",
+      "title": "Apartemen Pluit Sea View 2 kamar",
       "kind": "Apartemen",
       "rentalType": "apartemen-sewa",
       "area": "Jakarta",
-      "locationText": "Penjaringan, Penjaringan, Kota Administrasi Jakarta Utara",
-      "buildingOrCluster": null,
+      "locationText": "Penjaringan, Jakarta Utara",
+      "buildingOrCluster": "Pluit Sea View",
       "rent": {
         "amount": 2500000,
         "period": "monthly",
@@ -36391,12 +36391,12 @@
     },
     {
       "id": "sewa-pinhome-8d0ae4289063",
-      "title": "Apartemen Tebet Timur",
+      "title": "Apartemen Bassura City 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Tebet Timur, Tebet, Kota Jakarta Selatan",
-      "buildingOrCluster": "Tebet Timur",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 3166666,
         "period": "monthly",
@@ -36422,16 +36422,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.67 km ke Cawang."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-37c008f72ea3",
-      "title": "Apartemen Tebet Timur",
+      "title": "Apartemen Bassura City 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Tebet Timur, Tebet, Kota Jakarta Selatan",
-      "buildingOrCluster": "Tebet Timur",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 4333333,
         "period": "monthly",
@@ -36457,16 +36457,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.55 km ke Matraman."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-789b00bf6471",
-      "title": "Apartemen Harapanbaru",
+      "title": "Apartemen Metropolitan Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bekasi",
-      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
-      "buildingOrCluster": "Harapanbaru",
+      "locationText": "Jl. Lingkar Utara, Harapan Baru, Bekasi Utara",
+      "buildingOrCluster": "Metropolitan Park",
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -36492,16 +36492,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.05 km ke Bekasi."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-f281e0801030",
-      "title": "Apartemen Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": "Cakung Timur",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 55000000,
         "period": "yearly",
@@ -36527,16 +36527,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Cakung."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-53ded6eea441",
-      "title": "Apartemen Cipinang Muara",
+      "title": "Apartemen Bassura City",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Cipinang Muara",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 22000000,
         "period": "yearly",
@@ -36562,16 +36562,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-5a8744ea5c77",
-      "title": "Apartemen Cipinang Muara",
+      "title": "Apartemen Bassura City",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Cipinang Muara",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 24000000,
         "period": "yearly",
@@ -36597,16 +36597,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-4a9212b6689b",
-      "title": "Apartemen Jatimelati",
+      "title": "Apartemen Grand Dhika City Jatiwarna",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Bekasi",
       "locationText": "Jatimelati, Pondokmelati (Pondok Melati), Kota Bekasi",
-      "buildingOrCluster": "Jatimelati",
+      "buildingOrCluster": "Grand Dhika City Jatiwarna",
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -36636,12 +36636,12 @@
     },
     {
       "id": "sewa-pinhome-3a8f95d12d23",
-      "title": "Apartemen Pengadegan",
+      "title": "Apartemen Pancoran Riverside 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
-      "buildingOrCluster": "Pengadegan",
+      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
+      "buildingOrCluster": "Pancoran Riverside",
       "rent": {
         "amount": 3000000,
         "period": "monthly",
@@ -36667,16 +36667,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.78 km ke Duren Kalibata."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-99f9d474acde",
-      "title": "Apartemen Cipulir",
+      "title": "Apartemen Pakubuwono Terrace 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
       "rent": {
         "amount": 3800000,
         "period": "monthly",
@@ -36706,12 +36706,12 @@
     },
     {
       "id": "sewa-pinhome-9b07cdce1751",
-      "title": "Apartemen Cipinang Muara",
+      "title": "Apartemen Bassura City 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipinang Muara, Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": "Cipinang Muara",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
       "rent": {
         "amount": 30000000,
         "period": "yearly",
@@ -36737,16 +36737,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 1.88 km ke Halim."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-3266c380ceb2",
-      "title": "Apartemen Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": "Cakung Timur",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 53000000,
         "period": "yearly",
@@ -36772,16 +36772,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.70 km ke Cakung."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-dc9b394f5c36",
-      "title": "Apartemen Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": "Cakung Timur",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 55000000,
         "period": "yearly",
@@ -36807,7 +36807,7 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.70 km ke Cakung."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-5c095a9e1999",
@@ -36816,7 +36816,7 @@
       "kind": "Apartemen",
       "area": "Depok",
       "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "buildingOrCluster": null,
       "rent": {
         "amount": 1800000,
         "period": "monthly",
@@ -36851,7 +36851,7 @@
       "kind": "Apartemen",
       "area": "Bekasi",
       "locationText": "Jatibening, Pondokgede (Pondok Gede), Kota Bekasi",
-      "buildingOrCluster": "Jatibening",
+      "buildingOrCluster": null,
       "rent": {
         "amount": 3300000,
         "period": "monthly",
@@ -36877,16 +36877,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.38 km ke Cikunir 1."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-287c7a679a1d",
-      "title": "Apartemen Pengadegan",
+      "title": "Apartemen Pancoran Riverside 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
-      "buildingOrCluster": "Pengadegan",
+      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
+      "buildingOrCluster": "Pancoran Riverside",
       "rent": {
         "amount": 38000000,
         "period": "yearly",
@@ -36912,16 +36912,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.80 km ke Duren Kalibata."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-0954b4f16bba",
-      "title": "Apartemen Pengadegan",
+      "title": "Apartemen Pancoran Riverside 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
-      "buildingOrCluster": "Pengadegan",
+      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
+      "buildingOrCluster": "Pancoran Riverside",
       "rent": {
         "amount": 3100000,
         "period": "monthly",
@@ -36947,7 +36947,7 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 0.84 km ke Duren Kalibata."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-775841f0d381",
@@ -36956,7 +36956,7 @@
       "kind": "Apartemen",
       "area": "Jakarta",
       "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "buildingOrCluster": null,
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -36986,12 +36986,12 @@
     },
     {
       "id": "sewa-pinhome-733906062f50",
-      "title": "Apartemen Kayu Putih",
+      "title": "Apartemen Tifolia 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Kayu Putih, Pulogadung (Pulo Gadung), Kota Jakarta Timur",
-      "buildingOrCluster": "Kayu Putih",
+      "locationText": "Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur",
+      "buildingOrCluster": "Tifolia",
       "rent": {
         "amount": 30000000,
         "period": "yearly",
@@ -37017,16 +37017,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Jatinegara."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-a2575da32b61",
-      "title": "Apartemen Kayu Putih",
+      "title": "Apartemen Tifolia 2 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Kayu Putih, Pulogadung (Pulo Gadung), Kota Jakarta Timur",
-      "buildingOrCluster": "Kayu Putih",
+      "locationText": "Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur",
+      "buildingOrCluster": "Tifolia",
       "rent": {
         "amount": 30000000,
         "period": "yearly",
@@ -37052,16 +37052,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.35 km ke Jatinegara."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-7642ac5b44ab",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 3900000,
         "period": "monthly",
@@ -37091,12 +37091,12 @@
     },
     {
       "id": "sewa-pinhome-ce42c9b23649",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 3800000,
         "period": "monthly",
@@ -37126,12 +37126,12 @@
     },
     {
       "id": "sewa-pinhome-347e6a7e03bb",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 2900000,
         "period": "monthly",
@@ -37161,12 +37161,12 @@
     },
     {
       "id": "sewa-pinhome-3116f8103619",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 4000000,
         "period": "monthly",
@@ -37196,12 +37196,12 @@
     },
     {
       "id": "sewa-pinhome-615dacaba809",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 45000000,
         "period": "yearly",
@@ -37231,12 +37231,12 @@
     },
     {
       "id": "sewa-pinhome-0e0d1e32fa56",
-      "title": "Apartemen Cipulir",
+      "title": "Apartemen Pakubuwono Terrace 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
       "rent": {
         "amount": 4000000,
         "period": "monthly",
@@ -37266,12 +37266,12 @@
     },
     {
       "id": "sewa-pinhome-df44275fee32",
-      "title": "Apartemen Cipulir",
+      "title": "Apartemen Pakubuwono Terrace 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
       "rent": {
         "amount": 4000000,
         "period": "monthly",
@@ -37301,12 +37301,12 @@
     },
     {
       "id": "sewa-pinhome-ab34fff18f8c",
-      "title": "Apartemen Cipulir",
+      "title": "Apartemen Pakubuwono Terrace 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -37336,12 +37336,12 @@
     },
     {
       "id": "sewa-pinhome-ad83aee6c46e",
-      "title": "Apartemen Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": "Cakung Timur",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 55000000,
         "period": "yearly",
@@ -37367,16 +37367,16 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.72 km ke Cakung."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-44d31c7ec6be",
-      "title": "Apartemen Cipulir",
+      "title": "Apartemen Pakubuwono Terrace 1 kamar",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cipulir, Kebayoran Lama, Kota Jakarta Selatan",
-      "buildingOrCluster": "Cipulir",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
       "rent": {
         "amount": 3500000,
         "period": "monthly",
@@ -37406,12 +37406,12 @@
     },
     {
       "id": "sewa-pinhome-e89cc70c02af",
-      "title": "Apartemen Harjamukti",
+      "title": "Apartemen Transpark Cibubur",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Depok",
-      "locationText": "Harjamukti, Cimanggis, Kota Depok",
-      "buildingOrCluster": "Harjamukti",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
       "rent": {
         "amount": 45000000,
         "period": "yearly",
@@ -37441,12 +37441,12 @@
     },
     {
       "id": "sewa-pinhome-eb9fed076da9",
-      "title": "Apartemen Cakung Timur",
+      "title": "Apartemen Cleon Park",
       "rentalType": "apartemen-sewa",
       "kind": "Apartemen",
       "area": "Jakarta",
-      "locationText": "Cakung Timur, Cakung, Kota Jakarta Timur",
-      "buildingOrCluster": "Cakung Timur",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
       "rent": {
         "amount": 58500000,
         "period": "yearly",
@@ -37472,7 +37472,7 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-29",
-      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa. Jarak garis lurus 4.72 km ke Cakung."
+      "note": "Status aktif menurut detail portal. Konfirmasi stok, pembayaran, deposit, izin pasutri dan bagian unit yang disewa."
     },
     {
       "id": "sewa-pinhome-e377d4474bd4",

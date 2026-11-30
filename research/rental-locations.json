@@ -988,15 +988,15 @@
     {
       "rentalId": "sewa-pinhome-cipinang-besar-selatan-6e967ab7",
       "location": {
-        "lat": -6.22709,
-        "lng": 106.882476,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-basura-city",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 0,47 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "f3930c4b3a9b51d1fa3328a6295eb66cae271236c9ed5c999324c5625bc25025",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari titik administratif; harga/periode/status/minimum dari unit yang sama"
@@ -2076,15 +2076,15 @@
     {
       "rentalId": "sewa-pinhome-cipinang-besar-selatan-2ee80d13",
       "location": {
-        "lat": -6.227264,
-        "lng": 106.882071,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-bassura-city-type-2-bedroom-furnish-harga-murah-di-apartemen-bassura-city",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 0,47 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "86be0d4446f25d42dccd2f4591e4ae4af12c64be284e4e0bed5f27b65b9dab2d",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
@@ -2093,15 +2093,15 @@
     {
       "rentalId": "sewa-pinhome-glodok-23344c3a",
       "location": {
-        "lat": -6.144881,
-        "lng": 106.813413,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-green-central-city-jakarta-lokasi-strategis-di-green-central-city",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
+        "lat": -6.147379,
+        "lng": 106.815017,
+        "precision": "building",
+        "label": "Green Central City",
+        "url": "https://www.openstreetmap.org/way/514126375",
+        "method": "Tapak gedung OpenStreetMap dan alamat gedung Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Green Central City di Jl. Gajah Mada No. 188, Glodok, Taman Sari, Jakarta Barat. Pin portal lama berbeda sekitar 0,33 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "cdfc6aa2f2a538503b6ba4602f5cbca4be040903ee1154e4aad66fe958c4a17a",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
@@ -2144,15 +2144,15 @@
     {
       "rentalId": "sewa-pinhome-kayu-putih-691dead5",
       "location": {
-        "lat": -6.176796,
-        "lng": 106.879011,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-tipe-studio-semi-furnish-lantai-33",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
+        "lat": -6.175325,
+        "lng": 106.892628,
+        "precision": "building",
+        "label": "Tifolia",
+        "url": "https://jendela360.com/sewa-apartemen-tifolia-apartment",
+        "method": "Titik gedung Jendela360 dan bangunan bernama sama di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Tifolia di Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur. Pin portal lama berbeda sekitar 1,51 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "8f1a16f7c504d4cf34dbad82a65acbae7330f86a8d82497eef3d5c087b962420",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
@@ -3456,12 +3456,12 @@
         "lat": -6.149707,
         "lng": 106.8158,
         "precision": "approximate",
-        "label": "Pin perkiraan portal",
+        "label": "Mediterania Gajah Mada (pin portal)",
         "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-mediterania-gajah-mada-di-apartemen-mediterania-gajah-mada",
         "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Judul iklan Pinhome menyebut Mediterania Gajah Mada. Pin portal tetap berketelitian perkiraan; konfirmasi pintu dan unit.",
       "evidence": {
         "sha256": "940b1363ce05022b3511a983f3f44fafee13eb345d5e8cb41883cdfe80cfab8b",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
@@ -4218,15 +4218,15 @@
     {
       "rentalId": "sewa-pinhome-pekayonjaya-pekayon-jaya-c3dd4a14",
       "location": {
-        "lat": -6.255347,
-        "lng": 106.98029,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2br-furnish-di-apartement-kemang-view-bekasi-di-apartement-kemang-view",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-04"
+        "lat": -6.257029,
+        "lng": 106.990174,
+        "precision": "complex",
+        "label": "Kemang View",
+        "url": "https://www.travelio.com/sewa-apartemen/kemang-view/unfurnished/1bedroom/harian",
+        "method": "Peta gedung Travelio dan tapak Kemang View di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Kemang View di Jl. Raya Pekayon No. 2A, Pekayon Jaya, Bekasi Selatan. Pin portal lama berbeda sekitar 1,11 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "5395d8fcfb853244a20c26963992d39a268ac5c4088ef893b801d177c2a71ab6",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
@@ -5017,15 +5017,15 @@
     {
       "rentalId": "sewa-pinhome-harapanbaru-harapan-baru-fbfe3ef5",
       "location": {
-        "lat": -6.209776,
-        "lng": 107.024371,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-furnished-lengkap-aksen-pink-di-metropolitan-park-apartment",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-04"
+        "lat": -6.2093,
+        "lng": 107.023,
+        "precision": "complex",
+        "label": "Metropolitan Park",
+        "url": "https://jendela360.com/jual-apartemen-metropolitan-park-bekasi/MPBA001",
+        "method": "Titik peta gedung Jendela360 dan nama gedung di direktori Pinhome",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Metropolitan Park di Jl. Lingkar Utara, Harapan Baru, Bekasi Utara. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "7938da4bc0fe375ef674282724e8e2ce34172aadcb7b1c425ed562677138b68a",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status dari unit yang sama; minimum dari label portal"
@@ -5136,15 +5136,15 @@
     {
       "rentalId": "sewa-pinhome-cipinang-besar-utara-cdc59ebe",
       "location": {
-        "lat": -6.224741,
-        "lng": 106.876345,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-bassura-city-type-studio-furnish-siap-huni-di-apartemen-bassura-city-1",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-04"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 0,50 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "a9dae0ce191c2fc39fe1471f3d5b9881fcb9454578fab02e2f5c0a485aaa09bc",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -6734,15 +6734,15 @@
     {
       "rentalId": "sewa-pinhome-sawah-baru-863699e6",
       "location": {
-        "lat": -6.301594,
-        "lng": 106.719347,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-city-light-apartemen",
-        "method": "Pin publik pada halaman Pinhome",
-        "checkedAt": "2026-11-05"
+        "lat": -6.311022,
+        "lng": 106.753128,
+        "precision": "building",
+        "label": "City Light",
+        "url": "https://www.openstreetmap.org/way/534471265",
+        "method": "Tapak gedung OpenStreetMap dan alamat gedung Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks City Light di Jl. Ir. H. Juanda No. 38, Cempaka Putih, Ciputat Timur. Pin portal lama berbeda sekitar 3,88 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "5924dc7de0c9732fe5f4835ee5e0cc046c5fd46391247115cd659edbf9c2eb1f",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -7057,15 +7057,15 @@
     {
       "rentalId": "sewa-pinhome-parigi-perigi-lama-f2f8d5c8",
       "location": {
-        "lat": -6.270827,
-        "lng": 106.704929,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartmen-emerald-bintaro-tower-b18-18",
-        "method": "Pin publik pada halaman Pinhome",
-        "checkedAt": "2026-11-05"
+        "lat": -6.2705,
+        "lng": 106.7059,
+        "precision": "complex",
+        "label": "Emerald Bintaro",
+        "url": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMC074",
+        "method": "Titik kompleks pada halaman Emerald Bintaro di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Emerald Bintaro di Parigi Lama, Pondok Aren, Tangerang Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "35acf4f91167a60dcb8cd952e0ea028fdebdaa2c633e3a716163de18f3cf44a7",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -7465,15 +7465,15 @@
     {
       "rentalId": "sewa-pinhome-cakung-timur-21d90afd",
       "location": {
-        "lat": -6.178697,
-        "lng": 106.953374,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-tinggal-bawa-koper-semi-furnished-di-cleon-park-apartment",
-        "method": "Pin publik pada halaman Pinhome",
-        "checkedAt": "2026-11-05"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Pin portal lama berbeda sekitar 0,36 km. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "d4a0cc0792aa3f1509ac1eed455af35214bbbf382b8255991759caf4245b5cd9",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -7754,15 +7754,15 @@
     {
       "rentalId": "sewa-pinhome-cibadak-d9b2587a",
       "location": {
-        "lat": -6.556168,
-        "lng": 106.782484,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bogor-icon-apartment",
-        "method": "Pin publik pada halaman Pinhome",
-        "checkedAt": "2026-11-05"
+        "lat": -6.556,
+        "lng": 106.7827,
+        "precision": "complex",
+        "label": "Bogor Icon",
+        "url": "https://jendela360.com/sewa-apartemen-bogor-icon-apartment/BOIA014",
+        "method": "Titik gedung pada halaman Bogor Icon di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "note": "Titik acuan gedung/kompleks Bogor Icon di Cibadak, Tanah Sareal, Kota Bogor. Posisi tower, unit dan pintu masuk perlu konfirmasi.",
       "evidence": {
         "sha256": "9a72c53ea39fbe25412b376a72501d6d6daec5cedd98555f8c97d054a8a7c5fc",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -7821,16 +7821,8 @@
     },
     {
       "rentalId": "sewa-pinhome-citaringgul-6894a3f9",
-      "location": {
-        "lat": -6.564864,
-        "lng": 106.860525,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartment-sentul-city",
-        "method": "Pin publik pada halaman Pinhome",
-        "checkedAt": "2026-11-05"
-      },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara.",
       "evidence": {
         "sha256": "1f91bd362d8e949d30b8173495a8684ef40779012333eda9ae94c9b5376c3311",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -8518,16 +8510,8 @@
     },
     {
       "rentalId": "sewa-pinhome-harapanbaru-harapan-baru-51c0f228",
-      "location": {
-        "lat": -6.220763,
-        "lng": 107.015065,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harapanbaru-harapan-baru",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-07"
-      },
-      "note": "Pin perkiraan pengiklan/portal, bukan kepastian pintu unit. Lokasi dan rute berjalan perlu dikonfirmasi.",
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara.",
       "evidence": {
         "sha256": "ac5e62ed358fe3375341916f786f6edcdb3bae142bd20896c2a8deb4088b9d80",
         "selector": "__UNIT_DETAIL__.location.coordinate, bukan centroid administratif; harga/periode/status dan minimum dari unit yang sama"
@@ -10848,15 +10832,15 @@
     {
       "rentalId": "sewa-pinhome-1051d7a05d9f",
       "location": {
-        "lat": -6.219848,
-        "lng": 107.020159,
-        "precision": "approximate",
-        "label": "Perkiraan portal pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-metropolitan-park-di-metropolitan-park-duta-harapan",
-        "method": "Pencocokan titik publik dari detail penawaran",
-        "checkedAt": "2026-11-25"
+        "lat": -6.2093,
+        "lng": 107.023,
+        "precision": "complex",
+        "label": "Metropolitan Park",
+        "url": "https://jendela360.com/jual-apartemen-metropolitan-park-bekasi/MPBA001",
+        "method": "Titik peta gedung Jendela360 dan nama gedung di direktori Pinhome",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Perkiraan portal. Jarak garis lurus dari acuan. Konfirmasi titik unit dan rute aktual."
+      "note": "Titik acuan gedung/kompleks Metropolitan Park di Jl. Lingkar Utara, Harapan Baru, Bekasi Utara. Pin portal lama berbeda sekitar 1,21 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-jendela360-02dfda7eac72",
@@ -10887,15 +10871,15 @@
     {
       "rentalId": "sewa-pinhome-311417e05b6d",
       "location": {
-        "lat": -6.228442,
-        "lng": 106.88515,
-        "precision": "approximate",
-        "label": "Perkiraan portal pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-murah-2-kamar-semi-furnished-di-bassura-city-di-bassura-city",
-        "method": "Pencocokan titik publik dari detail penawaran",
-        "checkedAt": "2026-11-25"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Perkiraan portal. Jarak garis lurus dari acuan. Konfirmasi titik unit dan rute aktual."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 0,76 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-417aea29c8f2",
@@ -11754,16 +11738,8 @@
     },
     {
       "rentalId": "sewa-pinhome-128dcdd6bbcd",
-      "location": {
-        "lat": -6.564847,
-        "lng": 106.860894,
-        "precision": "approximate",
-        "label": "Citaringgul, Babakan Madang, Kab. Bogor",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-citaringgul",
-        "checkedAt": "2026-11-26"
-      },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara."
     },
     {
       "rentalId": "sewa-pinhome-f2a5cce0a899",
@@ -11820,15 +11796,15 @@
     {
       "rentalId": "sewa-pinhome-1dbb3ff12c22",
       "location": {
-        "lat": -6.160082,
-        "lng": 106.714443,
-        "precision": "approximate",
+        "lat": -6.155685,
+        "lng": 106.719341,
+        "precision": "complex",
         "label": "Green Park View",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-park-view-35",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.travelio.com/En/sewa-apartemen/green-park-view-daan-mogot/harian",
+        "method": "Titik peta Travelio dan gedung Green Park View di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Green Park View di Jl. Daan Mogot KM 14, Duri Kosambi, Cengkareng, Jakarta Barat. Pin portal lama berbeda sekitar 0,73 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-29b4c5d276ea",
@@ -11911,15 +11887,15 @@
     {
       "rentalId": "sewa-pinhome-7bca3a22ebe4",
       "location": {
-        "lat": -6.25025,
-        "lng": 106.873629,
-        "precision": "approximate",
+        "lat": -6.255865,
+        "lng": 106.867691,
+        "precision": "building",
         "label": "Menara Cawang",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-menara-cawang-4",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.openstreetmap.org/way/120161328",
+        "method": "Tapak OpenStreetMap dan alamat Rusunami Menara Cawang dalam DIKPLHD DKI",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Menara Cawang di Jl. SMA 14, Cawang, Kramat Jati, Jakarta Timur. Pin portal lama berbeda sekitar 0,91 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-5a265838c566",
@@ -12249,15 +12225,15 @@
     {
       "rentalId": "sewa-pinhome-40050b169b00",
       "location": {
-        "lat": -6.153974,
-        "lng": 106.719571,
-        "precision": "approximate",
+        "lat": -6.155685,
+        "lng": 106.719341,
+        "precision": "complex",
         "label": "Green Park View",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-park-view-59",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.travelio.com/En/sewa-apartemen/green-park-view-daan-mogot/harian",
+        "method": "Titik peta Travelio dan gedung Green Park View di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Green Park View di Jl. Daan Mogot KM 14, Duri Kosambi, Cengkareng, Jakarta Barat. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-47c6bffc62ee",
@@ -12600,28 +12576,28 @@
     {
       "rentalId": "sewa-pinhome-f7b9412f9f97",
       "location": {
-        "lat": -6.228407,
-        "lng": 106.857718,
-        "precision": "approximate",
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
         "label": "Bassura City",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-hook-furnished-free-ipl-di-apartemen-bassura-city",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 2,59 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-1fd63f7c37f4",
       "location": {
-        "lat": -6.236527,
-        "lng": 106.751266,
-        "precision": "approximate",
+        "lat": -6.193067,
+        "lng": 106.756736,
+        "precision": "complex",
         "label": "Puri Park View",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-puri-park-view-35",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.travelio.com/sewa-apartemen/puri-park-view-apartment/full-furnished",
+        "method": "Titik peta gedung Travelio; alamat Jl. Pesanggrahan di Meruya Utara",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Puri Park View di Meruya Utara, Kembangan, Jakarta Barat. Pin portal lama berbeda sekitar 4,87 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-53510cb5021f",
@@ -12873,15 +12849,15 @@
     {
       "rentalId": "sewa-pinhome-f2bd0195b3d0",
       "location": {
-        "lat": -6.238581,
-        "lng": 106.755384,
-        "precision": "approximate",
+        "lat": -6.193067,
+        "lng": 106.756736,
+        "precision": "complex",
         "label": "Puri Park View",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-bagus-di-puri-park-view",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.travelio.com/sewa-apartemen/puri-park-view-apartment/full-furnished",
+        "method": "Titik peta gedung Travelio; alamat Jl. Pesanggrahan di Meruya Utara",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Puri Park View di Meruya Utara, Kembangan, Jakarta Barat. Pin portal lama berbeda sekitar 5,06 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-aa83a6a69eba",
@@ -13094,15 +13070,15 @@
     {
       "rentalId": "sewa-pinhome-ee233b368a31",
       "location": {
-        "lat": -6.253389,
-        "lng": 106.990858,
-        "precision": "approximate",
+        "lat": -6.257029,
+        "lng": 106.990174,
+        "precision": "complex",
         "label": "Kemang View",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kemang-view-apartemen",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.travelio.com/sewa-apartemen/kemang-view/unfurnished/1bedroom/harian",
+        "method": "Peta gedung Travelio dan tapak Kemang View di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Kemang View di Jl. Raya Pekayon No. 2A, Pekayon Jaya, Bekasi Selatan. Pin portal lama berbeda sekitar 0,41 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-4366957a05aa",
@@ -13120,15 +13096,15 @@
     {
       "rentalId": "sewa-pinhome-ff56811633dc",
       "location": {
-        "lat": -6.245886,
-        "lng": 106.871229,
-        "precision": "approximate",
+        "lat": -6.255865,
+        "lng": 106.867691,
+        "precision": "building",
         "label": "Menara Cawang",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-menara-cawang-3",
-        "checkedAt": "2026-11-26"
+        "url": "https://www.openstreetmap.org/way/120161328",
+        "method": "Tapak OpenStreetMap dan alamat Rusunami Menara Cawang dalam DIKPLHD DKI",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
+      "note": "Titik acuan gedung/kompleks Menara Cawang di Jl. SMA 14, Cawang, Kramat Jati, Jakarta Timur. Pin portal lama berbeda sekitar 1,18 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-56deac345215",
@@ -14121,15 +14097,15 @@
     {
       "rentalId": "sewa-pinhome-9df450a452e7",
       "location": {
-        "lat": -6.121549,
-        "lng": 106.807019,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pluit-sea-view-4",
-        "method": "Titik publik pada detail penawaran; dicocokkan dengan batas BIG",
-        "checkedAt": "2026-11-26"
+        "lat": -6.121077,
+        "lng": 106.807122,
+        "precision": "complex",
+        "label": "Pluit Sea View",
+        "url": "https://jendela360.com/sewa-apartemen-pluit-sea-view/PSVA008",
+        "method": "Titik gedung pada halaman Pluit Sea View di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Titik acuan gedung/portal, bukan koordinat unit. Jarak garis lurus; verifikasi lokasi pintu masuk dan rute aktual."
+      "note": "Titik acuan gedung/kompleks Pluit Sea View di Penjaringan, Jakarta Utara. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-501073ef61ac",
@@ -14693,80 +14669,80 @@
     {
       "rentalId": "sewa-pinhome-8d0ae4289063",
       "location": {
-        "lat": -6.228577,
-        "lng": 106.853118,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apartemen-bassura-city-2",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 3,09 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-37c008f72ea3",
       "location": {
-        "lat": -6.226424,
-        "lng": 106.85842,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-bedroom-furnished-free-ipl-di-apt-bassura-city-di-apartemen-bassura-city",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 2,48 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-789b00bf6471",
       "location": {
-        "lat": -6.209755,
-        "lng": 107.02398,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-20m-di-apartemen-metropolitan-park",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.2093,
+        "lng": 107.023,
+        "precision": "complex",
+        "label": "Metropolitan Park",
+        "url": "https://jendela360.com/jual-apartemen-metropolitan-park-bekasi/MPBA001",
+        "method": "Titik peta gedung Jendela360 dan nama gedung di direktori Pinhome",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Metropolitan Park di Jl. Lingkar Utara, Harapan Baru, Bekasi Utara. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-f281e0801030",
       "location": {
-        "lat": -6.180601,
-        "lng": 106.959816,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-cleon-park-furnish-jakarta-garden-city-di-cleon-park",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Pin portal lama berbeda sekitar 0,74 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-53ded6eea441",
       "location": {
-        "lat": -6.229052,
-        "lng": 106.888827,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-41",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 1,11 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-5a8744ea5c77",
       "location": {
-        "lat": -6.229052,
-        "lng": 106.888827,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-53",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 1,11 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-4a9212b6689b",
@@ -14774,324 +14750,300 @@
         "lat": -6.311164,
         "lng": 106.924198,
         "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
+        "label": "Grand Dhika City Jatiwarna (pin portal)",
         "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-grand-dhika-city-jatiwarna",
         "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Judul iklan Pinhome menyebut Grand Dhika City Jatiwarna. Pin portal tetap berketelitian perkiraan; konfirmasi pintu dan unit."
     },
     {
       "rentalId": "sewa-pinhome-3a8f95d12d23",
       "location": {
-        "lat": -6.251603,
-        "lng": 106.861263,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-16",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik peta Jendela360 dan nama kelurahan dalam putusan PTA Jakarta",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pancoran Riverside di Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-99f9d474acde",
       "location": {
-        "lat": -6.236459,
-        "lng": 106.769158,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartement-pakubuwono-terrace-tower-utara",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik peta Jendela360 untuk Pakubuwono Terrace di No. 99",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pakubuwono Terrace di Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-9b07cdce1751",
       "location": {
-        "lat": -6.229052,
-        "lng": 106.888827,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-bassura-city-41",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Peta kompleks OpenStreetMap dan alamat BP Tapera",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Bassura City di Cipinang Besar Selatan, Jatinegara, Jakarta Timur. Pin portal lama berbeda sekitar 1,11 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-3266c380ceb2",
       "location": {
-        "lat": -6.17686,
-        "lng": 106.954376,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-dc9b394f5c36",
       "location": {
-        "lat": -6.17686,
-        "lng": 106.954376,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-apartemen",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-5c095a9e1999",
-      "location": {
-        "lat": -6.375287,
-        "lng": 106.901607,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harjamukti",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
-      },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara."
     },
     {
       "rentalId": "sewa-pinhome-71cfb439f1d2",
-      "location": {
-        "lat": -6.253251,
-        "lng": 106.952346,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-jatibening",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
-      },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara."
     },
     {
       "rentalId": "sewa-pinhome-287c7a679a1d",
       "location": {
-        "lat": -6.251574,
-        "lng": 106.861384,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-19",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik peta Jendela360 dan nama kelurahan dalam putusan PTA Jakarta",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pancoran Riverside di Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-0954b4f16bba",
       "location": {
-        "lat": -6.251781,
-        "lng": 106.861914,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-6",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik peta Jendela360 dan nama kelurahan dalam putusan PTA Jakarta",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pancoran Riverside di Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-775841f0d381",
-      "location": {
-        "lat": -6.236041,
-        "lng": 106.769051,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sewa-unit-apartemen-tipe-studio-full-furnish",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
-      },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "location": null,
+      "note": "Iklan menyebut kawasan, tetapi nama gedung/kompleks dan kecocokan pin lama belum bisa diverifikasi. Listing tetap tersedia di daftar; titik disembunyikan sementara."
     },
     {
       "rentalId": "sewa-pinhome-733906062f50",
       "location": {
-        "lat": -6.176796,
-        "lng": 106.879011,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-semi-furnish-lantai-37",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175325,
+        "lng": 106.892628,
+        "precision": "building",
+        "label": "Tifolia",
+        "url": "https://jendela360.com/sewa-apartemen-tifolia-apartment",
+        "method": "Titik gedung Jendela360 dan bangunan bernama sama di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Tifolia di Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur. Pin portal lama berbeda sekitar 1,51 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-a2575da32b61",
       "location": {
-        "lat": -6.176796,
-        "lng": 106.879011,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tifolia-2br-unfurnish-view-pacuan-kuda",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175325,
+        "lng": 106.892628,
+        "precision": "building",
+        "label": "Tifolia",
+        "url": "https://jendela360.com/sewa-apartemen-tifolia-apartment",
+        "method": "Titik gedung Jendela360 dan bangunan bernama sama di OpenStreetMap",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Tifolia di Jl. Perintis Kemerdekaan, Pulomas, Jakarta Timur. Pin portal lama berbeda sekitar 1,51 km. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-7642ac5b44ab",
       "location": {
-        "lat": -6.375202,
-        "lng": 106.903018,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-2",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-ce42c9b23649",
       "location": {
-        "lat": -6.374984,
-        "lng": 106.903123,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-trans-park-cibubur-3",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-347e6a7e03bb",
       "location": {
-        "lat": -6.375676,
-        "lng": 106.902184,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-6",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-3116f8103619",
       "location": {
-        "lat": -6.374846,
-        "lng": 106.902107,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-cibubur-tower-aurora",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-615dacaba809",
       "location": {
-        "lat": -6.375274,
-        "lng": 106.901607,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnished-di-transpark-cibubur-di-apartment-transpark-cibubur",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-0e0d1e32fa56",
       "location": {
-        "lat": -6.237299,
-        "lng": 106.768966,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-full-furnished-siap-huni-di-apartemen-pakubuwono-terrace-1",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik peta Jendela360 untuk Pakubuwono Terrace di No. 99",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pakubuwono Terrace di Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-df44275fee32",
       "location": {
-        "lat": -6.23735,
-        "lng": 106.767786,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-studio-siap-huni-di-apartemen-pakubuwono-terrace",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik peta Jendela360 untuk Pakubuwono Terrace di No. 99",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pakubuwono Terrace di Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-ab34fff18f8c",
       "location": {
-        "lat": -6.237275,
-        "lng": 106.769115,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-pakubuwono-terrace-type-studio-full-furnished-di-apartemen-pakubuwono-terrace",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik peta Jendela360 untuk Pakubuwono Terrace di No. 99",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pakubuwono Terrace di Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-ad83aee6c46e",
       "location": {
-        "lat": -6.176699,
-        "lng": 106.954591,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-full-furnished-siap-huni-di-apartemen-cleon-park-jakarta-garden-city",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-44d31c7ec6be",
       "location": {
-        "lat": -6.237174,
-        "lng": 106.769349,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-studio-harga-murah-di-pakubuwono-terrace",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik peta Jendela360 untuk Pakubuwono Terrace di No. 99",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Pakubuwono Terrace di Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-e89cc70c02af",
       "location": {
-        "lat": -6.375729,
-        "lng": 106.901996,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-type-studio-di-transpark-cibubur",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik peta dan alamat Transpark Cibubur di Jendela360",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Transpark Cibubur di Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-eb9fed076da9",
       "location": {
-        "lat": -6.176699,
-        "lng": 106.954591,
-        "precision": "approximate",
-        "label": "Pin perkiraan pinhome",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-apart-cleon-park-jakarta-garden-city-di-cleo-park",
-        "method": "Titik portal dicocokkan dengan poligon BIG",
-        "checkedAt": "2026-11-29"
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Tapak Cleon Park di OpenStreetMap dan lokasi proyek pengembang",
+        "checkedAt": "2026-11-30"
       },
-      "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+      "note": "Titik acuan gedung/kompleks Cleon Park di Jakarta Garden City, Cakung Timur, Jakarta Timur. Posisi tower, unit dan pintu masuk perlu konfirmasi."
     },
     {
       "rentalId": "sewa-pinhome-e377d4474bd4",
