@@ -4,6 +4,7 @@ export const AREAS = [
   "Depok",
   "Tangerang",
   "Bekasi",
+  "Karawang",
 ] as const;
 export type Area = (typeof AREAS)[number];
 export type HousingType = "Rumah" | "Apartemen" | "Kos";

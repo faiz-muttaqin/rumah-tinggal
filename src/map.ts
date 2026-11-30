@@ -52,6 +52,7 @@ export const AREA_COLORS: Record<Area, string> = {
   Depok: "#9b78a1",
   Tangerang: "#8d994b",
   Bekasi: "#5b8fa7",
+  Karawang: "#b17a55",
 };
 
 export type TransitMode = "MRT" | "LRT" | "TransJakarta";
@@ -252,6 +253,8 @@ export class HousingMap {
               AREA_COLORS.Tangerang,
               "Bekasi",
               AREA_COLORS.Bekasi,
+              "Karawang",
+              AREA_COLORS.Karawang,
               "#829483",
             ],
             "fill-opacity": 0.14,

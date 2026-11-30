@@ -814,6 +814,9 @@ select {
 .area-bekasi {
   background: #5b8fa7;
 }
+.area-karawang {
+  background: #b17a55;
+}
 .card-number {
   color: var(--soft-ink, #a8b09f);
   font-size: 11px;

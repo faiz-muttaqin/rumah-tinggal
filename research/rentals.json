@@ -40089,6 +40089,1885 @@
       "verdict": "partial",
       "lastChecked": "2026-11-30",
       "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.54 km garis lurus ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-3f2619123794",
+      "title": "Apartemen Transpark Cibubur",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
+      "rent": {
+        "amount": 2600000,
+        "period": "monthly",
+        "quote": "Rp2.600.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-transpark",
+        "pageDate": "2025-06-13",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 24.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.600.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-transpark"
+        },
+        {
+          "quote": "Acuan gedung Transpark Cibubur",
+          "url": "https://jendela360.com/info/review-jujur-apartemen-transpark-cibubur/"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-transpark",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-13",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.70 km garis lurus ke Harjamukti."
+    },
+    {
+      "id": "sewa-pinhome-2bf13fdb43ce",
+      "title": "Apartemen Menteng Square 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kenari, Senen, Jakarta Pusat",
+      "buildingOrCluster": "Menteng Square",
+      "rent": {
+        "amount": 37000000,
+        "period": "yearly",
+        "quote": "Rp37.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-kamar-bulanan-di-menteng-square",
+        "pageDate": "2026-08-12",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp37.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-kamar-bulanan-di-menteng-square"
+        },
+        {
+          "quote": "Acuan gedung Menteng Square",
+          "url": "https://ditmutunakes.kemkes.go.id/index.php/detail-institusi/lembaga-pendidikan-dan-pelatihan-kolegium-psikiatri/4f546335"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-kamar-bulanan-di-menteng-square",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.14 km garis lurus ke Manggarai."
+    },
+    {
+      "id": "sewa-pinhome-7b8009df04c4",
+      "title": "Apartemen Menteng Square 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kenari, Senen, Jakarta Pusat",
+      "buildingOrCluster": "Menteng Square",
+      "rent": {
+        "amount": 4200000,
+        "period": "monthly",
+        "quote": "Rp4.200.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-br-di-menteng-square-dwkat-rscm-bisa-bulanan-di-menteng-square",
+        "pageDate": "2026-08-09",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.200.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-br-di-menteng-square-dwkat-rscm-bisa-bulanan-di-menteng-square"
+        },
+        {
+          "quote": "Acuan gedung Menteng Square",
+          "url": "https://ditmutunakes.kemkes.go.id/index.php/detail-institusi/lembaga-pendidikan-dan-pelatihan-kolegium-psikiatri/4f546335"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2-br-di-menteng-square-dwkat-rscm-bisa-bulanan-di-menteng-square",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.14 km garis lurus ke Manggarai."
+    },
+    {
+      "id": "sewa-pinhome-3bd1382dfa59",
+      "title": "Apartemen Menteng Square 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kenari, Senen, Jakarta Pusat",
+      "buildingOrCluster": "Menteng Square",
+      "rent": {
+        "amount": 3400000,
+        "period": "monthly",
+        "quote": "Rp3.400.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-1-kamar-per-3-bln-menteng-square-di-menteng-square",
+        "pageDate": "2026-08-08",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 27.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.400.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-1-kamar-per-3-bln-menteng-square-di-menteng-square"
+        },
+        {
+          "quote": "Acuan gedung Menteng Square",
+          "url": "https://ditmutunakes.kemkes.go.id/index.php/detail-institusi/lembaga-pendidikan-dan-pelatihan-kolegium-psikiatri/4f546335"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-1-kamar-per-3-bln-menteng-square-di-menteng-square",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-08",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.14 km garis lurus ke Manggarai."
+    },
+    {
+      "id": "sewa-pinhome-04ee34027c30",
+      "title": "Apartemen Salemba Residence 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Paseban, Senen, Jakarta Pusat",
+      "buildingOrCluster": "Salemba Residence",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-40m-di-apartment-salemba-residence",
+        "pageDate": "2026-08-06",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 40.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-40m-di-apartment-salemba-residence"
+        },
+        {
+          "quote": "Acuan gedung Salemba Residence",
+          "url": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2016KEPGUB00311994.pdf"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-40m-di-apartment-salemba-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-06",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.84 km garis lurus ke Manggarai."
+    },
+    {
+      "id": "sewa-pinhome-3bc80cd943f3",
+      "title": "Apartemen Marina Mediterania Residences 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Ancol, Pademangan, Jakarta Utara",
+      "buildingOrCluster": "Marina Mediterania Residences",
+      "rent": {
+        "amount": 45000000,
+        "period": "yearly",
+        "quote": "Rp45.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-ancol-45-meter-di-marina-bay",
+        "pageDate": "2026-08-13",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 45.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp45.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-ancol-45-meter-di-marina-bay"
+        },
+        {
+          "quote": "Acuan gedung Marina Mediterania Residences",
+          "url": "https://www.agungpodomoroland.com/en/projects/detail/75/marina-mediterania-residences"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-ancol-45-meter-di-marina-bay",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-13",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.24 km garis lurus ke Ancol."
+    },
+    {
+      "id": "sewa-pinhome-e9ca6e6bf326",
+      "title": "Apartemen Sky Terrace Lagoon Condo 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kalideres, Kalideres, Jakarta Barat",
+      "buildingOrCluster": "Sky Terrace Lagoon Condo",
+      "rent": {
+        "amount": 60000000,
+        "period": "yearly",
+        "quote": "Rp60.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sky-terrace-di-daan-mogot-baru-di-apartemen-sky-terrace-daan-mogot",
+        "pageDate": "2026-08-14",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 40.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp60.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sky-terrace-di-daan-mogot-baru-di-apartemen-sky-terrace-daan-mogot"
+        },
+        {
+          "quote": "Acuan gedung Sky Terrace Lagoon Condo",
+          "url": "https://jdih.jakarta.go.id/dokumen/detail/2426"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sky-terrace-di-daan-mogot-baru-di-apartemen-sky-terrace-daan-mogot",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-14",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.70 km garis lurus ke Rawa Buaya."
+    },
+    {
+      "id": "sewa-pinhome-564adbb1695d",
+      "title": "Apartemen City Park Apartment 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cengkareng Timur, Cengkareng, Jakarta Barat",
+      "buildingOrCluster": "City Park Apartment",
+      "rent": {
+        "amount": 26000000,
+        "period": "yearly",
+        "quote": "Rp26.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-city-park-apartment-twr-a",
+        "pageDate": "2026-08-12",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp26.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-city-park-apartment-twr-a"
+        },
+        {
+          "quote": "Acuan gedung City Park Apartment",
+          "url": "https://barat.jakarta.go.id/index.php/berita/sudis-perhubungan-jakbar-tindak-111-motor-di-cengkareng-timur"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-city-park-apartment-twr-a",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.27 km garis lurus ke Bojong Indah."
+    },
+    {
+      "id": "sewa-pinhome-3b60843fc431",
+      "title": "Apartemen Green Central City 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Jl. Gajah Mada No. 188, Glodok, Taman Sari, Jakarta Barat",
+      "buildingOrCluster": "Green Central City",
+      "rent": {
+        "amount": 42000000,
+        "period": "yearly",
+        "quote": "Rp42.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-green-central-city-gajah-mada-di-pusat-jakarta-di-green-central-city",
+        "pageDate": "2026-08-10",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 41.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp42.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-green-central-city-gajah-mada-di-pusat-jakarta-di-green-central-city"
+        },
+        {
+          "quote": "Acuan gedung Green Central City",
+          "url": "https://jendela360.com/sewa-apartemen-green-central-city-apartment"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-green-central-city-gajah-mada-di-pusat-jakarta-di-green-central-city",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-10",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.25 km garis lurus ke Grogol."
+    },
+    {
+      "id": "sewa-pinhome-dc26cd0e54c9",
+      "title": "Apartemen West Vista",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Duri Kosambi, Cengkareng, Jakarta Barat",
+      "buildingOrCluster": "West Vista",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-west-vista-9",
+        "pageDate": "2026-08-05",
+        "minimumMonths": 3
+      },
+      "bedrooms": null,
+      "sizeM2": 37.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-west-vista-9"
+        },
+        {
+          "quote": "Acuan gedung West Vista",
+          "url": "https://www.keppel.com/realestate/id/en/Inspiration/Hand-Over-Event-Of-The-Crest-West-Vista-At-Puri-Apartment-By-Keppel-Land"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-west-vista-9",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.67 km garis lurus ke Rawa Buaya."
+    },
+    {
+      "id": "sewa-pinhome-04410d4cad64",
+      "title": "Apartemen Kalibata City Apartment 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Pancoran, Jakarta Selatan",
+      "buildingOrCluster": "Kalibata City Apartment",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-residence-tower-gaharu-lt15",
+        "pageDate": "2026-08-12",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-residence-tower-gaharu-lt15"
+        },
+        {
+          "quote": "Acuan gedung Kalibata City Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-kalibata-city-apartment/KLCB027"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-residence-tower-gaharu-lt15",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.43 km garis lurus ke Duren Kalibata."
+    },
+    {
+      "id": "sewa-pinhome-54b742edf396",
+      "title": "Apartemen Kebagusan City Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kebagusan, Jakarta Selatan",
+      "buildingOrCluster": "Kebagusan City Apartment",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kebagusan-city-apartment-tower-b",
+        "pageDate": "2026-11-03",
+        "minimumMonths": 6
+      },
+      "bedrooms": null,
+      "sizeM2": 27.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kebagusan-city-apartment-tower-b"
+        },
+        {
+          "quote": "Acuan gedung Kebagusan City Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-kebagusan-city-apartment/KGCA129"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kebagusan-city-apartment-tower-b",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-11-03",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 6 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.39 km garis lurus ke Tanjung Barat."
+    },
+    {
+      "id": "sewa-pinhome-5da603b580c2",
+      "title": "Apartemen Sentra Timur Residence 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung, Jakarta Timur",
+      "buildingOrCluster": "Sentra Timur Residence",
+      "rent": {
+        "amount": 18000000,
+        "period": "yearly",
+        "quote": "Rp18.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-depan-terminal-pulogebang-cakung-sangat-strategis-di-apartemen-sentra-timur-residence",
+        "pageDate": "2026-08-09",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 30.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp18.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-depan-terminal-pulogebang-cakung-sangat-strategis-di-apartemen-sentra-timur-residence"
+        },
+        {
+          "quote": "Acuan gedung Sentra Timur Residence",
+          "url": "https://jendela360.com/sewa-apartemen-sentra-timur-residence/STRA003"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-depan-terminal-pulogebang-cakung-sangat-strategis-di-apartemen-sentra-timur-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.76 km garis lurus ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-c8ca9de40bbd",
+      "title": "Apartemen Sentra Timur Residence 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung, Jakarta Timur",
+      "buildingOrCluster": "Sentra Timur Residence",
+      "rent": {
+        "amount": 20000000,
+        "period": "yearly",
+        "quote": "Rp20.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-sangat-strategis-di-kota-jakarta-di-apartemen-sentra-timur-residence",
+        "pageDate": "2026-08-09",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 36.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp20.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-sangat-strategis-di-kota-jakarta-di-apartemen-sentra-timur-residence"
+        },
+        {
+          "quote": "Acuan gedung Sentra Timur Residence",
+          "url": "https://jendela360.com/sewa-apartemen-sentra-timur-residence/STRA003"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-sangat-strategis-di-kota-jakarta-di-apartemen-sentra-timur-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.76 km garis lurus ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-06a51c0057d4",
+      "title": "Apartemen Sentra Timur Residence 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cakung, Jakarta Timur",
+      "buildingOrCluster": "Sentra Timur Residence",
+      "rent": {
+        "amount": 24000000,
+        "period": "yearly",
+        "quote": "Rp24.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-super-strategis-di-jaktim-depan-terminl-pulogebang-di-apartemen-sentra-timur-residence",
+        "pageDate": "2026-08-09",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 36.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp24.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-super-strategis-di-jaktim-depan-terminl-pulogebang-di-apartemen-sentra-timur-residence"
+        },
+        {
+          "quote": "Acuan gedung Sentra Timur Residence",
+          "url": "https://jendela360.com/sewa-apartemen-sentra-timur-residence/STRA003"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-super-strategis-di-jaktim-depan-terminl-pulogebang-di-apartemen-sentra-timur-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.76 km garis lurus ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-ea2edff87678",
+      "title": "Apartemen Bassura City 3 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
+      "rent": {
+        "amount": 44000000,
+        "period": "yearly",
+        "quote": "Rp44.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-3-kamar-kosongan-free-ipl-lantai-sedang-di-basura-di-apartemen-bassura-city",
+        "pageDate": "2026-08-05",
+        "minimumMonths": 12
+      },
+      "bedrooms": 3,
+      "sizeM2": 48.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp44.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-3-kamar-kosongan-free-ipl-lantai-sedang-di-basura-di-apartemen-bassura-city"
+        },
+        {
+          "quote": "Acuan gedung Bassura City",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/CKG0310072022R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-3-kamar-kosongan-free-ipl-lantai-sedang-di-basura-di-apartemen-bassura-city",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.46 km garis lurus ke Jatinegara."
+    },
+    {
+      "id": "sewa-pinhome-bd4896ea28d3",
+      "title": "Studio The Springlake Summarecon",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Summarecon Bekasi, Bekasi",
+      "buildingOrCluster": "The Springlake Summarecon",
+      "rent": {
+        "amount": 25000000,
+        "period": "yearly",
+        "quote": "Rp25.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-furnish-springlake-sumarecon-bekasi-di-springlake-summarecon",
+        "pageDate": "2026-08-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 0,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp25.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-furnish-springlake-sumarecon-bekasi-di-springlake-summarecon"
+        },
+        {
+          "quote": "Acuan gedung The Springlake Summarecon",
+          "url": "https://jendela360.com/sewa-apartemen-the-springlake-summarecon/SPLA186"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-studio-furnish-springlake-sumarecon-bekasi-di-springlake-summarecon",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.54 km garis lurus ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-59d7af212f0f",
+      "title": "Apartemen The Springlake Summarecon 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Summarecon Bekasi, Bekasi",
+      "buildingOrCluster": "The Springlake Summarecon",
+      "rent": {
+        "amount": 47000000,
+        "period": "yearly",
+        "quote": "Rp47.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-springlake-2-br-furnish-sumarecon-bekasi-selatan-di-springlake-summarecon-bekasi",
+        "pageDate": "2026-08-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 35.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp47.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-springlake-2-br-furnish-sumarecon-bekasi-selatan-di-springlake-summarecon-bekasi"
+        },
+        {
+          "quote": "Acuan gedung The Springlake Summarecon",
+          "url": "https://jendela360.com/sewa-apartemen-the-springlake-summarecon/SPLA186"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-springlake-2-br-furnish-sumarecon-bekasi-selatan-di-springlake-summarecon-bekasi",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.54 km garis lurus ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-1080d59fc766",
+      "title": "Apartemen The Springlake Summarecon 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Summarecon Bekasi, Bekasi",
+      "buildingOrCluster": "The Springlake Summarecon",
+      "rent": {
+        "amount": 43000000,
+        "period": "yearly",
+        "quote": "Rp43.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-2-br-springlake-summarecon-bekasi-di-sewa-unit-2-br-apart-springlake-summarecon-bekasi",
+        "pageDate": "2026-08-10",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 42.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp43.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-2-br-springlake-summarecon-bekasi-di-sewa-unit-2-br-apart-springlake-summarecon-bekasi"
+        },
+        {
+          "quote": "Acuan gedung The Springlake Summarecon",
+          "url": "https://jendela360.com/sewa-apartemen-the-springlake-summarecon/SPLA186"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-unit-2-br-springlake-summarecon-bekasi-di-sewa-unit-2-br-apart-springlake-summarecon-bekasi",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-10",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.54 km garis lurus ke Bekasi."
+    },
+    {
+      "id": "sewa-pinhome-885a023a2d56",
+      "title": "Apartemen Meikarta Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Cikarang, Bekasi",
+      "buildingOrCluster": "Meikarta Apartment",
+      "rent": {
+        "amount": 30000000,
+        "period": "yearly",
+        "quote": "Rp30.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sangat-strategist-di-pusat-cikarang-di-meikarta-newvile",
+        "pageDate": "2026-08-13",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 30.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp30.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sangat-strategist-di-pusat-cikarang-di-meikarta-newvile"
+        },
+        {
+          "quote": "Acuan gedung Meikarta Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-meikarta-apartment/MEIA117"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-sangat-strategist-di-pusat-cikarang-di-meikarta-newvile",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-13",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-859557299a84",
+      "title": "Apartemen Meikarta Apartment 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Cikarang, Bekasi",
+      "buildingOrCluster": "Meikarta Apartment",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnish-2-br-di-meikarta",
+        "pageDate": "2026-08-13",
+        "minimumMonths": 3
+      },
+      "bedrooms": 2,
+      "sizeM2": 55.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnish-2-br-di-meikarta"
+        },
+        {
+          "quote": "Acuan gedung Meikarta Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-meikarta-apartment/MEIA117"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-full-furnish-2-br-di-meikarta",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-13",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-9ff4a250a21e",
+      "title": "Apartemen Transpark Cibubur 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Jl. Alternatif Cibubur No. 230, Harjamukti, Cimanggis, Depok",
+      "buildingOrCluster": "Transpark Cibubur",
+      "rent": {
+        "amount": 60000000,
+        "period": "yearly",
+        "quote": "Rp60.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-cibubur-di-transpark-cibubur-tower-borealis",
+        "pageDate": "2026-08-13",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 44.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp60.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-cibubur-di-transpark-cibubur-tower-borealis"
+        },
+        {
+          "quote": "Acuan gedung Transpark Cibubur",
+          "url": "https://jendela360.com/info/review-jujur-apartemen-transpark-cibubur/"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-transpark-cibubur-di-transpark-cibubur-tower-borealis",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-13",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.70 km garis lurus ke Harjamukti."
+    },
+    {
+      "id": "sewa-pinhome-8a337b0990b0",
+      "title": "Apartemen Royal Heights Apartment 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bogor",
+      "locationText": "Pakuan, Bogor",
+      "buildingOrCluster": "Royal Heights Apartment",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-royal-heights-royal-tajur-full-furnished-di-royal-heights-apartment",
+        "pageDate": "2026-07-05",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 24.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-royal-heights-royal-tajur-full-furnished-di-royal-heights-apartment"
+        },
+        {
+          "quote": "Acuan gedung Royal Heights Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-royal-heights-apartment/RHAC004"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-royal-heights-royal-tajur-full-furnished-di-royal-heights-apartment",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-07-05",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-d37db539e2fa",
+      "title": "Apartemen Bogor Icon",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bogor",
+      "locationText": "Cibadak, Tanah Sareal, Kota Bogor",
+      "buildingOrCluster": "Bogor Icon",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bogor-icon",
+        "pageDate": "2026-04-02",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 23.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bogor-icon"
+        },
+        {
+          "quote": "Acuan gedung Bogor Icon",
+          "url": "https://jendela360.com/sewa-apartemen-bogor-icon-apartment"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bogor-icon",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-04-02",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.44 km garis lurus ke Cilebut."
+    },
+    {
+      "id": "sewa-pinhome-c4a5310cf7a3",
+      "title": "Studio Kota Ayodhya Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Cikokol, Tangerang",
+      "buildingOrCluster": "Kota Ayodhya Apartment",
+      "rent": {
+        "amount": 15000000,
+        "period": "yearly",
+        "quote": "Rp15.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kota-ayodhya-4",
+        "pageDate": "2026-08-11",
+        "minimumMonths": 12
+      },
+      "bedrooms": 0,
+      "sizeM2": 23.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp15.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kota-ayodhya-4"
+        },
+        {
+          "quote": "Acuan gedung Kota Ayodhya Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-kota-ayodhya-apartment/ADYC207"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kota-ayodhya-4",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Harga utama iklan tertulis Rp15 juta per tahun dengan minimum 12 bulan. Judul metadata portal menulis per bulan. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 2.57 km garis lurus ke Tangerang."
+    },
+    {
+      "id": "sewa-pinhome-5a40be5492cc",
+      "title": "Apartemen Springwood Residence 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Alam Sutera, Tangerang",
+      "buildingOrCluster": "Springwood Residence",
+      "rent": {
+        "amount": 47000000,
+        "period": "yearly",
+        "quote": "Rp47.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2br-di-springwood-dekat-binus-alam-sutera-di-springwood-residence",
+        "pageDate": "2026-08-09",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 40.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp47.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2br-di-springwood-dekat-binus-alam-sutera-di-springwood-residence"
+        },
+        {
+          "quote": "Acuan gedung Springwood Residence",
+          "url": "https://jendela360.com/sewa-apartemen-springwood-residence/SWRA210"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-2br-di-springwood-dekat-binus-alam-sutera-di-springwood-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-09",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-9e2eca79cc00",
+      "title": "Apartemen Serpong Green View Apartment",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Serpong, Tangerang Selatan",
+      "buildingOrCluster": "Serpong Green View Apartment",
+      "rent": {
+        "amount": 2200000,
+        "period": "monthly",
+        "quote": "Rp2.200.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-serpong-greenview",
+        "pageDate": "2026-08-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.200.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-serpong-greenview"
+        },
+        {
+          "quote": "Acuan gedung Serpong Green View Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-serpong-green-view-apartment/SGVA127"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-serpong-greenview",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-89505df69a57",
+      "title": "Studio U Residence Karawaci",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Karawaci, Tangerang",
+      "buildingOrCluster": "U Residence Karawaci",
+      "rent": {
+        "amount": 43000000,
+        "period": "yearly",
+        "quote": "Rp43.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-u-residence-karawaci-tower-1-studio-full-furnished-di-u-residence",
+        "pageDate": "2026-08-12",
+        "minimumMonths": 12
+      },
+      "bedrooms": 0,
+      "sizeM2": 32.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp43.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-u-residence-karawaci-tower-1-studio-full-furnished-di-u-residence"
+        },
+        {
+          "quote": "Acuan gedung U Residence Karawaci",
+          "url": "https://jendela360.com/sewa-apartemen-u-residence-karawaci/URKA438"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-u-residence-karawaci-tower-1-studio-full-furnished-di-u-residence",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-08-12",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-pinhome-28c03f862a20",
+      "title": "Apartemen Sentul Tower Apartment 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bogor",
+      "locationText": "Sentul, Bogor",
+      "buildingOrCluster": "Sentul Tower Apartment",
+      "rent": {
+        "amount": 5000000,
+        "period": "monthly",
+        "quote": "Rp5.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sentul-tower-apartment-tower-b",
+        "pageDate": "2026-11-19",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp5.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sentul-tower-apartment-tower-b"
+        },
+        {
+          "quote": "Acuan gedung Sentul Tower Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-sentul-tower-apartment/STLA015"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-sentul-tower-apartment-tower-b",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-11-19",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.66 km garis lurus ke Masjid Istiqomah IKEA Sentul City."
+    },
+    {
+      "id": "sewa-pinhome-35f7b4e071b0",
+      "title": "Apartemen Cleon Park 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Jakarta Garden City, Cakung Timur, Jakarta Timur",
+      "buildingOrCluster": "Cleon Park",
+      "rent": {
+        "amount": 60000000,
+        "period": "yearly",
+        "quote": "Rp60.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-3",
+        "pageDate": "2026-02-04",
+        "minimumMonths": 12
+      },
+      "bedrooms": 1,
+      "sizeM2": 32.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp60.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-3"
+        },
+        {
+          "quote": "Acuan gedung Cleon Park",
+          "url": "https://jakartagardencity.com/en/properties/apartment/Cleon%20Park%20Apartment"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-cleon-park-3",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2026-02-04",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 4.80 km garis lurus ke Cakung."
+    },
+    {
+      "id": "sewa-pinhome-4ad1e8aeefb4",
+      "title": "Apartemen Urbantown Serpong",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Serua, Ciputat, Tangerang Selatan",
+      "buildingOrCluster": "Urbantown Serpong",
+      "rent": {
+        "amount": 30000000,
+        "period": "yearly",
+        "quote": "Rp30.000.000/tahun",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-urbantown-serpong-3",
+        "pageDate": "2025-09-14",
+        "minimumMonths": 12
+      },
+      "bedrooms": null,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp30.000.000/tahun",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-urbantown-serpong-3"
+        },
+        {
+          "quote": "Acuan gedung Urbantown Serpong",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/CPT0410022022R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-urbantown-serpong-3",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-09-14",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.34 km garis lurus ke Masjid Al Amanah."
+    },
+    {
+      "id": "sewa-pinhome-72aab6f8adb5",
+      "title": "Apartemen Sentul Tower Apartment 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bogor",
+      "locationText": "Sentul, Bogor",
+      "buildingOrCluster": "Sentul Tower Apartment",
+      "rent": {
+        "amount": 5000000,
+        "period": "monthly",
+        "quote": "Rp5.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-30m-di-sentul-tower-apartemen",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 30.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp5.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-30m-di-sentul-tower-apartemen"
+        },
+        {
+          "quote": "Acuan gedung Sentul Tower Apartment",
+          "url": "https://jendela360.com/sewa-apartemen-sentul-tower-apartment/STLA015"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-30m-di-sentul-tower-apartemen",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.66 km garis lurus ke Masjid Istiqomah IKEA Sentul City."
+    },
+    {
+      "id": "sewa-pinhome-b8297dd256a5",
+      "title": "Apartemen Bassura City 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-59",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 3
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-59"
+        },
+        {
+          "quote": "Acuan gedung Bassura City",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/CKG0310072022R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-59",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.46 km garis lurus ke Jatinegara."
+    },
+    {
+      "id": "sewa-pinhome-c678613b2c2b",
+      "title": "Apartemen Bassura City 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Cipinang Besar Selatan, Jatinegara, Jakarta Timur",
+      "buildingOrCluster": "Bassura City",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-68",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 3
+      },
+      "bedrooms": 1,
+      "sizeM2": 28.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-68"
+        },
+        {
+          "quote": "Acuan gedung Bassura City",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/CKG0310072022R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-bassura-city-68",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.46 km garis lurus ke Jatinegara."
+    },
+    {
+      "id": "sewa-pinhome-34eadf36fd1b",
+      "title": "Apartemen Pancoran Riverside 2 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
+      "buildingOrCluster": "Pancoran Riverside",
+      "rent": {
+        "amount": 4000000,
+        "period": "monthly",
+        "quote": "Rp4.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp4.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6"
+        },
+        {
+          "quote": "Acuan gedung Pancoran Riverside",
+          "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
+    },
+    {
+      "id": "sewa-pinhome-6eb33e7b127c",
+      "title": "Apartemen Pakubuwono Terrace",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Jl. Ciledug Raya No. 99, Cipulir, Kebayoran Lama, Jakarta Selatan",
+      "buildingOrCluster": "Pakubuwono Terrace",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-jakarta-selatan-type-studio-full-furnished-di-apartemen-pakubuwono-terrace-2",
+        "pageDate": "2024-11-04",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-jakarta-selatan-type-studio-full-furnished-di-apartemen-pakubuwono-terrace-2"
+        },
+        {
+          "quote": "Acuan gedung Pakubuwono Terrace",
+          "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-jakarta-selatan-type-studio-full-furnished-di-apartemen-pakubuwono-terrace-2",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-11-04",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Judul menyebut studio. Kolom portal mencantumkan 1 kamar. Cek denah. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.23 km garis lurus ke Seskoal."
+    },
+    {
+      "id": "sewa-pinhome-4b876779f0d5",
+      "title": "Apartemen Urbantown Karawang 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Karawang",
+      "locationText": "Sukaluyu, Telukjambe Timur, Karawang",
+      "buildingOrCluster": "Urbantown Karawang",
+      "rent": {
+        "amount": 2800000,
+        "period": "monthly",
+        "quote": "Rp2.800.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-strategis-di-pp-urbantown-karawang",
+        "pageDate": "2024-03-15",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.800.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-strategis-di-pp-urbantown-karawang"
+        },
+        {
+          "quote": "Acuan gedung Urbantown Karawang",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/KWG0320052026R001/siteplan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-lokasi-strategis-di-pp-urbantown-karawang",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-03-15",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.67 km garis lurus ke Karawang."
+    },
+    {
+      "id": "sewa-pinhome-cfce7dade717",
+      "title": "Apartemen Urbantown Karawang 1 kamar",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Karawang",
+      "locationText": "Sukaluyu, Telukjambe Timur, Karawang",
+      "buildingOrCluster": "Urbantown Karawang",
+      "rent": {
+        "amount": 3000000,
+        "period": "monthly",
+        "quote": "Rp3.000.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-nyaman-di-pp-urbantown",
+        "pageDate": "2024-03-15",
+        "minimumMonths": 1
+      },
+      "bedrooms": 1,
+      "sizeM2": 20.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.000.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-nyaman-di-pp-urbantown"
+        },
+        {
+          "quote": "Acuan gedung Urbantown Karawang",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/KWG0320052026R001/siteplan"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-nyaman-di-pp-urbantown",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2024-03-15",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.65 km garis lurus ke Karawang."
+    },
+    {
+      "id": "sewa-pinhome-fe4b209ae640",
+      "title": "Apartemen Tamansari Mahogany",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Karawang",
+      "locationText": "Margakaya, Telukjambe Barat, Karawang",
+      "buildingOrCluster": "Tamansari Mahogany",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment",
+        "pageDate": "2025-06-11",
+        "minimumMonths": 1
+      },
+      "bedrooms": null,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment"
+        },
+        {
+          "quote": "Acuan gedung Tamansari Mahogany",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/KWG2720012024R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-11",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 4.98 km garis lurus ke Karawang."
+    },
+    {
+      "id": "sewa-pinhome-0e8685adc6f4",
+      "title": "Studio Tamansari Mahogany",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Karawang",
+      "locationText": "Margakaya, Telukjambe Barat, Karawang",
+      "buildingOrCluster": "Tamansari Mahogany",
+      "rent": {
+        "amount": 3200000,
+        "period": "monthly",
+        "quote": "Rp3.200.000/bulan",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment-1",
+        "pageDate": "2025-06-22",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 22.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.200.000/bulan",
+          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment-1"
+        },
+        {
+          "quote": "Acuan gedung Tamansari Mahogany",
+          "url": "https://sikumbang.tapera.go.id/lokasi-perumahan/KWG2720012024R001"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-tamansari-mahogany-apartment-1",
+      "sourcePortal": "pinhome",
+      "postedOrUpdated": "2025-06-22",
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 4.98 km garis lurus ke Karawang."
+    },
+    {
+      "id": "sewa-jendela360-29983f6b2097",
+      "title": "Studio Grand Kamala Lagoon Apartment · GKLA117",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bekasi",
+      "locationText": "Pekayon, Bekasi",
+      "buildingOrCluster": "Grand Kamala Lagoon Apartment",
+      "rent": {
+        "amount": 2400000,
+        "period": "monthly",
+        "quote": "Rp2.400.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA117",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 29.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.400.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA117"
+        },
+        {
+          "quote": "Acuan gedung Grand Kamala Lagoon Apartment",
+          "url": "https://pp-properti.com/produk/residensial/grand-kamala-lagoon"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA117",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.34 km garis lurus ke Bekasi Barat."
+    },
+    {
+      "id": "sewa-jendela360-a752dd0add15",
+      "title": "Studio Serpong Green View Apartment · SGVA132",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Serpong, Tangerang Selatan",
+      "buildingOrCluster": "Serpong Green View Apartment",
+      "rent": {
+        "amount": 1900000,
+        "period": "monthly",
+        "quote": "Rp1.900.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-serpong-green-view-apartment/SGVA132",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 21.5,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.900.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-serpong-green-view-apartment/SGVA132"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-serpong-green-view-apartment/SGVA132",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-jendela360-f6cf63354f87",
+      "title": "Studio Taman Melati Margonda Apartment · TMMA007",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Margonda, Depok",
+      "buildingOrCluster": "Taman Melati Margonda Apartment",
+      "rent": {
+        "amount": 2700000,
+        "period": "monthly",
+        "quote": "Rp2.700.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMA007",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 24.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.700.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMA007"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-taman-melati-margonda-apartment/TMMA007",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.08 km garis lurus ke Universitas Indonesia."
+    },
+    {
+      "id": "sewa-jendela360-10ce91632456",
+      "title": "Studio Springwood Residence · SWRA210",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Tangerang",
+      "locationText": "Alam Sutera, Tangerang",
+      "buildingOrCluster": "Springwood Residence",
+      "rent": {
+        "amount": 32730000,
+        "period": "yearly",
+        "quote": "Rp32.730.000/tahun",
+        "url": "https://jendela360.com/sewa-apartemen-springwood-residence/SWRA210",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 12
+      },
+      "bedrooms": 0,
+      "sizeM2": 25.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp32.730.000/tahun",
+          "url": "https://jendela360.com/sewa-apartemen-springwood-residence/SWRA210"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-springwood-residence/SWRA210",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Portal juga mencantumkan paket 3 bulan Rp9.860.000. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-jendela360-23972aa12354",
+      "title": "Studio Kebagusan City Apartment · KGCA129",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kebagusan, Jakarta Selatan",
+      "buildingOrCluster": "Kebagusan City Apartment",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-kebagusan-city-apartment/KGCA129",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 21.85,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-kebagusan-city-apartment/KGCA129"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-kebagusan-city-apartment/KGCA129",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.39 km garis lurus ke Tanjung Barat."
+    },
+    {
+      "id": "sewa-jendela360-e9f3cbb87584",
+      "title": "Apartemen Royal Heights Apartment 2 kamar · RHAC005",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Bogor",
+      "locationText": "Pakuan, Bogor",
+      "buildingOrCluster": "Royal Heights Apartment",
+      "rent": {
+        "amount": 3500000,
+        "period": "monthly",
+        "quote": "Rp3.500.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-royal-heights-apartment/RHAC005",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 2,
+      "sizeM2": 33.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp3.500.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-royal-heights-apartment/RHAC005"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-royal-heights-apartment/RHAC005",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola."
+    },
+    {
+      "id": "sewa-jendela360-a0b2fee52fe1",
+      "title": "Apartemen Kalibata City Green Palace 2 kamar · GRPC178",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Jakarta",
+      "locationText": "Kalibata, Jakarta Selatan",
+      "buildingOrCluster": "Kalibata City Green Palace",
+      "rent": {
+        "amount": 47580000,
+        "period": "yearly",
+        "quote": "Rp47.580.000/tahun",
+        "url": "https://jendela360.com/sewa-apartemen-kalibata-city-green-palace/GRPC178",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 12
+      },
+      "bedrooms": 2,
+      "sizeM2": 34.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp47.580.000/tahun",
+          "url": "https://jendela360.com/sewa-apartemen-kalibata-city-green-palace/GRPC178"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-kalibata-city-green-palace/GRPC178",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.61 km garis lurus ke Pasar Minggu Baru."
+    },
+    {
+      "id": "sewa-jendela360-580edaffafab",
+      "title": "Studio Saladdin Mansion · SLDA055",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Margonda, Depok",
+      "buildingOrCluster": "Saladdin Mansion",
+      "rent": {
+        "amount": 1600000,
+        "period": "monthly",
+        "quote": "Rp1.600.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-saladdin-mansion/SLDA055",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 18.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp1.600.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-saladdin-mansion/SLDA055"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-saladdin-mansion/SLDA055",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.34 km garis lurus ke Depok Baru."
+    },
+    {
+      "id": "sewa-jendela360-bad46a63d1fd",
+      "title": "Studio Margonda Residence 2 · MR2A043",
+      "rentalType": "apartemen-sewa",
+      "kind": "Apartemen",
+      "area": "Depok",
+      "locationText": "Margonda, Depok",
+      "buildingOrCluster": "Margonda Residence 2",
+      "rent": {
+        "amount": 2000000,
+        "period": "monthly",
+        "quote": "Rp2.000.000/bulan",
+        "url": "https://jendela360.com/sewa-apartemen-margonda-residence-2/MR2A043",
+        "pageDate": "2026-11-30",
+        "minimumMonths": 1
+      },
+      "bedrooms": 0,
+      "sizeM2": 21.0,
+      "furnished": null,
+      "evidence": [
+        {
+          "quote": "Rp2.000.000/bulan",
+          "url": "https://jendela360.com/sewa-apartemen-margonda-residence-2/MR2A043"
+        }
+      ],
+      "nearStationsClaim": [],
+      "listingUrl": "https://jendela360.com/sewa-apartemen-margonda-residence-2/MR2A043",
+      "sourcePortal": "jendela360",
+      "postedOrUpdated": null,
+      "ownerType": "unknown",
+      "social": [],
+      "verdict": "partial",
+      "lastChecked": "2026-11-30",
+      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.46 km garis lurus ke Universitas Indonesia."
     }
   ]
 }
