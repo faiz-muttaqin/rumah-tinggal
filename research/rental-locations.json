@@ -15512,6 +15512,461 @@
         "checkedAt": "2026-11-29"
       },
       "note": "Pin perkiraan portal atau gedung; konfirmasi titik pintu masuk dan akses saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-606f83aa6213",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-8daeabd3abd4",
+      "location": {
+        "lat": -6.311234,
+        "lng": 106.924383,
+        "precision": "approximate",
+        "label": "Grand Dhika City Jatiwarna",
+        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-grand-dhika-city-lifestyle-jatiwarna-1",
+        "method": "Pin perkiraan portal dicocokkan dengan alamat resmi pengembang",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-bd7a21205059",
+      "location": {
+        "lat": -6.175966,
+        "lng": 106.955071,
+        "precision": "complex",
+        "label": "Cleon Park",
+        "url": "https://www.openstreetmap.org/way/1417579097",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-84e7696d87e5",
+      "location": {
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e18639b73654",
+      "location": {
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-5f7ae7996484",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-cd4a85169357",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b35732636a7e",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-0d60473b3383",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-910e62ed35d0",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-8abc3325c714",
+      "location": {
+        "lat": -6.3756,
+        "lng": 106.9018,
+        "precision": "complex",
+        "label": "Transpark Cibubur",
+        "url": "https://jendela360.com/sewa-apartemen-transpark-cibubur-apartment/TRCA011",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-7ce358e26425",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-59700582e2eb",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-c7ea677393c4",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-0d8436bcde13",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-7140488e75a7",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-b95738cee18a",
+      "location": {
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-58cf1627b46d",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-a2b0822f3967",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-f00e44ce78cf",
+      "location": {
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-a245002b1fd9",
+      "location": {
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e8c9fd790299",
+      "location": {
+        "lat": -6.237472,
+        "lng": 106.769194,
+        "precision": "complex",
+        "label": "Pakubuwono Terrace",
+        "url": "https://jendela360.com/sewa-apartemen-pakubuwono-terrace/PKTC047",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-35885f1cd3f6",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Titik gedung/kompleks terverifikasi dari audit sebelumnya",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-23f04aa9f826",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA085",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-3350d284d9eb",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA006",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-53edd4146e6f",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLB051",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-d1f306fb486e",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLB044",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-39b2a0039f82",
+      "location": {
+        "lat": -6.2564,
+        "lng": 106.9293,
+        "precision": "building",
+        "label": "Gateway Park LRT City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-gateway-park-lrt-city-apartment/GPCA038",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-a18aa5419104",
+      "location": {
+        "lat": -6.2224,
+        "lng": 106.999,
+        "precision": "building",
+        "label": "The Springlake Summarecon",
+        "url": "https://jendela360.com/sewa-apartemen-the-springlake-summarecon/SPLA194",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-6632af18c67e",
+      "location": {
+        "lat": -6.225031,
+        "lng": 106.879075,
+        "precision": "building",
+        "label": "Bassura City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-bassura-city-apartment/BSCD148",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-303cc13a8a59",
+      "location": {
+        "lat": -6.33638,
+        "lng": 106.794812,
+        "precision": "building",
+        "label": "Cinere Resort Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-cinere-resort-apartment/CRDA028",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-2fce5499712f",
+      "location": {
+        "lat": -6.2521,
+        "lng": 106.9525,
+        "precision": "building",
+        "label": "Grand Icon Caman Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-icon-caman-apartment/GICC006",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-9a1168145109",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLC033",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-cc61b451e743",
+      "location": {
+        "lat": -6.2564,
+        "lng": 106.9293,
+        "precision": "building",
+        "label": "Gateway Park LRT City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-gateway-park-lrt-city-apartment/GPCA020",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-64de792009df",
+      "location": {
+        "lat": -6.2224,
+        "lng": 106.999,
+        "precision": "building",
+        "label": "The Springlake Summarecon",
+        "url": "https://jendela360.com/sewa-apartemen-the-springlake-summarecon/SPLD019",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-11-30"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
     }
   ]
 }
