@@ -2780,6 +2780,60 @@ test("mosque deep links enable only the Ihrish layer and old datasets keep the m
   await expect(cards(page)).toHaveCount(8);
 });
 
+test("restores a legacy Google session after refresh and shares it with a new tab", async ({
+  page,
+}) => {
+  await mockListingAccount(page, [], "once");
+  const signedInLabel = "Keluar dari akun Akun Uji";
+  const signedOutLabel = "Masuk dengan Google";
+  const originalAccount = page.locator("#account-button");
+  await page.goto("/riset");
+  await expect(originalAccount).toHaveAccessibleName(signedInLabel);
+
+  const secondTab = await page.context().newPage();
+  const config = Promise.withResolvers<void>();
+  const catalogue = Promise.withResolvers<void>();
+  try {
+    await mockListingAccount(secondTab, [], "never");
+    await secondTab.route(
+      "**/api/config",
+      async (route) => {
+        await config.promise;
+        await route.fallback();
+      },
+      { times: 1 },
+    );
+    await secondTab.route("**/data/properties.geojson", async (route) => {
+      await catalogue.promise;
+      await route.fulfill({ json: researchFixture });
+    });
+    await secondTab.route("**/tiles.openfreemap.org/**", (route) =>
+      route.abort(),
+    );
+    const secondAccount = secondTab.locator("#account-button");
+    await secondTab.goto("/?koleksi=listingku");
+    await expect(secondAccount).toHaveAccessibleName("Memeriksa sesi akun");
+    await expect(secondAccount).toBeDisabled();
+    await expect(secondTab.locator("#listing-list")).toContainText(
+      "Memeriksa sesi akun",
+    );
+    config.resolve();
+    await expect(secondAccount).toHaveAccessibleName(signedInLabel);
+    catalogue.resolve();
+    await secondTab.reload();
+    await expect(secondAccount).toHaveAccessibleName(signedInLabel);
+    await secondAccount.click();
+    await expect(secondAccount).toHaveAccessibleName(signedOutLabel);
+    await expect(originalAccount).toHaveAccessibleName(signedOutLabel);
+    await page.reload();
+    await expect(originalAccount).toHaveAccessibleName(signedOutLabel);
+  } finally {
+    config.resolve();
+    catalogue.resolve();
+    await secondTab.close();
+  }
+});
+
 test("signing out clears private home comparisons from the mosque popup", async ({
   page,
 }) => {

@@ -1,39 +1,81 @@
-import type { User } from "firebase/auth";
+import type { Auth, User } from "firebase/auth";
 import type { AppConfig } from "./types.ts";
 
 let currentUser: User | null = null;
-let authPromise: Promise<import("firebase/auth").Auth> | undefined;
+let authPromise: Promise<Auth | null> | undefined;
+
+function canMigrateTabSession(apiKey: string, appName: string): boolean {
+  try {
+    // Firebase's previous session key. Check for its presence without reading it.
+    if (
+      !Object.hasOwn(sessionStorage, `firebase:authUser:${apiKey}:${appName}`)
+    )
+      return false;
+    const probe = "rumah-tinggal:auth-storage-probe";
+    localStorage.setItem(probe, "1");
+    localStorage.removeItem(probe);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function loadAuth(): Promise<Auth | null> {
+  const response = await fetch("/api/config");
+  if (!response.ok) throw new Error("Konfigurasi login belum dapat dimuat.");
+  const config = (await response.json()) as AppConfig;
+  if (!config.authConfigured) return null;
+
+  const [
+    { deleteApp, initializeApp },
+    {
+      browserLocalPersistence,
+      browserPopupRedirectResolver,
+      browserSessionPersistence,
+      initializeAuth: initializeFirebaseAuth,
+      setPersistence,
+    },
+  ] = await Promise.all([import("firebase/app"), import("firebase/auth")]);
+  const options = {
+    persistence: [browserLocalPersistence, browserSessionPersistence],
+    popupRedirectResolver: browserPopupRedirectResolver,
+  };
+  const app = initializeApp(config.firebase);
+  const migrate = canMigrateTabSession(config.firebase.apiKey, app.name);
+  let auth = initializeFirebaseAuth(app, options);
+  await auth.authStateReady();
+  if (migrate) {
+    await setPersistence(auth, browserLocalPersistence);
+    // Bind Firebase's storage listener to the new persistence before use.
+    await deleteApp(app);
+    auth = initializeFirebaseAuth(initializeApp(config.firebase), options);
+    await auth.authStateReady();
+  }
+  return auth;
+}
 
 export async function initializeAuth(
-  config: AppConfig,
   onChange: (user: User | null) => void,
 ): Promise<void> {
-  if (!config.authConfigured) return;
-  authPromise = (async () => {
-    const [
-      { initializeApp },
-      {
-        getAuth,
-        onAuthStateChanged,
-        browserSessionPersistence,
-        setPersistence,
-      },
-    ] = await Promise.all([import("firebase/app"), import("firebase/auth")]);
-    const auth = getAuth(initializeApp(config.firebase));
-    await setPersistence(auth, browserSessionPersistence);
-    onAuthStateChanged(auth, (user) => {
-      currentUser = user;
-      onChange(user);
-    });
-    return auth;
-  })();
-  await authPromise;
+  authPromise = loadAuth();
+  const auth = await authPromise.catch((error) => {
+    onChange(null);
+    throw error;
+  });
+  currentUser = auth?.currentUser ?? null;
+  onChange(currentUser);
+  auth?.onAuthStateChanged((user) => {
+    if (user === currentUser) return;
+    currentUser = user;
+    onChange(user);
+  });
 }
 
 export async function login(): Promise<void> {
-  if (!authPromise)
-    throw new Error("Konfigurasi login Google belum tersedia di server.");
   const auth = await authPromise;
+  if (!auth)
+    throw new Error("Konfigurasi login Google belum tersedia di server.");
+  if (auth.currentUser) return;
   const { signInWithPopup, GoogleAuthProvider } = await import("firebase/auth");
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: "select_account" });
@@ -57,8 +99,8 @@ export function loginErrorMessage(error: unknown): string {
 }
 
 export async function logout(): Promise<void> {
-  if (authPromise)
-    await (await import("firebase/auth")).signOut(await authPromise);
+  const auth = await authPromise;
+  if (auth) await auth.signOut();
 }
 
 export function getUser(): User | null {

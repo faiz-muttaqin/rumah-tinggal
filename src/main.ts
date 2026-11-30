@@ -79,7 +79,6 @@ import {
 import { rentalSaveButton, SavedRentals } from "./saved-rentals.ts";
 import { activeTheme, setupThemeControl } from "./theme.ts";
 import {
-  type AppConfig,
   AREAS,
   type Listing,
   PIN_CATEGORIES,
@@ -180,11 +179,16 @@ let map: HousingMap | undefined;
 setupThemeControl((theme) => map?.setTheme(theme));
 const accountButton = $<HTMLButtonElement>("account-button");
 const renderAccount = setupAccountButton(accountButton);
+let checkingAccount = true;
 let stations: Station[] = [];
 let transportStops: Station[] = [];
 let privateListings: Listing[] = [];
 let privateOwnerUid: string | undefined;
-let collection: "demo" | "private" | "pins" | "research" | "rentals" = "demo";
+const initialQuery = new URLSearchParams(location.search);
+let collection: "demo" | "private" | "pins" | "research" | "rentals" =
+  !initialQuery.get("riset") && initialQuery.get("koleksi") === "listingku"
+    ? "private"
+    : "demo";
 let researchProperties: ResearchProperty[] = [];
 let researchData: ResearchData | undefined;
 let kajianMosques: ResearchMosque[] = [];
@@ -447,6 +451,12 @@ function render(): void {
       $("listing-list").replaceChildren();
       rentalTable.update(rentals, selectedRentalIds);
     } else renderRentalCards(rentals);
+  } else if (
+    checkingAccount &&
+    (collection === "private" || collection === "pins")
+  ) {
+    $("listing-list").innerHTML =
+      '<div class="empty-state" role="status"><p>Memeriksa sesi akun…</p></div>';
   } else if (collection === "pins") {
     $("result-count").textContent = `${pins.length} pin`;
     $("result-scope").textContent = " tempat penting";
@@ -1476,19 +1486,10 @@ async function start(): Promise<void> {
         throw new Error("Data MRT/LRT/TransJakarta gagal dimuat");
       return response.json() as Promise<GeoJSON.FeatureCollection>;
     }),
-    fetch("/api/config").then((response) => {
-      if (!response.ok) throw new Error("Konfigurasi gagal dimuat");
-      return response.json() as Promise<AppConfig>;
-    }),
     loadResearch(),
   ]);
-  const [
-    regionsResult,
-    transitResult,
-    mobilityResult,
-    configResult,
-    researchResult,
-  ] = resources;
+  const [regionsResult, transitResult, mobilityResult, researchResult] =
+    resources;
   if (researchResult.status === "fulfilled") {
     researchData = researchResult.value;
     kajianMosques = mappedMosques(researchData.mosques?.items ?? []);
@@ -1601,6 +1602,7 @@ async function start(): Promise<void> {
     void map.showRail($<HTMLInputElement>("rail-toggle").checked);
     for (const [id, mode] of transitToggles)
       void map.showTransit(mode, $<HTMLInputElement>(id).checked);
+    void map.updatePins(pins, pinPopup);
     updateTransitLegend();
     render();
   } catch {
@@ -1609,15 +1611,14 @@ async function start(): Promise<void> {
     toast("Peta memerlukan WebGL. Kamu tetap bisa menggunakan daftar hunian.");
     render();
   }
-  const params = new URLSearchParams(location.search);
+  const params = initialQuery;
   const researchId = params.get("riset");
   if (researchId || params.get("koleksi") === "riset") {
     collection = "research";
     const listing = researchListings.find((item) => item.id === researchId);
     if (listing) selectListing(listing);
     else render();
-  } else if (params.get("koleksi") === "listingku") openPrivate();
-  else if (params.get("koleksi") === "sewa") {
+  } else if (params.get("koleksi") === "sewa") {
     const corridor = params.get("koridor");
     const hasCorridor = isRentalCorridor(corridor);
     const scbd = params.get("scbd") === RENTAL_SCBD_RADIUS;
@@ -1646,28 +1647,24 @@ async function start(): Promise<void> {
     if (matchMedia("(max-width: 760px)").matches) setMobileView("map");
   }
   if (params.has("berita")) openLocationReports(params);
-  if (configResult.status === "fulfilled") {
-    try {
-      await initializeAuth(configResult.value, (user) => {
-        renderAccount(user);
-        legacyRentals.authChanged();
-        savedRentals.authChanged();
-        privateListings = [];
-        privateOwnerUid = undefined;
-        pins = [];
-        if (collection === "private") clearSelection();
-        void map?.updatePins(pins, pinPopup);
-        render();
-        if (user) {
-          void loadPrivateListings(collection !== "private");
-          void loadPins(collection !== "pins");
-        }
-      });
-    } catch {
-      toast("Login belum dapat dimuat. Peta contoh tetap dapat digunakan.");
-    }
-  }
 }
+
+void initializeAuth((user) => {
+  checkingAccount = false;
+  renderAccount(user);
+  legacyRentals.authChanged();
+  savedRentals.authChanged();
+  privateListings = [];
+  privateOwnerUid = undefined;
+  pins = [];
+  if (collection === "private") clearSelection();
+  void map?.updatePins(pins, pinPopup);
+  render();
+  if (user) {
+    void loadPrivateListings(collection !== "private");
+    void loadPins(collection !== "pins");
+  }
+}).catch(() => toast("Login belum dapat dimuat. Coba muat ulang halaman."));
 void start().catch(() =>
   toast("Aplikasi belum dapat memuat data. Coba muat ulang halaman."),
 );

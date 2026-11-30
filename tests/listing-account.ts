@@ -6,6 +6,7 @@ import type { Listing } from "../src/types.ts";
 export async function mockListingAccount(
   page: Page,
   listings: Listing[],
+  seed: "always" | "once" | "never" = "always",
 ): Promise<void> {
   const apiKey = "excel-offline-key";
   const uid = "excel-offline-owner";
@@ -59,12 +60,19 @@ export async function mockListingAccount(
   await page.route("**/api/pins", (route) =>
     route.fulfill({ json: { pins: [] } }),
   );
+  if (seed === "never") return;
   await page.addInitScript(
-    ({ key, user }) => {
+    ({ key, user, seed }) => {
+      if (seed === "once") {
+        const marker = "test-account-seeded";
+        if (sessionStorage.getItem(marker)) return;
+        sessionStorage.setItem(marker, "true");
+      }
       sessionStorage.setItem(key, JSON.stringify(user));
     },
     {
       key: `firebase:authUser:${apiKey}:[DEFAULT]`,
+      seed,
       user: {
         uid,
         displayName: "Akun Uji",

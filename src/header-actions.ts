@@ -2,6 +2,7 @@ import type { User } from "firebase/auth";
 import { themeControlHTML } from "./theme.ts";
 
 const signInLabel = "Masuk dengan Google";
+const checkingLabel = "Memeriksa sesi akun";
 const googleLogo =
   "https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg";
 type Account = Pick<User, "displayName" | "email">;
@@ -9,8 +10,9 @@ type Account = Pick<User, "displayName" | "email">;
 export function headerActionsHTML(): string {
   return `<div class="header-actions">
     ${themeControlHTML()}
-    <button class="header-icon account-button" id="account-button" type="button" aria-label="${signInLabel}" title="${signInLabel}">
-      <span class="account-provider" aria-hidden="true">
+    <button class="header-icon account-button" id="account-button" type="button" aria-label="${checkingLabel}" title="${checkingLabel}" aria-busy="true" disabled>
+      <span class="account-loading" aria-hidden="true">…</span>
+      <span class="account-provider" aria-hidden="true" hidden>
         <img src="${googleLogo}" width="18" height="18" alt="" referrerpolicy="no-referrer">
         <span class="account-provider-fallback">G</span>
       </span>
@@ -25,7 +27,8 @@ export function setupAccountButton(
   const provider = button.querySelector<HTMLElement>(".account-provider");
   const logo = provider?.querySelector("img");
   const initials = button.querySelector<HTMLElement>(".account-initials");
-  if (!provider || !logo || !initials) return () => undefined;
+  const loading = button.querySelector<HTMLElement>(".account-loading");
+  if (!provider || !logo || !initials || !loading) return () => undefined;
 
   const showFallback = () => {
     logo.hidden = true;
@@ -42,6 +45,9 @@ export function setupAccountButton(
       : signInLabel;
     button.setAttribute("aria-label", label);
     button.title = label;
+    button.removeAttribute("aria-busy");
+    button.disabled = false;
+    loading.hidden = true;
     provider.hidden = user !== null;
     initials.hidden = user === null;
     if (!user) {

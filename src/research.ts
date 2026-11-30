@@ -59,7 +59,7 @@ import {
   withinBudget,
 } from "./research-data.ts";
 import { setupThemeControl } from "./theme.ts";
-import { type AppConfig, AREAS } from "./types.ts";
+import { AREAS } from "./types.ts";
 
 const SALE_STEPS = [
   200_000_000, 300_000_000, 500_000_000, 750_000_000, 1_000_000_000,
@@ -958,10 +958,6 @@ function highlight(): void {
 }
 addEventListener("hashchange", highlight);
 void start();
-void fetch("/api/config")
-  .then((response) => {
-    if (!response.ok) throw new Error();
-    return response.json() as Promise<AppConfig>;
-  })
-  .then((config) => initializeAuth(config, renderAccount))
-  .catch(() => undefined);
+void initializeAuth(renderAccount).catch(() =>
+  toast("Login belum dapat dimuat. Coba muat ulang halaman."),
+);
