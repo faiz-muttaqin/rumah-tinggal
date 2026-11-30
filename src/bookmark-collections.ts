@@ -209,6 +209,7 @@ export class BookmarkCollections {
     this.heading.textContent = title;
     this.message("");
     if (!this.dialog.open) this.dialog.showModal();
+    this.dialog.scrollTop = 0;
   }
 
   private current(view: View): boolean {
@@ -289,7 +290,11 @@ export class BookmarkCollections {
       this.body.querySelector<HTMLInputElement>(
         '[data-bookmark-form="create"] input',
       )?.value ?? "";
-    this.body.innerHTML = `${view.rentalId ? `<p>Pilih koleksi untuk menyimpan <strong>${esc(rental?.title ?? "hunian ini")}</strong>.</p>` : ""}
+    const pickerMessage =
+      view.rentalId && this.has(view.rentalId)
+        ? "Pilih koleksi untuk membuka detail atau menyimpan lagi"
+        : "Pilih koleksi untuk menyimpan";
+    this.body.innerHTML = `${view.rentalId ? `<p>${pickerMessage} <strong>${esc(rental?.title ?? "hunian ini")}</strong>.</p>` : ""}
       ${collections.length ? list(collections) : ""}
       ${pinned.length ? `<section class="bookmark-section"><h3>Disematkan dari tautan</h3>${list(pinned)}</section>` : ""}
       <form data-bookmark-form="create"><label>Nama koleksi baru<input name="name" maxlength="120" required value="${esc(draft)}" placeholder="Misalnya Pilihan survei"/></label><button class="button primary" type="submit">${view.rentalId ? "Buat koleksi dan simpan" : "Buat koleksi"}</button></form>
@@ -524,7 +529,14 @@ export class BookmarkCollections {
         ? Boolean(collection.share)
         : collection.permission !== "view";
     const edit = this.canEdit(collection);
-    this.body.innerHTML = `<div class="bookmark-actions"><button type="button" class="text-button" data-bookmark-action="back">← Isi koleksi</button><button type="button" class="text-button" data-bookmark-action="reload">Muat ulang</button></div><article class="saved-rental-public"><h3>${esc(rental.title)}</h3><p>${esc(rental.locationText)}</p><p><strong>${esc(rentalPrice(rental))}</strong></p>${rentalLinks(rental)}<h4>Catatan</h4><p class="saved-note">${rental.note ? esc(rental.note) : "Belum ada catatan."}</p></article>
+    const remove = edit
+      ? `<details class="bookmark-remove-action"><summary class="button danger">Keluarkan dari koleksi</summary><div class="bookmark-remove-confirmation"><p>Keluarkan hunian ini${comments.length ? " beserta komentarnya" : ""}?</p><button type="button" class="button danger" data-bookmark-action="remove">Keluarkan</button><button type="button" class="button" data-bookmark-action="cancel-remove">Batal</button></div></details>`
+      : "";
+    const saveElsewhere =
+      getUser() && this.rentals().some(({ id }) => id === rental.rentalId)
+        ? '<button type="button" class="text-button" data-bookmark-action="save-elsewhere">Simpan ke koleksi lain</button>'
+        : "";
+    this.body.innerHTML = `<div class="bookmark-actions"><button type="button" class="text-button" data-bookmark-action="back">← Isi koleksi</button><button type="button" class="text-button" data-bookmark-action="reload">Muat ulang</button></div><article class="saved-rental-public"><h3>${esc(rental.title)}</h3><p>${esc(rental.locationText)}</p><p><strong>${esc(rentalPrice(rental))}</strong></p>${remove || saveElsewhere ? `<div class="bookmark-item-actions">${remove}${saveElsewhere}</div>` : ""}${rentalLinks(rental)}<h4>Catatan</h4><p class="saved-note">${rental.note ? esc(rental.note) : "Belum ada catatan."}</p></article>
       ${edit ? `<details class="bookmark-section"><summary>Edit hunian dan catatan</summary><form data-bookmark-form="item">${rentalEditFields(rental)}<button type="submit" class="button primary">Simpan perubahan</button></form></details>` : ""}
       ${
         canComment || comments.length
@@ -536,8 +548,7 @@ export class BookmarkCollections {
                 : ""
             }</section>`
           : ""
-      }
-      ${edit ? '<button type="button" class="text-button saved-remove" data-bookmark-action="remove">Keluarkan dari koleksi</button>' : ""}`;
+      }`;
   }
 
   private renderHistory(history: History): void {
@@ -582,6 +593,19 @@ export class BookmarkCollections {
   private bookmarkClick(button: HTMLButtonElement): void {
     const { saveRental: rentalId, bookmarkCollection: id } = button.dataset;
     const target = id && getUser() ? this.target(id) : undefined;
+    if (!target && rentalId && getUser() && this.library) {
+      const matches = [
+        ...this.library.collections,
+        ...(this.library.pinned ?? []),
+      ].filter((entry) => entry.rentalIds.includes(rentalId));
+      if (matches.length === 1) {
+        const membership = this.target(matches[0].id);
+        if (membership) {
+          void this.openDetail(membership.ref, undefined, rentalId);
+          return;
+        }
+      }
+    }
     if (!rentalId || !id || !target) {
       this.openLibrary(rentalId);
       return;
@@ -707,7 +731,9 @@ export class BookmarkCollections {
         view.history = undefined;
         this.message("");
         this.renderDetail(view);
+        this.dialog.scrollTop = 0;
       } else if (action === "reload") await this.reload(view);
+      else if (action === "save-elsewhere") this.openLibrary(view.itemId);
       else if (action === "pin" && "token" in view.ref && getUser())
         await this.togglePin(view, view.ref.token);
       else if (action === "history" || action === "history-more")
@@ -735,7 +761,8 @@ export class BookmarkCollections {
       } else if (
         action === "remove" &&
         view.itemId &&
-        window.confirm("Keluarkan hunian beserta komentar dari koleksi ini?")
+        getUser() &&
+        this.canEdit(view.collection)
       ) {
         await this.change(
           view,
@@ -744,6 +771,12 @@ export class BookmarkCollections {
           {},
           "Hunian dikeluarkan dari koleksi.",
         );
+      } else if (action === "cancel-remove") {
+        const confirmation = button.closest("details");
+        if (confirmation) {
+          confirmation.open = false;
+          confirmation.querySelector("summary")?.focus();
+        }
       } else if (action === "revoke")
         await this.change(
           view,

@@ -171,6 +171,24 @@
   margin-block: 12px;
 }
 
+.bookmark-item-actions,
+.bookmark-remove-confirmation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 8px 12px;
+}
+
+.bookmark-remove-action summary {
+  cursor: pointer;
+}
+
+.bookmark-remove-confirmation p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 .bookmark-section {
   margin-top: 14px;
   padding-top: 13px;

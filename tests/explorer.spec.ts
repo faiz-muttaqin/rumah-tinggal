@@ -1373,6 +1373,7 @@ test("saves rentals from the table and cards into a named collection with share 
     share: null,
   };
   const changes: BookmarkChange[] = [];
+  let removals = 0;
   await page.route("**/api/bookmark-collections**", (route) => {
     const request = route.request();
     const path = new URL(request.url()).pathname;
@@ -1428,6 +1429,13 @@ test("saves rentals from the table and cards into a named collection with share 
     } else if (request.method() === "PUT") {
       expect(path.endsWith(second.id)).toBe(true);
       collection.items.push({ rental: rental(second), comments: [] });
+    } else if (request.method() === "DELETE") {
+      expect(path.endsWith(`/items/${second.id}`)).toBe(true);
+      expect(request.postDataJSON()).toEqual({ revision: collection.revision });
+      collection.items = collection.items.filter(
+        ({ rental }) => rental.rentalId !== second.id,
+      );
+      removals++;
     }
     if (request.method() !== "GET") collection.revision++;
     return route.fulfill({ json: { collection } });
@@ -1482,11 +1490,46 @@ test("saves rentals from the table and cards into a named collection with share 
   await expect(
     detail.getByRole("button", { name: new RegExp(second.title) }),
   ).toBeVisible();
+  await detail.getByRole("button", { name: "Tutup hunian tersimpan" }).click();
+  const secondCard = page
+    .getByTestId("map-rental-card")
+    .filter({ hasText: second.title });
+  await secondCard.getByRole("button", { name: "Buka bookmark" }).click();
+  await expect(
+    detail.getByRole("heading", { name: second.title }),
+  ).toBeVisible();
+  const remove = detail.getByText("Keluarkan dari koleksi", { exact: true });
+  await remove.click();
+  const confirm = detail.getByRole("button", {
+    name: "Keluarkan",
+    exact: true,
+  });
+  await expect(confirm).toBeVisible();
+  await detail.getByRole("button", { name: "Batal", exact: true }).click();
+  await expect(confirm).toBeHidden();
+  expect(removals).toBe(0);
+  await remove.click();
+  await confirm.click();
+  await expect(detail.getByRole("status")).toHaveText(
+    "Hunian dikeluarkan dari koleksi.",
+  );
+  expect(removals).toBe(1);
+  await expect(
+    detail.getByRole("button", { name: new RegExp(first.title) }),
+  ).toBeVisible();
+  await expect(
+    detail.getByRole("button", { name: new RegExp(second.title) }),
+  ).toHaveCount(0);
+  await detail.getByRole("button", { name: "Tutup hunian tersimpan" }).click();
+  await expect(
+    secondCard.getByRole("button", { name: "Simpan hunian" }),
+  ).toBeVisible();
 });
 
 test("saves directly to a selected personal or editable pinned bookmark", async ({
   page,
 }) => {
+  test.setTimeout(60_000);
   test.setTimeout(60_000);
   await mockListingAccount(page, []);
   const [first, second] = researchFixture.metadata.rentals.rentals;
@@ -1649,7 +1692,23 @@ test("saves directly to a selected personal or editable pinned bookmark", async 
   await expect(
     share.getByRole("heading", { name: second.title }),
   ).toBeVisible();
+  await expect(
+    share.getByText("Keluarkan dari koleksi", { exact: true }),
+  ).toHaveCount(0);
   await share.getByRole("button", { name: "Tutup hunian tersimpan" }).click();
+  await choice.selectOption("");
+  await row(second.id).getByRole("button", { name: "Buka bookmark" }).click();
+  await expect(
+    saved.getByText(/Pilih koleksi untuk membuka detail/),
+  ).toBeVisible();
+  await expect(
+    saved.getByRole("button", { name: /Pilihan sendiri.*Sudah tersimpan/ }),
+  ).toBeVisible();
+  await expect(
+    saved.getByRole("button", { name: /Pilihan dari tautan.*Sudah tersimpan/ }),
+  ).toBeVisible();
+  await saved.getByRole("button", { name: "Tutup hunian tersimpan" }).click();
+  await choice.selectOption({ label: collection.name });
   await expect(rows).toHaveCount(currentCount);
   const sort = table.getByRole("button", { name: "Urutkan bookmark" });
   await sort.click();
