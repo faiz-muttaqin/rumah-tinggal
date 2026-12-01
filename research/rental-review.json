@@ -74,18 +74,6 @@
     "floors": 1,
     "mosqueCoverage": "outside-radius"
   },
-  "sewa-ihrish-galaxy-sirih-timur-35": {
-    "career": {
-      "label": "Huabao • 5 tahun ↗",
-      "url": "https://id.jobstreet.com/id/job/96014611?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Bekasi–Cikarang • QA, regulatory dan R&D pangan",
-    "flood": {
-      "label": "Peta bahaya BNPB · rujukan wilayah",
-      "url": "https://inarisk.bnpb.go.id/"
-    },
-    "mosqueCoverage": "outside-radius"
-  },
   "sewa-ihrish-greenpark43": {
     "career": {
       "label": "Huabao • 5 tahun ↗",
@@ -118,20 +106,6 @@
       "url": "https://gantaritv.com/bhabinkamtibmas-pondok-gede-patroli-malam-imbau-warga-waspadai-curanmor-dan-tawuran/"
     },
     "mosqueCoverage": "within-radius"
-  },
-  "sewa-ihrish-kranji-28-bulanan": {
-    "career": {
-      "label": "Huabao • 5 tahun ↗",
-      "url": "https://id.jobstreet.com/id/job/96014611?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Bekasi–Cikarang • QA, regulatory dan R&D pangan",
-    "commuteBasis": "KRL Kranji (1,48 km ke stasiun). Akses jalan kaki diasumsikan 29 mnt.",
-    "commuteMinutes": 80,
-    "flood": {
-      "label": "Konteks · Bekasi Barat • Jl. Raya Bintara terdampak banjir, Mar 2026",
-      "url": "https://radarbekasi.id/2026/03/09/bpbd-catat-10-titik-banjir-di-kota-bekasi/"
-    },
-    "mosqueCoverage": "outside-radius"
   },
   "sewa-jakasampurna-keluarga-kranji": {
     "career": {
@@ -1775,22 +1749,6 @@
     },
     "mosqueCoverage": "within-radius"
   },
-  "sewa-pinhome-jatimelati-d892ff73": {
-    "career": {
-      "label": "Huabao • 5 tahun ↗",
-      "url": "https://id.jobstreet.com/id/job/96014611?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Bekasi–Cikarang • QA, regulatory dan R&D pangan",
-    "flood": {
-      "label": "Konteks · Pondok Melati • Chandra Baru, Jatirahayu tergenang, 8 Mar 2026",
-      "url": "https://radarbekasi.id/2026/03/09/bpbd-catat-10-titik-banjir-di-kota-bekasi/"
-    },
-    "security": {
-      "label": "Konteks keamanan · Jatimelati • patroli pencegahan curanmor dan tawuran, Agu 2025",
-      "url": "https://gantaritv.com/bhabinkamtibmas-pondok-gede-patroli-malam-imbau-warga-waspadai-curanmor-dan-tawuran/"
-    },
-    "mosqueCoverage": "within-radius"
-  },
   "sewa-pinhome-jatimelati-e43371b4": {
     "career": {
       "label": "Huabao • 5 tahun ↗",
@@ -1804,28 +1762,6 @@
     "security": {
       "label": "Konteks keamanan · Jatimelati • patroli pencegahan curanmor dan tawuran, Agu 2025",
       "url": "https://gantaritv.com/bhabinkamtibmas-pondok-gede-patroli-malam-imbau-warga-waspadai-curanmor-dan-tawuran/"
-    },
-    "mosqueCoverage": "within-radius"
-  },
-  "sewa-pinhome-jatimulya-e1e1d739": {
-    "career": {
-      "label": "Huabao • 5 tahun ↗",
-      "url": "https://id.jobstreet.com/id/job/96014611?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Bekasi–Cikarang • QA, regulatory dan R&D pangan",
-    "commuteBasis": "KRL Tambun. Akses feeder sekitar 27 mnt.",
-    "commuteMinutes": 90,
-    "environment": {
-      "label": "Jatimulya • penataan jalan dan drainase, Jun 2025",
-      "url": "https://bekasikab.go.id/kelurahan-jatimulya-tertibkan-puluhan-bangli-dan-percepat-perbaikan-drainase"
-    },
-    "flood": {
-      "label": "Konteks · Jatimulya, Tambun Selatan • banjir, 18 Jan 2026",
-      "url": "https://www.antaranews.com/berita/5358574/diguyur-hujan-sehari-bekasi-dikepung-banjir"
-    },
-    "security": {
-      "label": "Konteks · Tambun Selatan • laporan percobaan curanmor di Jatimulya, Nov 2026",
-      "url": "https://www.koresponden.id/2026/11/polsek-tambun-selatan-amankan-terduga.html"
     },
     "mosqueCoverage": "within-radius"
   },
@@ -1858,26 +1794,6 @@
     "security": {
       "label": "Konteks keamanan · Jatimelati • patroli pencegahan curanmor dan tawuran, Agu 2025",
       "url": "https://gantaritv.com/bhabinkamtibmas-pondok-gede-patroli-malam-imbau-warga-waspadai-curanmor-dan-tawuran/"
-    },
-    "mosqueCoverage": "within-radius"
-  },
-  "sewa-pinhome-kayu-manis-692b09ce": {
-    "career": {
-      "label": "Shunda • 3–5 tahun ↗",
-      "url": "https://id.jobstreet.com/id/job/95846849?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Jakarta Pusat–Timur • QA dan regulatory",
-    "environment": {
-      "label": "Cipinang Besar Selatan • perbaikan turap Kali Cipinang, Feb 2026",
-      "url": "https://m.beritajakarta.id/read/150690/pasukan-biru-perbaiki-turap-longsor-di-cipinang-besar-selatan"
-    },
-    "flood": {
-      "label": "Konteks · Bidara Cina • evakuasi banjir di empat RW, 4 Mar 2025",
-      "url": "https://www.beritajakarta.id/siaran-pers/wilayah/jakarta-timur/read/2805-SP-JAKTIM-03-2025"
-    },
-    "security": {
-      "label": "Konteks · Cipinang Besar Utara • kasus curanmor di kos, Mei 2026",
-      "url": "https://news.detik.com/berita/d-8500360/komplotan-maling-motor-di-kos-jatinegara-ditangkap-ada-residivis"
     },
     "mosqueCoverage": "within-radius"
   },
@@ -2257,26 +2173,6 @@
     },
     "mosqueCoverage": "within-radius"
   },
-  "sewa-pinhome-pisangan-6fb517f5": {
-    "career": {
-      "label": "Xumei • 2–3 tahun, sert. halal ↗",
-      "url": "https://ada4career.com/v/0766d327-20bc-41ca-bfd7-6db6c5a19f88"
-    },
-    "careerArea": "Tangsel–Jakarta Barat • regulatory dan halal",
-    "environment": {
-      "label": "Pisangan • DLH melaporkan pembangunan taman di VCM, Nov 2025",
-      "url": "https://www.tangselpos.id/detail/41494/pemkot-pastikan-dua-taman-skala-besar-di-ciputat-timur-rampung-di-desember"
-    },
-    "flood": {
-      "label": "Konteks · Pisangan • banjir di Pondok Hijau RW 09, 4 Apr 2026",
-      "url": "https://koma.id/banjir-setinggi-1-meter-rendam-pondok-hijau-ciputat-warga-minta-perahu-karet/"
-    },
-    "security": {
-      "label": "Konteks · Pisangan • lurah menanggapi laporan curanmor 2025, Jan 2026",
-      "url": "https://publicindonesia.com/kasus-curanmor-tertinggi-di-ciputat-timur-lurah-pisangan-perkuat-sinergi-tekan-angka-kejahatan/"
-    },
-    "mosqueCoverage": "within-radius"
-  },
   "sewa-pinhome-pisangan-7866c3e1": {
     "career": {
       "label": "Xumei • 2–3 tahun, sert. halal ↗",
@@ -2358,50 +2254,6 @@
     "security": {
       "label": "Konteks · Pisangan • lurah menanggapi laporan curanmor 2025, Jan 2026",
       "url": "https://publicindonesia.com/kasus-curanmor-tertinggi-di-ciputat-timur-lurah-pisangan-perkuat-sinergi-tekan-angka-kejahatan/"
-    },
-    "mosqueCoverage": "within-radius"
-  },
-  "sewa-pinhome-pondok-pucung-6f2a126d": {
-    "career": {
-      "label": "Xumei • 2–3 tahun, sert. halal ↗",
-      "url": "https://ada4career.com/v/0766d327-20bc-41ca-bfd7-6db6c5a19f88"
-    },
-    "careerArea": "Tangsel–Jakarta Barat • regulatory dan halal",
-    "commuteBasis": "KRL Sudimara via Tanah Abang. Akses feeder sekitar 21 mnt.",
-    "commuteMinutes": 85,
-    "environment": {
-      "label": "Pondok Aren • akses Ceger Raya–Taman Mangu tergenang, Mar 2026",
-      "url": "https://berita.tangerangselatankota.go.id/berita/bpbd-tangsel-catat-8-wilayah-tergenang-tersisa-dua-titik-hingga-siang-ini"
-    },
-    "flood": {
-      "label": "Konteks · Pondok Aren • banjir di Jurangmangu Barat, 8 Mar 2026",
-      "url": "https://berita.tangerangselatankota.go.id/berita/bpbd-tangsel-catat-8-wilayah-tergenang-tersisa-dua-titik-hingga-siang-ini"
-    },
-    "security": {
-      "label": "Konteks · Pondok Pucung • keluhan warga soal curanmor, Agu 2025",
-      "url": "https://www.tangselpos.id/detail/38492/%40tangselpos"
-    },
-    "mosqueCoverage": "within-radius"
-  },
-  "sewa-pinhome-tanah-tinggi-20fe491f": {
-    "career": {
-      "label": "Yoke • kontrak 5 bulan ↗",
-      "url": "https://id.jobstreet.com/id/job/96059947?origin=cardTitle&ref=search-standalone&type=standard"
-    },
-    "careerArea": "Tangerang • BPOM dan halal",
-    "commuteBasis": "KRL Tanah Tinggi via Duri. Akses jalan kaki sekitar 5 mnt.",
-    "commuteMinutes": 70,
-    "environment": {
-      "label": "Tanah Tinggi • normalisasi Bendung Tanah Tinggi 3, Mar 2025",
-      "url": "https://www.tangerangkota.go.id/berita/detail/50551/tingkatkan-mitigasi-banjir-pemkot-tangerang-normalisasi-saluran-bendung-tanah-tinggi-3"
-    },
-    "flood": {
-      "label": "Konteks · Tanah Tinggi • genangan Jl. Muhajirin Raya RW 10, 2023",
-      "url": "https://dpupr.tangerangkota.go.id/assets/uploads/informationpublic_20240425_1714030120.pdf"
-    },
-    "security": {
-      "label": "Konteks · Kec. Tangerang • percobaan curanmor di Buaran Indah, 4 Jan 2026",
-      "url": "https://www.cnnindonesia.com/nasional/20260105160309-12-1313745/gagal-gasak-motor-pencuri-lepas-tembakan-di-buaran-indah-tangerang"
     },
     "mosqueCoverage": "within-radius"
   },
@@ -2624,13 +2476,6 @@
     "flood": {
       "label": "Konteks kelurahan · Genangan di Jl. Delima Raya, Duren Jaya (2025-05-13); bukan bukti unit banjir",
       "url": "https://bpbd.bekasikota.go.id/id/detail/update-kondisi-banjir-di-kota-bekasi-13-mei-2025-bpbd-lakukan-pemantauan-dan-penanganan-intensif"
-    }
-  },
-  "sewa-pinhome-bidara-cina-bidaracina-6edd7a1a": {
-    "couples": false,
-    "flood": {
-      "label": "Konteks kelurahan · RT terdampak genangan di Bidara Cina (2026-01-12); bukan bukti unit banjir",
-      "url": "https://bpbd.jakarta.go.id/berita/eEd3Nk5rL1Y3QXBRbTZKaDI5MkJVQT09/update-info-terkini-genangan-12-januari-2026-s-d-pukul-18-00-wib"
     }
   },
   "sewa-pinhome-e748c260d691": {
@@ -2957,12 +2802,6 @@
   "sewa-pinhome-77b08ed668a1": {
     "flood": {
       "label": "Konteks kelurahan · Genangan di RW 14 Perum Irigasi Danita, Bekasi Jaya (2025-05-13); bukan bukti unit banjir",
-      "url": "https://bpbd.bekasikota.go.id/id/detail/update-kondisi-banjir-di-kota-bekasi-13-mei-2025-bpbd-lakukan-pemantauan-dan-penanganan-intensif"
-    }
-  },
-  "sewa-pinhome-2191212ada72": {
-    "flood": {
-      "label": "Konteks kelurahan · Genangan di Perum Margahayu Jaya, Jl. Beringin (2025-05-13); bukan bukti unit banjir",
       "url": "https://bpbd.bekasikota.go.id/id/detail/update-kondisi-banjir-di-kota-bekasi-13-mei-2025-bpbd-lakukan-pemantauan-dan-penanganan-intensif"
     }
   },
