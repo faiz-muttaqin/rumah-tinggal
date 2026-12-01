@@ -1638,41 +1638,6 @@
       "note": "Dicantumkan karena titik portal berada sekitar 0.60 km garis lurus dari Masjid Nurul I'tishom dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2026-06-07; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
     },
     {
-      "id": "sewa-ihrish-kranji-28-bulanan",
-      "title": "Rumah sewa Kranji 2 kamar dekat Nurul I’tishom",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Kranji, Bekasi Barat, Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2800000,
-        "period": "monthly",
-        "quote": "Rp 2,8 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlcendrawaksih-8-kranji-bekasi-barat",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 80,
-      "furnished": "unfurnished",
-      "evidence": [
-        {
-          "quote": "Kranji Bekasi Barat",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlcendrawaksih-8-kranji-bekasi-barat"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlcendrawaksih-8-kranji-bekasi-barat",
-      "sourcePortal": "Pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-25",
-      "note": "Dicantumkan karena titik portal berada sekitar 0.11 km garis lurus dari Masjid Nurul I'tishom dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2025-06-11; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-ihrish-alia-45",
       "title": "Rumah sewa Alia Residence Jatiwarna 3 kamar",
       "rentalType": "rumah-sewa",
@@ -1705,45 +1670,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-02",
       "note": "Dicantumkan karena titik portal berada sekitar 0.34 km garis lurus dari Masjid Al Ahdhar dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2025-09-14; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-ihrish-galaxy-sirih-timur-35",
-      "title": "Rumah sewa Pulo Sirih Timur 2 kamar",
-      "rentalType": "rumah-sewa",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Pekayonjaya, Bekasi Selatan, Kota Bekasi",
-      "buildingOrCluster": "Grand Galaxy City",
-      "rent": {
-        "amount": 35000000,
-        "period": "yearly",
-        "quote": "Rp35.000.000/tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 60,
-      "furnished": "unfurnished",
-      "evidence": [
-        {
-          "quote": "Rp35.000.000/tahun",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur"
-        },
-        {
-          "quote": "Pulo Sirih Timur",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pulo-sirih-timur",
-      "sourcePortal": "Pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Dicantumkan karena titik portal berada sekitar 0.36 km garis lurus dari Masjid Al Furqan Grand Galaxy City dalam direktori Ihrish, bukan klaim kajian oleh pengiklan. Pembaruan iklan 2025-06-11; harga dibaca ulang 2 November 2026. Ketersediaan belum dikonfirmasi langsung."
     },
     {
       "id": "sewa-ihrish-galaxy-raya-7-bulanan",
@@ -2957,46 +2883,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-03",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-pondok-bambu-6b1cebc6",
-      "title": "Apartemen 2 kamar di Casablanca East Residence",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Pondok Bambu, Duren Sawit, Kota Jakarta Timur",
-      "buildingOrCluster": "Casablanca East Residence",
-      "rent": {
-        "amount": 2100000,
-        "period": "monthly",
-        "quote": "Rp 2,1 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-east-cassablanca-residence",
-        "pageDate": "2026-09-03",
-        "minimumMonths": 3
-      },
-      "bedrooms": 2,
-      "sizeM2": 42.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pondok Bambu",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-east-cassablanca-residence"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 6,3 Juta)",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-east-cassablanca-residence"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-east-cassablanca-residence",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-09-03",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-03",
-      "note": "Pembaruan sumber 2026-09-03. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-klender-af5e41dc",
@@ -5039,46 +4925,6 @@
       "note": "Sumber juga mencantumkan paket 6 bulan Rp 25 juta. Pembaruan sumber 2026-07-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-keagungan-c54e13c2",
-      "title": "Apartemen 2 kamar di Mediterania Gajah Mada",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Keagungan, Taman Sari, Kota Jakarta Barat",
-      "buildingOrCluster": "Mediterania Gajah Mada",
-      "rent": {
-        "amount": 45000000,
-        "period": "yearly",
-        "quote": "Rp 45 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-mediterania-gajah-mada-olimo-9",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 45.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Keagungan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-mediterania-gajah-mada-olimo-9"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-mediterania-gajah-mada-olimo-9"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-mediterania-gajah-mada-olimo-9",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-29",
-      "note": "Sumber menyebut deposit Rp 3 juta dan IPL termasuk; konfirmasi komponen kontrak. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-mangga-besar-bda17cc3",
       "title": "Rumah sewa 5 kamar di Mangga Besar",
       "rentalType": "kontrakan",
@@ -5399,46 +5245,6 @@
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-klender-c91282a1",
-      "title": "Rumah sewa 2 kamar di Klender",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Klender, Duren Sawit, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1700000,
-        "period": "monthly",
-        "quote": "Rp 1,7 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlnpertanian-selatan-rt-12rw03no34-klndr",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 40.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Klender",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlnpertanian-selatan-rt-12rw03no34-klndr"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlnpertanian-selatan-rt-12rw03no34-klndr"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlnpertanian-selatan-rt-12rw03no34-klndr",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-cipinang-muara-cd5f2f4f",
       "title": "Rumah sewa 1 kamar di Cipinang Muara",
       "rentalType": "kontrakan",
@@ -5637,46 +5443,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Harga terstruktur dan deskripsi Rp 50 juta/tahun; judul URL masih memuat angka lama. Pembaruan sumber 2026-04-18. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-jombang-65b6540b",
-      "title": "Rumah sewa 2 kamar di Al Kahfi Residence",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Jombang, Ciputat, Kota Tangerang Selatan",
-      "buildingOrCluster": "Al Kahfi Residence",
-      "rent": {
-        "amount": 2000000,
-        "period": "monthly",
-        "quote": "Rp 2 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-al-kahfi-residence",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 24
-      },
-      "bedrooms": 2,
-      "sizeM2": 55.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Jombang",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-al-kahfi-residence"
-        },
-        {
-          "quote": "Minimum sewa 24 bulan (Rp 48 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-al-kahfi-residence"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-al-kahfi-residence",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Harga per bulan dengan minimum 24 bulan; sumber menampilkan total Rp 48 juta. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-jombang-23eff398",
@@ -5919,46 +5685,6 @@
       "note": "Paket ini untuk 12 bulan. Pilihan lain: 1 bulan Rp 2.500.000, 3 bulan Rp 7.500.000, 6 bulan Rp 12.300.000 (total kontrak). Deposit dan biaya layanan mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-pabuaran-mekar-9565b2da",
-      "title": "Rumah sewa 1 kamar di Pabuaran Mekar",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bogor",
-      "locationText": "Pabuaran Mekar, Cibinong, Kab. Bogor",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1150000,
-        "period": "monthly",
-        "quote": "Rp 1,15 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlpabuaran-asri-no40-rt05-rw03-cibinong",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 55.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pabuaran Mekar",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlpabuaran-asri-no40-rt05-rw03-cibinong"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlpabuaran-asri-no40-rt05-rw03-cibinong"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlpabuaran-asri-no40-rt05-rw03-cibinong",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-kencana-bdc4ec59",
       "title": "Rumah sewa 2 kamar di Kencana",
       "rentalType": "kontrakan",
@@ -6077,46 +5803,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-29",
       "note": "Paket ini untuk 12 bulan. Pilihan lain: 6 bulan Rp 58.350.000 (total kontrak). Deposit dan biaya layanan mengikuti sumber. Tanggal pembaruan iklan tidak ditampilkan. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-sukabumi-utara-ilir-d684ed53",
-      "title": "Rumah sewa 1 kamar di Sukabumi Utara (Ilir)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Sukabumi Utara (Ilir), Kebon Jeruk, Kota Jakarta Barat",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1500000,
-        "period": "monthly",
-        "quote": "Rp 1,5 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-qrisdoren-1-no-38-rt07-rw10",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": null,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Sukabumi Utara (Ilir)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-qrisdoren-1-no-38-rt07-rw10"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-qrisdoren-1-no-38-rt07-rw10"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-qrisdoren-1-no-38-rt07-rw10",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Angka luas 320 m² pada portal belum cukup jelas sebagai luas unit, sehingga tidak dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-grogol-utara-d3876630",
@@ -6719,46 +6405,6 @@
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-tugu-28b62b03",
-      "title": "Rumah sewa 1 kamar di Tugu",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Tugu, Cimanggis, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 16000000,
-        "period": "yearly",
-        "quote": "Rp 16 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1kt-39m-di-jlhnipan-rt06rw02-no10-cimanggis",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 1,
-      "sizeM2": 33.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Tugu",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1kt-39m-di-jlhnipan-rt06rw02-no10-cimanggis"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1kt-39m-di-jlhnipan-rt06rw02-no10-cimanggis"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-1kt-39m-di-jlhnipan-rt06rw02-no10-cimanggis",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-limo-10cf2b71",
       "title": "Rumah sewa 1 kamar di Limo",
       "rentalType": "kontrakan",
@@ -6797,46 +6443,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2025-07-17. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-cilangkap-bf28a0d2",
-      "title": "Rumah sewa 1 kamar di Cilangkap",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Cilangkap, Cipayung, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 800000,
-        "period": "monthly",
-        "quote": "Rp 800 Ribu/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-taing",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": null,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Cilangkap",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-taing"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-taing"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-taing",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Luas 85 m² belum cukup jelas sebagai luas unit satu kamar, sehingga tidak dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-cilangkap-68653c44",
@@ -7477,46 +7083,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-jatimulya-e1e1d739",
-      "title": "Rumah sewa 1 kamar di Jatimulya",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Jatimulya, Tambun Selatan, Kab. Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 7200000,
-        "period": "yearly",
-        "quote": "Rp 7,2 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jatimulya-regency-blok-d3-10-a-jl-semeru-2",
-        "pageDate": "2025-08-10",
-        "minimumMonths": 12
-      },
-      "bedrooms": 1,
-      "sizeM2": 30.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Jatimulya",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jatimulya-regency-blok-d3-10-a-jl-semeru-2"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jatimulya-regency-blok-d3-10-a-jl-semeru-2"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jatimulya-regency-blok-d3-10-a-jl-semeru-2",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-08-10",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Cek 30 Nov: Tarif dasar penuh Rp7.200.000/tahun. Harga tercantum pada portal, tetapi tarif, stok, dan biaya belum dikonfirmasi oleh pengiklan. Pembaruan sumber 2025-08-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-cilendek-timur-5bb8948c",
@@ -8559,46 +8125,6 @@
       "note": "Deskripsi menyebut petakan3ruang dan kamar mandi. Luas portal belum cukup jelas sebagai luas unit sehingga belum dicantumkan. Pembaruan sumber 2026-10-02. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-maruyung-meruyung-31aa5a55",
-      "title": "Rumah sewa 2 kamar di Maruyung (Meruyung)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Maruyung (Meruyung), Limo, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2000000,
-        "period": "monthly",
-        "quote": "Rp 2 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-meruyung-raya-limo-depok",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 40.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Maruyung (Meruyung)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-meruyung-raya-limo-depok"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-meruyung-raya-limo-depok"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-meruyung-raya-limo-depok",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-maruyung-meruyung-09803e0c",
       "title": "Rumah sewa 2 kamar di Maruyung (Meruyung)",
       "rentalType": "kontrakan",
@@ -9279,46 +8805,6 @@
       "note": "Minimum6bulan menurut portal. Sumber menyebut furnished, IPL dan WiFi termasuk; biaya akhir perlu dicocokkan. Pembaruan sumber 2026-10-17. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-kayu-manis-692b09ce",
-      "title": "Rumah sewa 2 kamar di Kayu Manis",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Kayu Manis, Matraman, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 35000000,
-        "period": "yearly",
-        "quote": "Rp 35 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kayu-manis-viii",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 36.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Kayu Manis",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kayu-manis-viii"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kayu-manis-viii"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-kayu-manis-viii",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-jendela360-bscc519",
       "title": "Apartemen 2 kamar Bassura City Apartment — paket 12 bulan",
       "rentalType": "apartemen-sewa",
@@ -9515,46 +9001,6 @@
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-bidara-cina-bidaracina-6edd7a1a",
-      "title": "Rumah sewa 1 kamar di Bidara Cina (Bidaracina)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Bidara Cina (Bidaracina), Jatinegara, Kota Jakarta Timur",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2000000,
-        "period": "monthly",
-        "quote": "Rp 2 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlotista-82-jakarta",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": null,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Bidara Cina (Bidaracina)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlotista-82-jakarta"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlotista-82-jakarta"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlotista-82-jakarta",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Kontrakan di lantai dua, kamar mandi sendiri; deskripsi menyebut cocok untuk pasutri/keluarga kecil. Luas portal 60 m² belum jelas sebagai luas unit sehingga belum dicantumkan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung. Halaman Pinhome menyebut khusus karyawan saat diperiksa pada 26 November 2026."
-    },
-    {
       "id": "sewa-pinhome-glodok-576d5741",
       "title": "Rumah sewa 5 kamar di Glodok",
       "rentalType": "kontrakan",
@@ -9673,46 +9119,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-pondok-bambu-a0e8c841",
-      "title": "Apartemen 2 kamar di Casablanca East Residence",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Pondok Bambu, Duren Sawit, Kota Jakarta Timur",
-      "buildingOrCluster": "Casablanca East Residence",
-      "rent": {
-        "amount": 2800000,
-        "period": "monthly",
-        "quote": "Rp 2,8 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pondok-bambu",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 35.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pondok Bambu",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pondok-bambu"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pondok-bambu"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pondok-bambu",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-04",
-      "note": "Sumber menyebut Casablanca East Residence, semi furnished; perawatan/air disebut termasuk, listrik dan parkir di luar sewa. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-klender-6bc95c0e",
@@ -10029,46 +9435,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2026-08-02. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-pondok-pucung-6f2a126d",
-      "title": "Apartemen 1 kamar di Embarcadero Bintaro",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Tangerang",
-      "locationText": "Pondok Pucung, Pondok Aren, Kota Tangerang Selatan",
-      "buildingOrCluster": "Embarcadero Bintaro",
-      "rent": {
-        "amount": 4000000,
-        "period": "monthly",
-        "quote": "Rp 4 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-embarcadero-bintaro-1",
-        "pageDate": "2026-04-29",
-        "minimumMonths": 3
-      },
-      "bedrooms": 1,
-      "sizeM2": 32.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pondok Pucung",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-embarcadero-bintaro-1"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 12 Juta)",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-embarcadero-bintaro-1"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-embarcadero-bintaro-1",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-04-29",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-04",
-      "note": "Biaya IPL terpisah Rp 1,2 juta/bulan menurut deskripsi; listrik dan air di luar sewa. Pembaruan sumber 2026-04-29. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-pondok-kacang-timur-5b23ed52",
@@ -11427,46 +10793,6 @@
       "note": "Paket yang dicatat Rp 24 juta/tahun. Opsi bulanan Rp 2,1 juta memiliki pembayaran awal 6 bulan dan deposit Rp 4 juta; syarat berikutnya mengikuti sumber. Jumlah 3 kamar pada portal mencakup 1 ruang serbaguna menurut deskripsi sehingga tidak dicantumkan. Pembaruan sumber 2026-08-23. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-sudimara-selatan-772577e2",
-      "title": "Rumah sewa 3 kamar di Sudimara Selatan",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Sudimara Selatan, Ciledug, Kota Tangerang",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 30000000,
-        "period": "yearly",
-        "quote": "Rp 30 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-radenan-fatah-gg-masjdi-2",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 3,
-      "sizeM2": 90.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Sudimara Selatan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-radenan-fatah-gg-masjdi-2"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-radenan-fatah-gg-masjdi-2"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-radenan-fatah-gg-masjdi-2",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-pondok-kacang-barat-9399c049",
       "title": "Rumah sewa 3 kamar di Graha Bintaro",
       "rentalType": "kontrakan",
@@ -11587,46 +10913,6 @@
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-grogol-0508f94d",
-      "title": "Rumah sewa 1 kamar di Grogol",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Grogol, Limo, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1500000,
-        "period": "monthly",
-        "quote": "Rp 1,5 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-hari-aman-grogol-depok",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 3
-      },
-      "bedrooms": 1,
-      "sizeM2": 70.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Grogol",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-hari-aman-grogol-depok"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 4,5 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-hari-aman-grogol-depok"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-hari-aman-grogol-depok",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-cilangkap-2ab52147",
       "title": "Rumah sewa 1 kamar di Cilangkap",
       "rentalType": "kontrakan",
@@ -11665,46 +10951,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2025-07-06. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-abadi-jaya-abadijaya-b98897e2",
-      "title": "Rumah sewa 2 kamar di Abadi Jaya (Abadijaya)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Abadi Jaya (Abadijaya), Sukmajaya, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 18000000,
-        "period": "yearly",
-        "quote": "Rp 18 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-tirta-kencana-1-rt-1-rw-3-tirta-jaya",
-        "pageDate": "2026-07-29",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 60.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Abadi Jaya (Abadijaya)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-tirta-kencana-1-rt-1-rw-3-tirta-jaya"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-tirta-kencana-1-rt-1-rw-3-tirta-jaya"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-tirta-kencana-1-rt-1-rw-3-tirta-jaya",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-07-29",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2026-07-29. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-abadi-jaya-abadijaya-068389d6",
@@ -11945,46 +11191,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-04",
       "note": "Luas portal 26 m² berbeda dari deskripsi 62 m² sehingga tidak dicantumkan. Jenis kamar belum dipastikan. Minimum 6 bulan mengikuti label sumber. Pembaruan sumber 2026-04-10. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-kertamukti-kerta-mukti-bba0cc32",
-      "title": "Rumah sewa 2 kamar di Kertamukti (Kerta Mukti)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Kertamukti (Kerta Mukti), Cibitung, Kab. Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 13000000,
-        "period": "yearly",
-        "quote": "Rp 13 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cluster-arjuna-f3-no9",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 30.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Kertamukti (Kerta Mukti)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cluster-arjuna-f3-no9"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cluster-arjuna-f3-no9"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-cluster-arjuna-f3-no9",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Paket sewa Rp 13 juta/tahun dipisahkan dari opsi take over beserta barang yang memiliki nominal berbeda; rincian barang dan biaya akhir perlu dikonfirmasi. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-petogogan-864ff6cd",
@@ -12385,46 +11591,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2026-04-21. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-cilebut-barat-bd8c7539",
-      "title": "Rumah sewa 2 kamar di Cilebut Barat",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bogor",
-      "locationText": "Cilebut Barat, Sukaraja, Kab. Bogor",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 25000000,
-        "period": "yearly",
-        "quote": "Rp 25 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-lidah-buaya-3-blok-l-no-7",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 42.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Cilebut Barat",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-lidah-buaya-3-blok-l-no-7"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-lidah-buaya-3-blok-l-no-7"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-lidah-buaya-3-blok-l-no-7",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan kebijakan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-sukabumi-utara-ilir-c7459a7b",
@@ -13626,46 +12792,6 @@
       "note": "Sumber menyebut Green Pramuka Tower Penelope, unfurnished dengan 2 AC. Harga Rp 34 juta/tahun termasuk IPL menurut sumber; deposit Rp 2 juta. Pembaruan sumber 2026-09-30. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-rawasari-d60840ee",
-      "title": "Apartemen 1 kamar di Green Pramuka City",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Rawasari, Cempaka Putih, Kota Jakarta Pusat",
-      "buildingOrCluster": "Green Pramuka City",
-      "rent": {
-        "amount": 3900000,
-        "period": "monthly",
-        "quote": "Rp 3,9 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-3",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 35.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rawasari",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-3"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-3"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-3",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-04",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-klender-9a919732",
       "title": "Rumah sewa 1 kamar di Klender",
       "rentalType": "kontrakan",
@@ -14108,46 +13234,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-tanah-tinggi-20fe491f",
-      "title": "Rumah sewa 2 kamar di Tanah Tinggi",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Tanah Tinggi, Tangerang, Kota Tangerang",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 26000000,
-        "period": "yearly",
-        "quote": "Rp 26 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlmeteorologi",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": null,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Tanah Tinggi",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlmeteorologi"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlmeteorologi"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jlmeteorologi",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Luas unit tidak dicantumkan karena angka sumber 15 m² untuk 2 kamar belum cukup jelas. Dapat merujuk unit yang sama dengan iklan Tanah Tinggi lain. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-buaran-indah-2c1b66e7",
@@ -14829,46 +13915,6 @@
       }
     },
     {
-      "id": "sewa-pinhome-pondok-benda-3e05b2d4",
-      "title": "Rumah sewa 3 kamar di Pondok Benda",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Pondok Benda, Pamulang, Kota Tangerang Selatan",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1300000,
-        "period": "monthly",
-        "quote": "Rp 1,3 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pondok-benda",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 3
-      },
-      "bedrooms": 3,
-      "sizeM2": 60.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pondok Benda",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pondok-benda"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 3,9 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pondok-benda"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-pondok-benda",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Minimum 3 bulan. Deskripsi menerima kontrak 3/6 bulan atau 1 tahun; tarif bulanan tidak berarti kontrak satu bulan. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-pondok-benda-5ec2d96b",
       "title": "Rumah sewa 3 kamar di Renijaya",
       "rentalType": "kontrakan",
@@ -14907,46 +13953,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Sumber menyebut Renijaya dan sedang direnovasi; tanggal selesai tidak ditampilkan. Kondisi serta waktu penyerahan perlu diperiksa langsung. Pembaruan sumber 2026-07-10. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-maruyung-meruyung-e6e3c57f",
-      "title": "Rumah sewa 2 kamar di Maruyung (Meruyung)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Depok",
-      "locationText": "Maruyung (Meruyung), Limo, Kota Depok",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2000000,
-        "period": "monthly",
-        "quote": "Rp 2 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-upn-meruyung-limo",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 3
-      },
-      "bedrooms": 2,
-      "sizeM2": 40.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Maruyung (Meruyung)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-upn-meruyung-limo"
-        },
-        {
-          "quote": "Minimum sewa 3 bulan (Rp 6 Juta)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-upn-meruyung-limo"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-komplek-upn-meruyung-limo",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-maruyung-meruyung-fcd21a39",
@@ -15189,46 +14195,6 @@
       "note": "Pembaruan sumber 2026-01-08. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-jatimelati-d892ff73",
-      "title": "Rumah sewa 2 kamar di Jatimelati",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Jatimelati, Pondokmelati (Pondok Melati), Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 27000000,
-        "period": "yearly",
-        "quote": "Rp 27 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-puri-gadingcluster-tampak-siring",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 100.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Jatimelati",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-puri-gadingcluster-tampak-siring"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-puri-gadingcluster-tampak-siring"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-perumahan-puri-gadingcluster-tampak-siring",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-mamikos-tajur-halang-8b5e7f93",
       "title": "Kos keluarga di Tajur Halang",
       "rentalType": "kos-keluarga",
@@ -15469,46 +14435,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Penawaran sumber tersendiri; alamat, spesifikasi dan titiknya sangat mirip iklan Curug Mekar lain sehingga dapat merujuk unit yang sama. Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-kertamukti-kerta-mukti-4b776260",
-      "title": "Rumah sewa 2 kamar di Kertamukti (Kerta Mukti)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Kertamukti (Kerta Mukti), Cibitung, Kab. Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 1500000,
-        "period": "monthly",
-        "quote": "Rp 1,5 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-blok-c-1-22",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 60.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Kertamukti (Kerta Mukti)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-blok-c-1-22"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-blok-c-1-22"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-blok-c-1-22",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-citaringgul-b0630cf1",
@@ -16388,46 +15314,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-27",
       "note": "Pembaruan sumber 2026-09-01. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-pisangan-6fb517f5",
-      "title": "Rumah sewa 2 kamar di Pisangan",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Pisangan, Ciputat Timur, Kota Tangerang Selatan",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 30000000,
-        "period": "yearly",
-        "quote": "Rp 30 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-kirai-1-no52-pisangan",
-        "pageDate": "2025-10-13",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 60.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pisangan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-kirai-1-no52-pisangan"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-kirai-1-no52-pisangan"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-kirai-1-no52-pisangan",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-10-13",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-10-13. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
       "id": "sewa-pinhome-pisangan-7866c3e1",
@@ -18998,86 +17884,6 @@
       "note": "Deskripsi menyebut studio, sehingga satu kamar tidur terpisah tidak diasumsikan. Harga disebut termasuk IPL. Portal menulis Jakasetia; pin publik menjadi acuan perkiraan Grand Icon Caman. Pembaruan sumber 2025-05-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-jatibening-eeb6443a",
-      "title": "Rumah sewa 3 kamar di Jatibening",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Jatibening, Pondokgede (Pondok Gede), Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 55000000,
-        "period": "yearly",
-        "quote": "Rp 55 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-3kt-162m-di-jatibening",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 3,
-      "sizeM2": 140.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Jatibening",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-3kt-162m-di-jatibening"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-3kt-162m-di-jatibening"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-3kt-162m-di-jatibening",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-jakasetia-jaka-setia-338c30cc",
-      "title": "Rumah sewa 2 kamar di Jakasetia (Jaka Setia)",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Bekasi",
-      "locationText": "Jakasetia (Jaka Setia), Bekasi Selatan, Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 43000000,
-        "period": "yearly",
-        "quote": "Rp 43 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-lotus-tengah",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 54.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Jakasetia (Jaka Setia)",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-lotus-tengah"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-lotus-tengah"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-lotus-tengah",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-pondok-labu-de882491",
       "title": "Apartemen di Aspen Residence",
       "rentalType": "apartemen-sewa",
@@ -19918,46 +18724,6 @@
       "note": "Pembaruan sumber 2025-06-19. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
-      "id": "sewa-pinhome-pondok-benda-cea344e9",
-      "title": "Rumah sewa 3 kamar di Pondok Benda",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Tangerang",
-      "locationText": "Pondok Benda, Pamulang, Kota Tangerang Selatan",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 40000000,
-        "period": "yearly",
-        "quote": "Rp 40 Juta/Tahun",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-pandawa-5-pondok-benda-tangsel",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 3,
-      "sizeM2": 100.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Pondok Benda",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-pandawa-5-pondok-benda-tangsel"
-        },
-        {
-          "quote": "Minimum sewa 12 bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-pandawa-5-pondok-benda-tangsel"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jl-raya-pandawa-5-pondok-benda-tangsel",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
       "id": "sewa-pinhome-maruyung-meruyung-92b5126a",
       "title": "Rumah sewa 4 kamar di Maruyung (Meruyung)",
       "rentalType": "kontrakan",
@@ -20035,46 +18801,6 @@
       "social": [],
       "verdict": "partial",
       "lastChecked": "2026-11-27",
-      "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
-    },
-    {
-      "id": "sewa-pinhome-harapanbaru-harapan-baru-51c0f228",
-      "title": "Apartemen 1 kamar di Harapanbaru (Harapan Baru)",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Bekasi",
-      "locationText": "Harapanbaru (Harapan Baru), Bekasi Utara, Kota Bekasi",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2500000,
-        "period": "monthly",
-        "quote": "Rp 2,5 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harapanbaru-harapan-baru",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 22.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Harapanbaru (Harapan Baru)",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harapanbaru-harapan-baru"
-        },
-        {
-          "quote": "Minimum sewa 1 bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harapanbaru-harapan-baru"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-harapanbaru-harapan-baru",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-07",
       "note": "Pembaruan sumber 2025-06-11. Stok, biaya akhir, dan ketentuan penghuni perlu dikonfirmasi langsung."
     },
     {
@@ -25802,42 +24528,6 @@
       "kitchen": "private"
     },
     {
-      "id": "sewa-pinhome-9444ec1a131b",
-      "title": "Rumah sewa 1 kamar di Kramat Pela",
-      "kind": "Rumah",
-      "rentalType": "kontrakan",
-      "area": "Jakarta",
-      "locationText": "Kramat Pela, Kebayoran Baru, Kota Jakarta Selatan",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 2000000,
-        "period": "monthly",
-        "quote": "Rp 2 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kiyai-maja-no-37-jakarta-selatan",
-        "pageDate": "2025-07-18",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 80.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp 2 Juta/Bulan",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kiyai-maja-no-37-jakarta-selatan"
-        }
-      ],
-      "areaHighlights": [],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kiyai-maja-no-37-jakarta-selatan",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-07-18",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-27",
-      "note": "Tarif bulanan dengan minimum satu bulan menurut Pinhome. Dapur dan izin kompor belum dijelaskan. Titik perkiraan portal berjarak sekitar 765 m garis lurus dari MRT Blok M."
-    },
-    {
       "id": "sewa-mamikos-eb10b9e34d31",
       "title": "Kos Cipulir 45 Tipe C — pasutri",
       "kind": "Rumah",
@@ -26196,46 +24886,6 @@
       "verdict": "partial",
       "lastChecked": "2026-11-26",
       "note": "Rp2 juta per bulan dengan minimum 3 bulan, total sewa minimum Rp6 juta. Fasilitas dapur belum dirinci."
-    },
-    {
-      "id": "sewa-pinhome-2191212ada72",
-      "title": "Apartemen Transpark Juanda 25 m²",
-      "kind": "Apartemen",
-      "rentalType": "apartemen-sewa",
-      "area": "Bekasi",
-      "locationText": "Margahayu, Bekasi Timur, Kota Bekasi",
-      "buildingOrCluster": "Transpark Juanda",
-      "rent": {
-        "amount": 3500000,
-        "period": "monthly",
-        "quote": "Rp 3,5 Juta/Bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-juanda-bekasi-1",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 25.0,
-      "furnished": "full",
-      "evidence": [
-        {
-          "quote": "Rp 3,5 Juta/Bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-juanda-bekasi-1"
-        },
-        {
-          "quote": "Dapur dalam unit menurut iklan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-juanda-bekasi-1"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-transpark-juanda-bekasi-1",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-26",
-      "note": "Satu unit apartemen Rp3,5 juta per bulan, minimum 1 bulan. Iklan mencantumkan kompor dan kitchen set, serta IPL dan sinking fund termasuk. Konfirmasi aturan untuk tinggal berdua, deposit, dan tarif akhir.",
-      "kitchen": "private"
     },
     {
       "id": "sewa-pinhome-8d6bd0b16562",
@@ -28427,40 +27077,6 @@
       "lastChecked": "2026-11-26"
     },
     {
-      "id": "sewa-pinhome-135861bc5a80",
-      "title": "Kontrakan 1 kamar di Kebon Baru, 15 m²",
-      "rentalType": "kontrakan",
-      "kind": "Rumah",
-      "area": "Jakarta",
-      "locationText": "Kebon Baru, Tebet, Kota Jakarta Selatan",
-      "buildingOrCluster": null,
-      "rent": {
-        "amount": 27000000,
-        "period": "yearly",
-        "quote": "IDR 27.000.000 per tahun, minimum 12 bulan.",
-        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kebon-baru-no-4",
-        "pageDate": "2025-07-20",
-        "minimumMonths": 12
-      },
-      "bedrooms": 1,
-      "sizeM2": 15.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "IDR 27.000.000 per tahun, minimum 12 bulan.",
-          "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kebon-baru-no-4"
-        }
-      ],
-      "areaHighlights": [],
-      "note": "Acuan pin sekitar 0,74 km garis lurus dari KRL Tebet. Tanggal iklan di portal 2025-07-20. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
-      "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jln-kebon-baru-no-4",
-      "sourcePortal": "Pinhome",
-      "postedOrUpdated": "2025-07-20",
-      "ownerType": "unknown",
-      "verdict": "partial",
-      "lastChecked": "2026-11-26"
-    },
-    {
       "id": "sewa-pinhome-7bca3a22ebe4",
       "title": "Apartemen Menara Cawang 1 kamar",
       "rentalType": "apartemen-sewa",
@@ -29170,40 +27786,6 @@
       "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-taman-semanan-indah-residence",
       "sourcePortal": "Pinhome",
       "postedOrUpdated": "2025-07-13",
-      "ownerType": "unknown",
-      "verdict": "partial",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "sewa-pinhome-d351bb2bcd61",
-      "title": "Apartemen Pancoran Riverside 1 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Pengadegan, Pancoran, Kota Jakarta Selatan",
-      "buildingOrCluster": "Pancoran Riverside",
-      "rent": {
-        "amount": 26000000,
-        "period": "yearly",
-        "quote": "IDR 26.000.000 per tahun, minimum 12 bulan.",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartemen",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 12
-      },
-      "bedrooms": 1,
-      "sizeM2": 30.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "IDR 26.000.000 per tahun, minimum 12 bulan.",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartemen"
-        }
-      ],
-      "areaHighlights": [],
-      "note": "Acuan pin sekitar 1,03 km garis lurus dari LRT Cikoko. Ketentuan pasutri dan biaya tambahan apartemen belum terbukti; konfirmasi ke pengelola. Tanggal iklan 11 Juni 2025 tampak sebagai pembaruan massal portal; kesegaran harga perlu dikonfirmasi. Belum ada laporan kriminalitas untuk area ini di data aplikasi; itu bukan jaminan keamanan. Stok perlu konfirmasi.",
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartemen",
-      "sourcePortal": "Pinhome",
-      "postedOrUpdated": "2025-06-11",
       "ownerType": "unknown",
       "verdict": "partial",
       "lastChecked": "2026-11-26"
@@ -38845,123 +37427,6 @@
       "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
     },
     {
-      "id": "sewa-pinhome-59700582e2eb",
-      "title": "Apartemen Pancoran Riverside 2 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
-      "buildingOrCluster": "Pancoran Riverside",
-      "rent": {
-        "amount": 3500000,
-        "period": "monthly",
-        "quote": "Rp3.500.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 32.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp3.500.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement"
-        },
-        {
-          "quote": "Acuan gedung Pancoran Riverside",
-          "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
-    },
-    {
-      "id": "sewa-pinhome-c7ea677393c4",
-      "title": "Apartemen Pancoran Riverside 1 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
-      "buildingOrCluster": "Pancoran Riverside",
-      "rent": {
-        "amount": 3500000,
-        "period": "monthly",
-        "quote": "Rp3.500.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-1",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 1,
-      "sizeM2": 36.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp3.500.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-1"
-        },
-        {
-          "quote": "Acuan gedung Pancoran Riverside",
-          "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-1",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
-    },
-    {
-      "id": "sewa-pinhome-0d8436bcde13",
-      "title": "Apartemen Pancoran Riverside 1 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
-      "buildingOrCluster": "Pancoran Riverside",
-      "rent": {
-        "amount": 3600000,
-        "period": "monthly",
-        "quote": "Rp3.600.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-14",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 3
-      },
-      "bedrooms": 1,
-      "sizeM2": 28.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp3.600.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-14"
-        },
-        {
-          "quote": "Acuan gedung Pancoran Riverside",
-          "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-14",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
-    },
-    {
       "id": "sewa-pinhome-7140488e75a7",
       "title": "Apartemen Bassura City 2 kamar",
       "rentalType": "apartemen-sewa",
@@ -41064,45 +39529,6 @@
       "note": "Minimum 3 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.46 km garis lurus ke Jatinegara."
     },
     {
-      "id": "sewa-pinhome-34eadf36fd1b",
-      "title": "Apartemen Pancoran Riverside 2 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Jl. Pengadegan Timur I No. 30, Pengadegan, Pancoran, Jakarta Selatan",
-      "buildingOrCluster": "Pancoran Riverside",
-      "rent": {
-        "amount": 4000000,
-        "period": "monthly",
-        "quote": "Rp4.000.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6",
-        "pageDate": "2025-06-11",
-        "minimumMonths": 1
-      },
-      "bedrooms": 2,
-      "sizeM2": 33.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp4.000.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6"
-        },
-        {
-          "quote": "Acuan gedung Pancoran Riverside",
-          "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-pancoran-riverside-6",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2025-06-11",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-11-30",
-      "note": "Minimum 1 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
-    },
-    {
       "id": "sewa-pinhome-6eb33e7b127c",
       "title": "Apartemen Pakubuwono Terrace",
       "rentalType": "apartemen-sewa",
@@ -41691,45 +40117,6 @@
       "note": "Harga per tahun menurut detail portal. Portal juga mencantumkan paket 3 bulan Rp7.500.000. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 1.34 km garis lurus ke Bekasi Barat."
     },
     {
-      "id": "sewa-pinhome-42804eab00b2",
-      "title": "Apartemen Green Pramuka City Apartment 2 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Cempaka Putih, Jakarta Pusat",
-      "buildingOrCluster": "Green Pramuka City Apartment",
-      "rent": {
-        "amount": 45000000,
-        "period": "yearly",
-        "quote": "Rp45.000.000/tahun",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-17",
-        "pageDate": "2026-04-08",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 35.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp45.000.000/tahun",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-17"
-        },
-        {
-          "quote": "Acuan gedung Green Pramuka City Apartment",
-          "url": "https://jendela360.com/sewa-apartemen-green-pramuka-city-apartment/GPRC294"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apartemen-green-pramuka-city-17",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-04-08",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-12-01",
-      "note": "Harga per tahun menurut detail portal. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 3.02 km garis lurus ke Jatinegara."
-    },
-    {
       "id": "sewa-pinhome-7208bdc21dc2",
       "title": "Apartemen Pancoran Riverside 2 kamar",
       "rentalType": "apartemen-sewa",
@@ -41767,45 +40154,6 @@
       "verdict": "partial",
       "lastChecked": "2026-12-01",
       "note": "Minimum 12 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.79 km garis lurus ke Duren Kalibata."
-    },
-    {
-      "id": "sewa-pinhome-1bae6144cd68",
-      "title": "Apartemen Kalibata City Apartment 2 kamar",
-      "rentalType": "apartemen-sewa",
-      "kind": "Apartemen",
-      "area": "Jakarta",
-      "locationText": "Pancoran, Jakarta Selatan",
-      "buildingOrCluster": "Kalibata City Apartment",
-      "rent": {
-        "amount": 2900000,
-        "period": "monthly",
-        "quote": "Rp2.900.000/bulan",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-57",
-        "pageDate": "2026-04-30",
-        "minimumMonths": 12
-      },
-      "bedrooms": 2,
-      "sizeM2": 36.0,
-      "furnished": null,
-      "evidence": [
-        {
-          "quote": "Rp2.900.000/bulan",
-          "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-57"
-        },
-        {
-          "quote": "Acuan gedung Kalibata City Apartment",
-          "url": "https://jendela360.com/sewa-apartemen-kalibata-city-apartment/KLCB027"
-        }
-      ],
-      "nearStationsClaim": [],
-      "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-kalibata-city-57",
-      "sourcePortal": "pinhome",
-      "postedOrUpdated": "2026-04-30",
-      "ownerType": "unknown",
-      "social": [],
-      "verdict": "partial",
-      "lastChecked": "2026-12-01",
-      "note": "Minimum 12 bulan tercantum di detail. Konfirmasi ketersediaan, IPL, deposit, dan aturan pasutri ke pengelola. Sekitar 0.43 km garis lurus ke Duren Kalibata."
     },
     {
       "id": "sewa-pinhome-cada69d7e8fe",
