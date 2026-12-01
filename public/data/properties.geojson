@@ -58573,6 +58573,300 @@
        "km": 0.581
       }
      ]
+    },
+    {
+     "id": "sewa-pinhome-19b168f62559",
+     "title": "Apartemen Pancoran Riverside 1 kamar",
+     "rentalType": "apartemen-sewa",
+     "kind": "Apartemen",
+     "area": "Jakarta",
+     "locationText": "Pengadegan, Pancoran, Jakarta Selatan",
+     "buildingOrCluster": "Pancoran Riverside",
+     "rent": {
+      "amount": 4000000,
+      "period": "monthly",
+      "minimumMonths": 3,
+      "quote": "Rp4.000.000/bulan",
+      "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-2",
+      "pageDate": "2025-06-11"
+     },
+     "bedrooms": 1,
+     "sizeM2": 34,
+     "furnished": null,
+     "kitchen": "private",
+     "evidence": [
+      {
+       "quote": "Rp4.000.000/bulan",
+       "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-2"
+      },
+      {
+       "quote": "Acuan lokasi Pancoran Riverside",
+       "url": "https://pta-jakarta.go.id/filepdf/kepaniteraan/banding/2025/106AP2025.pdf"
+      }
+     ],
+     "areaHighlights": [],
+     "note": "Minimum 3 bulan atau Rp12.000.000. Iklan menyebut IPL dibayar pemilik, deposit terpisah tanpa nominal, serta air, listrik, dan parkir dibayar penyewa. Perlengkapan memasak disebut di dalam unit. Konfirmasi stok, aturan pasutri, dan biaya awal.",
+     "nearStationsClaim": [],
+     "listingUrl": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-pancoran-riverside-apartement-2",
+     "sourcePortal": "pinhome",
+     "postedOrUpdated": "2025-06-11",
+     "ownerType": "unknown",
+     "social": [],
+     "verdict": "partial",
+     "lastChecked": "2026-12-01",
+     "locationNote": "Acuan kompleks apartemen. Konfirmasi tower dan akses masuk saat survei.",
+     "location": {
+      "lat": -6.252397,
+      "lng": 106.861756,
+      "precision": "complex",
+      "label": "Pancoran Riverside",
+      "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+      "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+      "note": "Acuan kompleks apartemen. Konfirmasi tower dan akses masuk saat survei.",
+      "checkedAt": "2026-12-01"
+     },
+     "nearbyMosques": []
+    },
+    {
+     "id": "sewa-pinhome-6dcb37c39c1e",
+     "title": "Kontrakan Narogong Cantik XI, Pengasinan",
+     "rentalType": "kontrakan",
+     "kind": "Rumah",
+     "area": "Bekasi",
+     "locationText": "Pengasinan, Rawalumbu, Kota Bekasi",
+     "buildingOrCluster": "Narogong Cantik",
+     "rent": {
+      "amount": 20000000,
+      "period": "yearly",
+      "minimumMonths": 12,
+      "quote": "Rp20.000.000/tahun",
+      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-di-jl-narogong-cantik",
+      "pageDate": "2026-11-30"
+     },
+     "bedrooms": 3,
+     "sizeM2": 120,
+     "furnished": null,
+     "evidence": [
+      {
+       "quote": "Rp20.000.000/tahun",
+       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-di-jl-narogong-cantik"
+      },
+      {
+       "quote": "Acuan lokasi Narogong Cantik",
+       "url": "https://sohib.bekasikota.go.id/proposal/detail/25350"
+      }
+     ],
+     "areaHighlights": [],
+     "note": "Harga Rp20.000.000 setahun sesuai harga utama dan deskripsi. Minimum 12 bulan. Konfirmasi stok dan skema pembayaran.",
+     "nearStationsClaim": [],
+     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-di-jl-narogong-cantik",
+     "sourcePortal": "pinhome",
+     "postedOrUpdated": "2026-11-30",
+     "ownerType": "unknown",
+     "social": [],
+     "verdict": "partial",
+     "lastChecked": "2026-12-01",
+     "locationNote": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan.",
+     "location": {
+      "lat": -6.280748,
+      "lng": 107.00904,
+      "precision": "approximate",
+      "label": "Narogong Cantik",
+      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-di-jl-narogong-cantik",
+      "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG",
+      "note": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan.",
+      "checkedAt": "2026-12-01"
+     },
+     "nearbyMosques": [
+      {
+       "id": "masjid-raya-at-taqwa-rawalumbu",
+       "name": "Masjid Raya At Taqwa Rawalumbu",
+       "km": 1.111
+      }
+     ]
+    },
+    {
+     "id": "sewa-pinhome-0af33a6e8215",
+     "title": "Rumah Mahkota Bintara Residence 3 kamar",
+     "rentalType": "rumah-sewa",
+     "kind": "Rumah",
+     "area": "Bekasi",
+     "locationText": "Bintara, Bekasi Barat, Kota Bekasi",
+     "buildingOrCluster": "Mahkota Bintara Residence",
+     "rent": {
+      "amount": 50000000,
+      "period": "yearly",
+      "minimumMonths": 12,
+      "quote": "Rp50.000.000/tahun",
+      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-mahkota-bintara-residence",
+      "pageDate": "2025-06-11"
+     },
+     "bedrooms": 3,
+     "sizeM2": 140,
+     "furnished": null,
+     "evidence": [
+      {
+       "quote": "Rp50.000.000/tahun",
+       "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-mahkota-bintara-residence"
+      }
+     ],
+     "areaHighlights": [],
+     "note": "Harga Rp50.000.000 setahun dengan minimum 12 bulan. Pinhome masih menampilkan tombol sewa saat dicek. Metadata pembaruan lama. Konfirmasi stok, deposit, biaya lingkungan, dan skema pembayaran.",
+     "nearStationsClaim": [],
+     "listingUrl": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-mahkota-bintara-residence",
+     "sourcePortal": "pinhome",
+     "postedOrUpdated": "2025-06-11",
+     "ownerType": "unknown",
+     "social": [],
+     "verdict": "partial",
+     "lastChecked": "2026-12-01",
+     "locationNote": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan.",
+     "location": {
+      "lat": -6.231905,
+      "lng": 106.963602,
+      "precision": "approximate",
+      "label": "Mahkota Bintara Residence",
+      "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-mahkota-bintara-residence",
+      "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG",
+      "note": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan.",
+      "checkedAt": "2026-12-01"
+     },
+     "nearbyMosques": [
+      {
+       "id": "masjid-nurul-i-tishom",
+       "name": "Masjid Nurul I'tishom",
+       "km": 0.429
+      }
+     ]
+    },
+    {
+     "id": "sewa-rukita-8f234397654e",
+     "title": "Casa Dee Lima A Lebak Bulus · Regular Full B (maks. 2 orang)",
+     "rentalType": "kos",
+     "kind": "Rumah",
+     "area": "Jakarta",
+     "locationText": "Lebak Bulus, Cilandak, Jakarta Selatan",
+     "buildingOrCluster": "Casa Dee Lima A Lebak Bulus",
+     "rent": {
+      "amount": 2900000,
+      "period": "monthly",
+      "quote": "Rp2.900.000/bulan",
+      "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus",
+      "pageDate": null
+     },
+     "bedrooms": 1,
+     "sizeM2": 12.6,
+     "furnished": null,
+     "kitchen": "shared",
+     "evidence": [
+      {
+       "quote": "Rp2.900.000/bulan",
+       "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus"
+      },
+      {
+       "quote": "Regular Full B, tarif untuk 1 penghuni",
+       "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus"
+      },
+      {
+       "quote": "Pasutri diperbolehkan dan kamar menampung 2 orang dengan biaya tambahan",
+       "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus"
+      }
+     ],
+     "areaHighlights": [],
+     "note": "Pasutri boleh. Portal menampilkan kamar Regular Full B tersedia mulai 7 Desember 2026. Tarif untuk 1 orang. Penghuni kedua berbiaya tambahan dengan nominal belum tercantum. Wi-Fi dan air termasuk, listrik terpisah. Deposit tercantum 50% dari sewa bulanan. Konfirmasi total biaya berdua, tanggal masuk dan durasi minimum.",
+     "nearStationsClaim": [
+      {
+       "station": "Lebak Bulus",
+       "quote": "MRT Lebak Bulus 0,64 km menurut Rukita",
+       "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus"
+      }
+     ],
+     "listingUrl": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus",
+     "sourcePortal": "rukita",
+     "postedOrUpdated": null,
+     "ownerType": "unknown",
+     "social": [],
+     "verdict": "partial",
+     "lastChecked": "2026-12-01",
+     "locationNote": "Titik bangunan kos menurut Rukita.",
+     "location": {
+      "lat": -6.291651,
+      "lng": 106.77001,
+      "precision": "building",
+      "label": "Casa Dee Lima A Lebak Bulus",
+      "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus",
+      "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG",
+      "note": "Titik bangunan kos menurut Rukita.",
+      "checkedAt": "2026-12-01"
+     },
+     "nearbyMosques": [
+      {
+       "id": "masjid-baiturrahman",
+       "name": "Masjid Baiturrahman",
+       "km": 1.483
+      }
+     ]
+    },
+    {
+     "id": "sewa-rukita-8d9f00e7316a",
+     "title": "Rukita Jack’s House Melawai · Regular Queen A (maks. 2 orang)",
+     "rentalType": "kos",
+     "kind": "Rumah",
+     "area": "Jakarta",
+     "locationText": "Melawai, Kebayoran Baru, Jakarta Selatan",
+     "buildingOrCluster": "Rukita Jack’s House Melawai",
+     "rent": {
+      "amount": 4068000,
+      "period": "monthly",
+      "quote": "Rp4.068.000/bulan",
+      "url": "https://www.rukita.co/place/jacks-melawai-blok-m",
+      "pageDate": null
+     },
+     "bedrooms": 1,
+     "sizeM2": 12.8,
+     "furnished": null,
+     "evidence": [
+      {
+       "quote": "Rp4.068.000/bulan",
+       "url": "https://www.rukita.co/place/jacks-melawai-blok-m"
+      },
+      {
+       "quote": "Regular Queen A, tarif untuk 1 penghuni",
+       "url": "https://www.rukita.co/place/jacks-melawai-blok-m"
+      },
+      {
+       "quote": "Pasutri diperbolehkan dan kamar menampung 2 orang dengan biaya tambahan",
+       "url": "https://www.rukita.co/place/jacks-melawai-blok-m"
+      }
+     ],
+     "areaHighlights": [],
+     "note": "Pasutri boleh. Portal menampilkan kamar Regular Queen A tersedia mulai 6 Desember 2026. Tarif untuk 1 orang. Penghuni kedua berbiaya tambahan dengan nominal belum tercantum. Wi-Fi, air, laundry, dan pembersihan termasuk, listrik terpisah. Konfirmasi total biaya berdua, deposit, tanggal masuk, dan durasi minimum.",
+     "nearStationsClaim": [],
+     "listingUrl": "https://www.rukita.co/place/jacks-melawai-blok-m",
+     "sourcePortal": "rukita",
+     "postedOrUpdated": null,
+     "ownerType": "unknown",
+     "social": [],
+     "verdict": "partial",
+     "lastChecked": "2026-12-01",
+     "locationNote": "Titik bangunan kos menurut Rukita.",
+     "location": {
+      "lat": -6.246429,
+      "lng": 106.79932,
+      "precision": "building",
+      "label": "Rukita Jack’s House Melawai",
+      "url": "https://www.rukita.co/place/jacks-melawai-blok-m",
+      "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG",
+      "note": "Titik bangunan kos menurut Rukita.",
+      "checkedAt": "2026-12-01"
+     },
+     "nearbyMosques": [
+      {
+       "id": "masjid-nurul-iman-blok-m",
+       "name": "Masjid Nurul Iman Blok M",
+       "km": 0.251
+      }
+     ]
     }
    ],
    "locationsCheckedAt": "2026-12-01"

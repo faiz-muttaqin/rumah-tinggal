@@ -16001,6 +16001,71 @@
         "checkedAt": "2026-12-01"
       },
       "note": "Titik umum kompleks Green Pramuka City. Periksa tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-19b168f62559",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan kompleks apartemen. Konfirmasi tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-6dcb37c39c1e",
+      "location": {
+        "lat": -6.280748,
+        "lng": 107.00904,
+        "precision": "approximate",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-lokasi-strategis-di-jl-narogong-cantik",
+        "checkedAt": "2026-12-01",
+        "label": "Narogong Cantik",
+        "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG"
+      },
+      "note": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan."
+    },
+    {
+      "rentalId": "sewa-pinhome-0af33a6e8215",
+      "location": {
+        "lat": -6.231905,
+        "lng": 106.963602,
+        "precision": "approximate",
+        "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-mahkota-bintara-residence",
+        "checkedAt": "2026-12-01",
+        "label": "Mahkota Bintara Residence",
+        "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG"
+      },
+      "note": "Titik perkiraan dari Pinhome. Konfirmasi alamat unit dan akses masuk kepada pengiklan."
+    },
+    {
+      "rentalId": "sewa-rukita-8f234397654e",
+      "location": {
+        "lat": -6.291651,
+        "lng": 106.77001,
+        "precision": "building",
+        "url": "https://www.rukita.co/place/casa-dee-lima-a-lebak-bulus",
+        "checkedAt": "2026-12-01",
+        "label": "Casa Dee Lima A Lebak Bulus",
+        "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG"
+      },
+      "note": "Titik bangunan kos menurut Rukita."
+    },
+    {
+      "rentalId": "sewa-rukita-8d9f00e7316a",
+      "location": {
+        "lat": -6.246429,
+        "lng": 106.79932,
+        "precision": "building",
+        "url": "https://www.rukita.co/place/jacks-melawai-blok-m",
+        "checkedAt": "2026-12-01",
+        "label": "Rukita Jack’s House Melawai",
+        "method": "Titik dari halaman portal, kelurahan dicek terhadap poligon administrasi BIG"
+      },
+      "note": "Titik bangunan kos menurut Rukita."
     }
   ]
 }
