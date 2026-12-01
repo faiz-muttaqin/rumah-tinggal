@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "note": "Kurasi titik publik seluruh sewa. Pin perkiraan portal dibedakan dari titik gedung/kompleks; posisi unit tidak dijamin. Centroid administratif ditolak. Lokasi belum terbukti tetap di daftar tanpa pin. Harga dan stok tetap memakai tanggal cek iklan masing-masing.",
   "items": [
     {
@@ -748,23 +748,6 @@
       }
     },
     {
-      "rentalId": "sewa-pinhome-cilandak-barat-0ea2e126",
-      "location": {
-        "lat": -6.289617,
-        "lng": 106.806673,
-        "precision": "approximate",
-        "label": "Pin perkiraan portal",
-        "url": "https://www.pinhome.id/disewa/apartemen-sekunder/unit/disewakan-apartemen-di-apt-antasari-place",
-        "method": "Pin publik pada halaman iklan Pinhome",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Pin perkiraan dari pengiklan/portal, bukan kepastian pintu unit; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "e63f23681d62dea5627f5c242b6d216e7e1134f6eca3812db1ea65b747989def",
-        "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari titik administratif; harga/periode/status/minimum dari unit yang sama"
-      }
-    },
-    {
       "rentalId": "sewa-jendela360-fccb003",
       "location": {
         "lat": -6.2972,
@@ -948,23 +931,6 @@
       "note": "Titik gedung pada halaman unit, bukan posisi unit atau pintu masuk; rute berjalan perlu dikonfirmasi.",
       "evidence": {
         "sha256": "befe1aaddee5dd597079487209fe619ee9f64ebabba3a87bae226c377fd86ac3",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
-      }
-    },
-    {
-      "rentalId": "sewa-jendela360-bscc251",
-      "location": {
-        "lat": -6.225031,
-        "lng": 106.879075,
-        "precision": "building",
-        "label": "Bassura City Apartment",
-        "url": "https://jendela360.com/sewa-apartemen-bassura-city-apartment/BSCC251",
-        "method": "Titik gedung pada rincian unit Jendela360",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Titik gedung pada halaman unit, bukan posisi unit atau pintu masuk; rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "0b57f422773ab466d5476d3eca22cd91bc0b2656ed2443a6a72c5059d57443f0",
         "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
       }
     },
@@ -2006,40 +1972,6 @@
       }
     },
     {
-      "rentalId": "sewa-jendela360-bscc525",
-      "location": {
-        "lat": -6.225031,
-        "lng": 106.879075,
-        "precision": "building",
-        "label": "Bassura City Apartment",
-        "url": "https://jendela360.com/sewa-apartemen-bassura-city-apartment/BSCC525",
-        "method": "Titik gedung pada rincian unit Jendela360",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Titik gedung, bukan posisi unit atau pintu masuk; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "01e87215a9c7194116fcfc1f330128c964ebe0176ed9a2842214973a135ed58b",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
-      }
-    },
-    {
-      "rentalId": "sewa-jendela360-bscd103",
-      "location": {
-        "lat": -6.225031,
-        "lng": 106.879075,
-        "precision": "building",
-        "label": "Bassura City Apartment",
-        "url": "https://jendela360.com/sewa-apartemen-bassura-city-apartment/BSCD103",
-        "method": "Titik gedung pada rincian unit Jendela360",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Titik gedung, bukan posisi unit atau pintu masuk; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "f630a8c734e181848b69df33bcedcc72ef0060a3a513c1e3a9d8c34d960ff9fa",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
-      }
-    },
-    {
       "rentalId": "sewa-pinhome-utan-kayu-selatan-94fd7b2f",
       "location": {
         "lat": -6.198475,
@@ -2173,23 +2105,6 @@
       "evidence": {
         "sha256": "d3fd62dad4ac156477b052f6affd7d88fd149355f4bfa2519dd354ff2eaed9da",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
-      }
-    },
-    {
-      "rentalId": "sewa-jendela360-gprc531",
-      "location": {
-        "lat": -6.187929,
-        "lng": 106.873191,
-        "precision": "building",
-        "label": "Green Pramuka City Apartment",
-        "url": "https://jendela360.com/sewa-apartemen-green-pramuka-city-apartment/GPRC531",
-        "method": "Titik gedung pada rincian unit Jendela360",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Titik gedung, bukan posisi unit atau pintu masuk; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "acf8efd45cb55b66b228da6f3de8010b7c99d01d80fce1458bd861abe4431335",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
       }
     },
     {
@@ -2649,23 +2564,6 @@
       "evidence": {
         "sha256": "d08e7fd23cc8150ef6f4b3ad3bac31c52713d593e0600d10071f0bdf7b672bd3",
         "selector": "__UNIT_DETAIL__.location.coordinate; berbeda dari centroid administratif; harga/periode/status/minimum dari unit yang sama"
-      }
-    },
-    {
-      "rentalId": "sewa-jendela360-bemc074",
-      "location": {
-        "lat": -6.2705,
-        "lng": 106.7059,
-        "precision": "building",
-        "label": "Emerald Bintaro Apartment",
-        "url": "https://jendela360.com/sewa-apartemen-emerald-bintaro-apartment/BEMC074",
-        "method": "Titik gedung pada rincian unit Jendela360",
-        "checkedAt": "2026-11-03"
-      },
-      "note": "Titik gedung, bukan posisi unit atau pintu masuk; lokasi dan rute berjalan perlu dikonfirmasi.",
-      "evidence": {
-        "sha256": "d7ed02466efa05333ca5aebbd163e9cdefc2d27f9dd5a11e41b35b9bd234bdd5",
-        "selector": "__NEXT_DATA__.props.pageProps.unitDetailProps.data.latitude/longitude; harga12bulan dicocokkan pada tampilan halaman"
       }
     },
     {
@@ -9538,23 +9436,6 @@
       }
     },
     {
-      "rentalId": "sewa-rukita-57c76e0ee594",
-      "location": {
-        "lat": -6.300132,
-        "lng": 106.839806,
-        "precision": "building",
-        "label": "Titik gedung Rukita",
-        "url": "https://www.rukita.co/place/kls-pasar-minggu",
-        "method": "GeoCoordinates pada LodgingBusiness halaman properti Rukita yang sama",
-        "checkedAt": "2026-11-07"
-      },
-      "note": "Titik gedung, bukan pintu kamar; rute berjalan perlu diperiksa.",
-      "evidence": {
-        "sha256": "37dbaffe573a1d3d57112a7fcc18eda5b491ee336373c30d9326ff1f3ff5a13e",
-        "selector": "LodgingBusiness.url dan geo milik properti sama; harga bulanan kartu Tersedia/Harga untuk 1 orang, bukan harga global atau kartu penuh"
-      }
-    },
-    {
       "rentalId": "sewa-rukita-4fcee97e42a5",
       "location": {
         "lat": -6.149945,
@@ -12704,19 +12585,6 @@
       "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
     },
     {
-      "rentalId": "sewa-rukita-48797a5ab188",
-      "location": {
-        "lat": -6.289886,
-        "lng": 106.829041,
-        "precision": "approximate",
-        "label": "Jati Padang 45 Kost Pejaten",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.rukita.co/place/jati-padang-45-kost-pejaten",
-        "checkedAt": "2026-11-26"
-      },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
-    },
-    {
       "rentalId": "sewa-rukita-bfb0b3f26c34",
       "location": {
         "lat": -6.197105,
@@ -12985,19 +12853,6 @@
         "label": "Jatimulya, Tambun Selatan, Kab. Bekasi",
         "method": "Pin perkiraan dari iklan",
         "url": "https://www.pinhome.id/disewa/rumah-sekunder/unit/disewakan-rumah-di-jalan-al-huda",
-        "checkedAt": "2026-11-26"
-      },
-      "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
-    },
-    {
-      "rentalId": "sewa-rukita-c6d80bc9a5bc",
-      "location": {
-        "lat": -6.216605,
-        "lng": 106.794279,
-        "precision": "approximate",
-        "label": "Rukita Grasta Senayan",
-        "method": "Pin perkiraan dari iklan",
-        "url": "https://www.rukita.co/place/senayan",
         "checkedAt": "2026-11-26"
       },
       "note": "Acuan perkiraan dari portal untuk menghitung jarak garis lurus. Pastikan lokasi unit sebelum survei."
@@ -16604,6 +16459,214 @@
         "checkedAt": "2026-11-30"
       },
       "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-313b7adef8f7",
+      "location": {
+        "lat": -6.225031,
+        "lng": 106.879075,
+        "precision": "building",
+        "label": "Bassura City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-bassura-city-apartment/BSCC830",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-7c7fe099f02d",
+      "location": {
+        "lat": -6.251399,
+        "lng": 106.978357,
+        "precision": "building",
+        "label": "Grand Kamala Lagoon Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-kamala-lagoon-apartment/GKLA118",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-42804eab00b2",
+      "location": {
+        "lat": -6.187929,
+        "lng": 106.873191,
+        "precision": "complex",
+        "label": "Green Pramuka City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-green-pramuka-city-apartment/GPRC294",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-7208bdc21dc2",
+      "location": {
+        "lat": -6.252397,
+        "lng": 106.861756,
+        "precision": "complex",
+        "label": "Pancoran Riverside",
+        "url": "https://jendela360.com/sewa-apartemen-pancoran-riverside-apartment/PARA014",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-1bae6144cd68",
+      "location": {
+        "lat": -6.257163,
+        "lng": 106.851836,
+        "precision": "complex",
+        "label": "Kalibata City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-kalibata-city-apartment/KLCB027",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-cada69d7e8fe",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-40eef319538a",
+      "location": {
+        "lat": -6.223264,
+        "lng": 106.880595,
+        "precision": "complex",
+        "label": "Bassura City",
+        "url": "https://www.openstreetmap.org/way/784705287",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-acfe33baaad9",
+      "location": {
+        "lat": -6.3635,
+        "lng": 106.8345,
+        "precision": "complex",
+        "label": "Margonda Residence 1",
+        "url": "https://jendela360.com/sewa-apartemen-margonda-residence/MGDB007",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-e72b7d6e3e52",
+      "location": {
+        "lat": -6.3637,
+        "lng": 106.8344,
+        "precision": "complex",
+        "label": "Margonda Residence 2",
+        "url": "https://jendela360.com/sewa-apartemen-margonda-residence-2/MR2A043",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-cddf5c37eada",
+      "location": {
+        "lat": -6.193067,
+        "lng": 106.756736,
+        "precision": "complex",
+        "label": "Puri Park View",
+        "url": "https://www.travelio.com/sewa-apartemen/puri-park-view-apartment/full-furnished",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-0e518c3d7537",
+      "location": {
+        "lat": -6.193067,
+        "lng": 106.756736,
+        "precision": "complex",
+        "label": "Puri Park View",
+        "url": "https://www.travelio.com/sewa-apartemen/puri-park-view-apartment/full-furnished",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-pinhome-922db2d695f2",
+      "location": {
+        "lat": -6.193067,
+        "lng": 106.756736,
+        "precision": "complex",
+        "label": "Puri Park View",
+        "url": "https://www.travelio.com/sewa-apartemen/puri-park-view-apartment/full-furnished",
+        "method": "Judul detail Pinhome dan titik gedung dari sumber lokasi pembanding",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-9adf5cf1e37d",
+      "location": {
+        "lat": -6.33638,
+        "lng": 106.794812,
+        "precision": "building",
+        "label": "Cinere Resort Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-cinere-resort-apartment/CRDA025",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG dan alamat gedung",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-jendela360-9f095383b892",
+      "location": {
+        "lat": -6.2619,
+        "lng": 107.0194,
+        "precision": "building",
+        "label": "Grand Dhika City Apartment",
+        "url": "https://jendela360.com/sewa-apartemen-grand-dhika-city-apartment/GDCA076",
+        "method": "Nama apartemen, kode unit, dan titik gedung pada detail Jendela360, dicek terhadap poligon BIG",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Acuan gedung atau kompleks. Cek tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-sewa-apartemen-115357",
+      "location": {
+        "lat": -6.187929,
+        "lng": 106.873191,
+        "precision": "complex",
+        "label": "Green Pramuka City",
+        "url": "https://jendela360.com/sewa-apartemen-green-pramuka-city-apartment/GPRC294",
+        "method": "Acuan kompleks dari Jendela360, alamat iklan dan kelurahan BIG cocok",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Titik umum kompleks Green Pramuka City. Periksa tower dan akses masuk saat survei."
+    },
+    {
+      "rentalId": "sewa-sewa-apartemen-272048",
+      "location": {
+        "lat": -6.187929,
+        "lng": 106.873191,
+        "precision": "complex",
+        "label": "Green Pramuka City",
+        "url": "https://jendela360.com/sewa-apartemen-green-pramuka-city-apartment/GPRC294",
+        "method": "Acuan kompleks dari Jendela360, alamat iklan dan kelurahan BIG cocok",
+        "checkedAt": "2026-12-01"
+      },
+      "note": "Titik umum kompleks Green Pramuka City. Periksa tower dan akses masuk saat survei."
     }
   ]
 }
