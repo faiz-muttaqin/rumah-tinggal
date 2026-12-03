@@ -1,23 +1,29 @@
 [Unit]
 Description=Pantau sewa sekitar masjid Ihrish
 Wants=network-online.target
-After=network-online.target
+Requires=rumah-tinggal-rental-fetch.socket
+After=network-online.target rumah-tinggal-rental-fetch.socket
 
 [Service]
 Type=oneshot
 DynamicUser=yes
+SupplementaryGroups=rumah-rental-fetch
 StateDirectory=rumah-tinggal-rental-crawl
 StateDirectoryMode=0700
 WorkingDirectory=/opt/rumah-tinggal/research-worker
 ExecStart=/usr/bin/python3 -I scripts/rental_multi_crawler.py --run --output-dir /var/lib/rumah-tinggal-rental-crawl
 UMask=0077
+Environment=RENTAL_FETCH_SOCKET=/run/rumah-tinggal-rental-fetch.sock
 NoNewPrivileges=yes
 PrivateTmp=yes
 ProtectSystem=strict
 ProtectHome=yes
 ReadWritePaths=/var/lib/rumah-tinggal-rental-crawl
 InaccessiblePaths=-/etc/rumah-tinggal.env -/var/lib/rumah-tinggal
-RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+TemporaryFileSystem=/run:ro
+BindReadOnlyPaths=/run/rumah-tinggal-rental-fetch.sock
 MemoryMax=256M
 CPUQuota=25%
 Nice=10

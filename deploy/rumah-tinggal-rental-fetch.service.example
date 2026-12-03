@@ -1,0 +1,16 @@
+[Unit]
+Description=Pengambil halaman publik portal sewa
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/rumah-tinggal/research-worker
+ExecStart=/usr/bin/python3 -E -s -B scripts/rental_fetch.py
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+InaccessiblePaths=-/var/lib/private -/var/lib/rumah-tinggal -/etc/rumah-tinggal.env
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=128M
+CPUQuota=25%
+Nice=10

@@ -1,0 +1,8 @@
+[Unit]
+Description=Socket lokal pengambilan halaman sewa
+
+[Socket]
+ListenStream=/run/rumah-tinggal-rental-fetch.sock
+SocketMode=0660
+SocketGroup=rumah-rental-fetch
+RemoveOnStop=yes

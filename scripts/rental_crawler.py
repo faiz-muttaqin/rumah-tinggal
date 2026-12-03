@@ -6,6 +6,7 @@ import fcntl
 import hashlib
 import html
 from html.parser import HTMLParser
+import http.client
 import json
 import math
 import os
@@ -13,6 +14,7 @@ from pathlib import Path
 import random
 import re
 import signal
+import socket
 import time
 import urllib.error
 import urllib.parse
@@ -23,6 +25,7 @@ ORIGIN = "https://www.pinhome.id"
 AGENT = "RumahTinggalResearch/1.0 (+https://rumah.faizmuttaqin.com)"
 UTC = dt.timezone.utc
 ADAPTER_VERSION = 2
+MAX_PAGE_BYTES = 5_000_000
 
 
 def now():
@@ -321,6 +324,33 @@ class RedirectGuard(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, target)
 
 
+class LocalFetchConnection(http.client.HTTPConnection):
+    def __init__(self, path):
+        super().__init__("localhost", timeout=25)
+        self.path = path
+
+    def connect(self):
+        self.sock = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        self.sock.settimeout(self.timeout)
+        self.sock.connect(self.path)
+
+
+def fetch_locally(path, url):
+    connection = LocalFetchConnection(path)
+    try:
+        connection.request("GET", "/" + url)
+        with connection.getresponse() as response:
+            if 300 <= response.status < 400:
+                raise ValueError("redirected-page-needs-review")
+            if response.status != 200:
+                raise urllib.error.HTTPError(url, response.status, "", None, None)
+            return response.read(MAX_PAGE_BYTES + 1)
+    except http.client.HTTPException as exc:
+        raise OSError("local-fetch-protocol-error") from exc
+    finally:
+        connection.close()
+
+
 class Client:
     def __init__(self, delay_seconds=1.5, adapter=None, jitter_seconds=0):
         self.robots = None
@@ -334,6 +364,20 @@ class Client:
         self.normalize = adapter.canonical if adapter else canonical
         self.origin = adapter.origin if adapter else ORIGIN
         self.cancel = getattr(adapter, "cancel", None)
+        self.fetch_socket = os.environ.get("RENTAL_FETCH_SOCKET")
+
+    def fetch(self, url):
+        if self.fetch_socket:
+            return fetch_locally(self.fetch_socket, url)
+        opener = urllib.request.build_opener(
+            urllib.request.ProxyHandler({}),
+            RedirectGuard(lambda target: not self.robots or self.robots.allowed(target), self.normalize),
+        )
+        request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "text/html,text/plain"})
+        with opener.open(request, timeout=20) as response:
+            if self.normalize(response.geturl()) != url:
+                raise ValueError("redirected-page-needs-review")
+            return response.read(MAX_PAGE_BYTES + 1)
 
     def get(self, url):
         if self.cancel and self.cancel.is_set():
@@ -357,19 +401,15 @@ class Client:
             self.target_delays.append(target)
         self.last_request = started
         self.requests += 1
-        opener = urllib.request.build_opener(RedirectGuard(lambda target: not self.robots or self.robots.allowed(target), self.normalize))
         try:
-            with opener.open(urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "text/html,text/plain"}), timeout=20) as response:
-                if self.normalize(response.geturl()) != url:
-                    raise ValueError("redirected-page-needs-review")
-                raw = response.read(5_000_001)
-                if len(raw) > 5_000_000:
-                    raise ValueError("response-too-large")
-                text = raw.decode("utf-8")
-                if re.search(r"<title[^>]*>[^<]*(?:just a moment|access denied|captcha)", text, re.I):
-                    self.stopped = "challenge-no-retry"
-                    raise StopSource(self.stopped)
-                return text
+            raw = self.fetch(url)
+            if len(raw) > MAX_PAGE_BYTES:
+                raise ValueError("response-too-large")
+            text = raw.decode("utf-8")
+            if re.search(r"<title[^>]*>[^<]*(?:just a moment|access denied|captcha)", text, re.I):
+                self.stopped = "challenge-no-retry"
+                raise StopSource(self.stopped)
+            return text
         except urllib.error.HTTPError as exc:
             if exc.code in (401, 403, 429):
                 self.stopped = "http-" + str(exc.code) + "-no-retry"

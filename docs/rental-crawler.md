@@ -105,7 +105,34 @@ HTTP401/403/429 atau halaman tantangan menghentikan situs terkait untuk putaran 
 
 ## Jadwal dan pemisahan produksi
 
-Template [service](../deploy/rumah-tinggal-rental-crawl.service.example) menjalankan salinan worker di `/opt/rumah-tinggal/research-worker` sebagai `DynamicUser`, dengan state sendiri di `/var/lib/rumah-tinggal-rental-crawl`. Bundle memuat9file: ketiga script crawler/adapter, dua konfigurasi, inventori masjid, `research/rentals.json` publik untuk deduplikasi, dan dua dataset transit. Worker tidak membutuhkan `.env`, kredensial, server aplikasi, atau database produksi. `ProtectHome` menutup akses `/root`; konfigurasi dan state aplikasi juga diblokir eksplisit.
+Template [service crawler](../deploy/rumah-tinggal-rental-crawl.service.example) menjalankan worker sebagai `DynamicUser` dengan state privat di `/var/lib/rumah-tinggal-rental-crawl`. Bundle di `/opt/rumah-tinggal/research-worker` memuat empat script, dua konfigurasi crawler, inventori masjid, inventori koridor, katalog publik untuk deduplikasi, dan dua dataset transit. Pertahankan `scripts/rental_fetch.py` dan hash berkasnya pada manifest saat menyinkronkan bundle.
+
+### Akses jaringan dan penyimpanan
+
+Worker terjadwal memakai namespace jaringan privat dan hanya bisa membuka socket Unix. Ia membaca halaman melalui `/run/rumah-tinggal-rental-fetch.sock`, yang dapat diakses root dan grup `rumah-rental-fetch`. [Service pengambil](../deploy/rumah-tinggal-rental-fetch.service.example) hanya mengirim HTTPS GET dengan header tetap ke URL publik yang lolos pemeriksaan domain, path, dan parameter pada adapter. DNS dan koneksi HTTPS tetap diperlukan. Pengambil mengembalikan status redirect untuk ditinjau. Robots.txt, jeda, dan pembatasan 401/403/429 tetap diterapkan oleh crawler.
+
+Pengambil memakai akun sistem tersendiri dengan akses state privat dan konfigurasi aplikasi diblokir. HTML mentah dikirim kembali lewat socket lokal untuk diproses di memori. Kandidat dan laporan disimpan di direktori state privat. CLI manual tanpa `RENTAL_FETCH_SOCKET` memakai HTTPS langsung. Untuk memakai pengambil terpasang dengan output lokal terpisah, jalankan sebagai pengguna yang memiliki akses socket:
+
+```sh
+RENTAL_FETCH_SOCKET=/run/rumah-tinggal-rental-fetch.sock python3 -I scripts/rental_multi_crawler.py --run \
+  --providers pinhome,mamikos,jendela360 --max-search 2 --max-detail 2 \
+  --output-dir .runtime/research/rental-pilot
+```
+
+Untuk instalasi pertama, siapkan bundle sesuai daftar di atas, lalu pasang unit pengambil dan crawler dari root proyek:
+
+```sh
+getent group rumah-rental-fetch >/dev/null || groupadd --system rumah-rental-fetch
+install -m 0644 deploy/rumah-tinggal-rental-fetch.socket.example /etc/systemd/system/rumah-tinggal-rental-fetch.socket
+install -m 0644 deploy/rumah-tinggal-rental-fetch.service.example /etc/systemd/system/rumah-tinggal-rental-fetch.service
+install -m 0644 deploy/rumah-tinggal-rental-crawl.service.example /etc/systemd/system/rumah-tinggal-rental-crawl.service
+systemctl daemon-reload
+systemctl start rumah-tinggal-rental-fetch.socket
+```
+
+Socket mengaktifkan pengambil saat ada permintaan. Worker juga menarik unit socket sebagai dependensi setiap dijalankan. Saat memperbarui kode pengambil atau adapter di bundle, restart service pengambil ketika crawler idle agar Python memuat versi baru.
+
+### Jadwal
 
 Tiga timer memulai worker **tiga kali sehari**, dengan waktu acak baru di dalam masing-masing rentang WIB:
 
